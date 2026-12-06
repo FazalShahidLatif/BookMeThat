@@ -1,4 +1,5 @@
 import { Article } from '../types';
+import { ARTICLES_JAPAN_ESIM } from './articles-japan-esim';
 
 export const ARTICLES: Article[] = [
   // ==========================================
@@ -3250,5 +3251,6 @@ export const ARTICLES: Article[] = [
 
       <p><strong>Related guides:</strong> <a href="/best-esim-europe" class="text-brand-orange hover:underline font-medium">Best eSIM for Europe 2026</a> · <a href="/airalo-esim-review" class="text-brand-orange hover:underline font-medium">Airalo eSIM Review 2026</a> · <a href="/best-regional-esim-southeast-asia-saily-tour" class="text-brand-orange hover:underline font-medium">Regional eSIMs for Southeast Asia</a></p>
     `
-  }
+  },
+  ...ARTICLES_JAPAN_ESIM,
 ];
