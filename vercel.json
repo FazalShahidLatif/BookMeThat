@@ -8,6 +8,41 @@
       "statusCode": 301
     },
     {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/for-vendors",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/for-vendors/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/privacy",
+      "statusCode": 301
+    },
+    {
       "source": "/__reload_vercel",
       "destination": "/",
       "statusCode": 200
