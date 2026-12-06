@@ -1,19 +1,21 @@
 # BookMeThat — Google Search Console Status
 
 **Property:** `https://www.bookmethat.com/`
-**Data pulled:** live from Google Search Console API
-**Window analysed:** 3 September 2026 – 30 September 2026 (28 days)
+**Data pulled:** live from Google Search Console API (Nov 1 – Nov 28, 2026)
+**Service Account:** bookmethat@bookmethat-513700.iam.gserviceaccount.com
 
 ---
 
 ## 1. Where We Stand
 
-| Measure | Last 28 days | Previous 28 days | Change |
+| Measure | Last 28 days (Nov 1–28) | Previous 28 days (Sep 3–30) | Change |
 |---|---|---|---|
-| Times Google showed us | 1,547 | 436 | **+255%** |
-| Clicks to the site | 2 | 0 | +2 |
-| Click-through rate | 0.13% | 0% | — |
-| Average position | 42.4 | 68.5 | **26 places better** |
+| Times Google showed us | **5,268** | 1,547 | **+240%** |
+| Clicks to the site | **14** | 2 | **+600%** |
+| Click-through rate | **0.27%** | 0.13% | **+108%** |
+| Average position | **26.6** | 42.4 | **+15.8 places better** |
+
+**Plain reading:** Google is showing BookMeThat ~3.5x more often than a month ago, and we're ranking ~16 places higher. Clicks are growing even faster (+600%), but the click-through rate is still only 0.27% — meaning Google shows us, but people aren't clicking enough.
 
 **Plain reading:** Google is showing BookMeThat far more often than a month ago, and ranking us much higher. But almost nobody is clicking. Two clicks in 28 days is no traffic — which matches the Travelpayouts report of zero sales across every program.
 
