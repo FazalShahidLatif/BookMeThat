@@ -1509,7 +1509,35 @@ export const ARTICLES: Article[] = [
 
       <h2>Total Coverage: World Nomads Health Shield</h2>
       <p>Do not rely on standard domestic health insurance. If an unforeseen medical event or extreme sports accident occurs while exploring, you could face massive expenses. <a href="https://tp.media/r?marker=685596&p=2377" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">World Nomads Travel Insurance</a> provides modular protection for active nomads. They cover up to 150+ adventure sports, emergency medical evacuation, and lost high-value gear like field laptops and cameras.</p>
-    `
+    
+      <h2>What "Nomad Armor" Means</h2>
+      <p>"Nomad armor" is a layered protection stack: the banking and payments setup that keeps money working and recoverable, the digital security that protects devices and connections, and the insurance that covers health, travel, and liability. No single layer is enough. The goal is to cover the main risks — fraud, device loss, medical emergencies, and unexpected costs — with the right tools in the right order.</p>
+      <h2>Banking for Nomads</h2>
+      <p>Look for accounts that support multi-currency balances, low or sensible fees, reliable international access, and clear rules on where you can use the money. Consider a primary account for spending, a secondary for backups, and a way to receive income. Check fees, exchange rates, ATM access, and how the bank handles travel and unusual locations. Keep documents and emergency contacts accessible.</p>
+      <h2>VPN and Digital Security</h2>
+      <p>A VPN can help protect traffic on untrusted networks, but it is not a cure-all. Use strong, unique passwords, two-factor authentication, updated software, and device encryption. Be careful which VPN you choose and what it does with your data. Back up important data, and know how to wipe and restore a device if it is lost or stolen.</p>
+      <h2>Insurance for Nomads</h2>
+      <p>Insurance depends on your situation: health cover, travel cover, liability, and evacuation. Nomad-specific policies can cover longer stays and multiple countries, while local or travel policies may fit shorter or single-country trips. Check what is covered, exclusions, limits, and whether the policy matches your countries and activities. Disclose accurately and keep documents.</p>
+      <h2>How the Layers Fit Together</h2>      <p>Banking protects money and income; security protects devices and access; insurance covers health, travel, and liability. They overlap — for example, good security reduces fraud risk, and insurance can cover some losses — but each addresses different risks. A simple stack is: reliable banking, strong device/account security, suitable insurance, and a backup plan for each.</p>
+      <h2>A Practical Setup Order</h2>
+      <ul>
+        <li>Secure accounts and devices first: strong passwords, 2FA, updates, backups.</p>        <li>Set up banking that works where you are, with a backup option.</p>        <li>Choose insurance that matches your countries, stay length, and activities.</p>        <li>Keep emergency contacts, documents, and a recovery plan accessible.</p>      </ul>
+      <h2>Common Mistakes</h2>
+      <p>Common errors include relying on one account, skipping 2FA, assuming a VPN makes everything safe, and buying insurance that excludes your countries or activities. Build the layers deliberately, test that they work, and review them as your situation changes.</p>
+      <h2>Privacy and Scam Notes</h2>
+      <p>Be cautious with offers that ask for credentials or payment upfront. Verify providers, read terms, and avoid sharing more than needed. Keep backups of important records, and know how to recover accounts if something goes wrong.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Do I need a VPN?</strong> It can help on untrusted networks, but good security matters more. <strong>One bank or several?</strong> A primary plus a backup is usually wise. <strong>What insurance fits a nomad?</strong> It depends on your countries, stay length, and activities — compare policies on scope and exclusions.</p>
+      <h2>Bottom Line</h2>
+      <p>Nomad armor is a stack, not a single product: secure banking, strong digital security, suitable insurance, and a backup plan. Build it in that order, keep it updated, and make sure each layer matches how you actually travel and work.</p>
+      <h2>Backup Plans and Contingencies</h2>
+      <p>Assume something will break. Keep a second way to access money, a backup of important data, and a plan for a lost or stolen device. Know how to reach your bank, insurer, and embassy or consulate where you are. A simple contingency note — who to call, what to do, where documents are — saves time in a crisis.</p>
+      <h2>Reviewing Your Setup Every Few Months</h2>
+      <p>Your needs change as you move, work, and age. Re-check your banking options, security settings, and insurance covers every few months or before each big trip. Confirm policies still match your countries and activities, and update backups and contacts. A quick review keeps your armor effective.</p>
+
+      <h2>Quick Pre-Trip and Pre-Relocation Checklist</h2>
+      <p>Before you move or travel, confirm your banking works internationally, your devices and accounts are secured with 2FA and backups, your insurance covers your destinations and activities, and you have emergency contacts and document copies. Do a quick test — for example, confirm you can access your accounts and understand the claims process — so surprises are reduced.</p>
+`
   },
   {
     id: 'wise-borderless-saving-forex',
@@ -1603,7 +1631,41 @@ export const ARTICLES: Article[] = [
       
       <h2>Protection for Your Laptop and Gear</h2>
       <p>World Nomads also covers your equipment. If your laptop gets damaged in transit or stolen from a hotel room, World Nomads helps pay for a replacement so your work and travel can keep going. Check out the <a href="https://tp.media/r?marker=685596&p=2377" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">World Nomads website</a> to see what's covered.</p>
-    `
+    
+      <h2>What World Nomads Is</h2>
+      <p>World Nomads is a travel-insurance provider known for long-stay and adventure travel, with a strong association with backpackers and outdoor travellers. It offers policies that can cover a range of activities and trip lengths, and it is often chosen by people doing things like hiking, diving, and other active trips. The appeal is activity-focused cover, but the details — limits, exclusions, and claims — matter more than the brand.</p>
+      <h2>Who It Suits</h2>
+      <p>It can suit travellers doing adventure activities, longer trips, and backpacking-style itineraries. If your trip includes activities that standard policies exclude, check whether World Nomads covers them and at what limits. It may be less ideal for short, simple city breaks where a basic policy would do.</p>
+      <h2>Adventure Activity Cover</h2>
+      <p>The headline for many travellers is adventure activities. Check the list of covered activities and any limits, exclusions, or additional requirements (such as training, experience, or conditions). Activities that are covered at one level may be excluded or capped at another. Read the activity schedule carefully.</p>
+      <h2>Coverage Essentials</h2>
+      <p>Compare emergency medical, evacuation and repatriation, baggage, delays, and liability. Check the limits, the excess, and what counts as a claim. For adventure trips, medical evacuation and activity-specific cover matter most. Make sure the policy covers your actual itinerary and activities.</p>
+      <h2>Exclusions and Limits to Check</h2>
+      <p>Look for exclusions around pre-existing conditions, extreme sports, certain destinations, and alcohol- or risk-related incidents. Check sub-limits within covers and any waiting periods. The fine print determines whether the policy actually protects you on your trip.</p>
+      <h2>Pricing and How It Is Calculated</h2>
+      <p>Cost depends on age, destination, trip length, activities, and covers. Adventure and long trips cost more. Compare the total cost for the scope you need, and check whether add-ons are required for your activities. A policy that excludes your activity is not affordable, no matter the price.</p>
+      <h2>Claims Process</h2>
+      <p>Understand the claims steps before you travel: what to report, what documentation is needed, and the timeframes. Keep receipts, reports, and correspondence. Prompt, complete claims tend to go more smoothly. Read the claims guidance in the policy.</p>
+      <h2>Pros and Cons (Unbiased)</h2>
+      <p>Pros can include activity-focused cover, long-trip options, and a focus on adventurous travellers. Cons can include prices that reflect the cover, exclusions that affect some activities, and the need to read the specifics. Weigh the actual coverage and exclusions against your trip.</p>
+      <h2>How It Compares</h2>
+      <p>Compare World Nomads with other adventure and long-stay policies on the same scope: medical and evacuation limits, activity cover, exclusions, excess, and claims. A brand is not a substitute for reading the wording. Choose the policy that covers your trip on the terms that matter to you.</p>
+      <h2>Tips for Using It Well</h2>      <ul>
+        <li>Declare activities and conditions accurately.</p>        <li>Check the activity list and any sub-limits.</p>        <li>Keep all documentation and report claims promptly.</p>        <li>Compare like-for-like before buying.</p>      </ul>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Does it cover adventure sports?</strong> Often, but only listed activities within limits — check. <strong>Is it good for long stays?</strong> It is known for longer and active trips — verify the specifics. <strong>What if I have a pre-existing condition?</strong> Check disclosure and coverage rules; it may be excluded.</p>
+      <h2>Bottom Line</h2>
+      <p>World Nomads can suit adventure and long-stay travellers, but the decision should rest on the actual cover, limits, exclusions, and claims terms. Verify your activities and itinerary are covered, compare like-for-like, and read the fine print.</p>
+      <h2>What to Check Before You Buy</h2>
+      <p>Confirm the activities you do are listed and covered, your destinations are included, and the trip length fits the policy. Check the medical and evacuation limits, the excess, and the claims requirements. If anything is unclear, ask before paying — a policy that does not fit your trip is not worth the premium.</p>
+      <h2>If You Need a Claim: Step by Step</h2>
+      <p>Notify the insurer promptly, follow their instructions, and gather evidence: receipts, reports, photos, and medical documents where relevant. Keep a timeline and copies of everything. If a claim is disputed, ask for the reason in writing and follow the escalation or appeal process in the policy.</p>
+
+      <h2>Common Mistakes in Adventure Claims</h2>
+      <p>Claims often go wrong because something was not declared, a activity was not actually covered, or documentation was missing. Declare activities and conditions accurately, keep every receipt and report, and follow the claims steps immediately. If something goes wrong, notify the insurer early and keep a clear record.</p>
+      <h2>Is It Right for You?</h2>
+      <p>World Nomads can fit adventure and long-stay trips, but check that your specific activities, destinations, and length are covered on terms you understand. If your trip is simple or short, a basic policy may be enough. Match the cover to the trip, not the brand.</p>
+`
   },
   {
     id: 'global-business-banking-abroad',
@@ -3060,7 +3122,41 @@ export const ARTICLES: Article[] = [
       </ul>
 
       <p>👉 <a href="https://tp.media/r?marker=685596&p=2377" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Get an instant quote from World Nomads Travel Insurance →</a></p>
-    `
+    
+      <h2>What Each Insurer Is</h2>
+      <p>SafetyWing, World Nomads, and HeyMondo are travel-insurance providers that cater to specific niches rather than the mass market. World Nomads is known for long-stay and adventure travel, with a long history among backpackers and outdoor travellers. SafetyWing focuses on digital nomads and longer stays, with a flexible, subscription-style approach in some products. HeyMondo is a shorter-stand, price-comparison-style insurer that lets you build a policy and compare covers. The overlap is real, but the strengths and target travellers differ.</p>
+      <h2>Who Each One Suits</h2>
+      <p>World Nomads can suit travellers doing adventure activities and longer trips, especially those who want activity-focused cover. SafetyWing can suit longer-stay nomads and remote workers who want flexibility and a nomad-focused approach. HeyMondo can suit shorter trips where you want to compare covers and prices quickly. Match the insurer to your trip length, activities, and the specific risks you care about — not just the premium.</p>
+      <h2>Coverage: What to Compare</h2>
+      <p>Compare the essentials: emergency medical, medical evacuation and repatriation, baggage and personal effects, travel delays and cancellations, and liability. For adventure trips, check whether specific activities (hiking, diving, motorsports, etc.) are covered and any limits or exclusions. A policy that is cheap but excludes your activity is not cheap for your trip.</p>
+      <h2>Limits, Deductibles, and Exclusions</h2>
+      <p>Even broad policies have limits and exclusions. Check the medical limit, evacuation limit, excess/deductible, and the list of excluded activities and destinations. Read definitions — "emergency," "repatriation," and "adventure activity" can be defined narrowly. Pre-existing medical conditions are a common exclusion or require disclosure; understand the rules before you rely on cover.</p>
+      <h2>Pricing: What Drives the Cost</h2>
+      <p>Premiums depend on age, destination, trip length, activities, and the covers you choose. Long trips and adventure activities cost more. Compare the total cost for the same coverage scope, not just the headline price, and check whether add-ons are needed. A slightly higher premium with the right exclusions covered can be better value than the cheapest policy.</p>
+      <h2>Claims and Reputation</h2>
+      <p>Read about the claims experience, not just the marketing. Check whether claims are straightforward, how quickly they are paid, and what documentation is required. Reviews and independent comparisons can reveal patterns. Keep all receipts, reports, and correspondence, and follow the claims procedure promptly.</p>
+      <h2>Which Should You Choose?</h2>
+      <ul>
+        <li><strong>Adventure and long stays:</strong> a policy strong on activities and long-trip cover.</li>
+        <li><strong>Longer-stay nomad needs:</strong> a nomad-focused policy with flexible terms.</li>
+        <li><strong>Short trip, quick comparison:</strong> a comparison-style policy that fits your covers.</li>
+      </ul>
+      <p>Match the choice to your activities, length, and the risks you need covered, then verify the specifics in the policy wording.</p>
+      <h2>Pros and Cons at a Glance</h2>
+      <p>Each insurer has strengths — activity focus, nomad flexibility, or quick comparison — and trade-offs in price, exclusions, or claims. Compare the same coverage scope across them, read the exclusions, and choose the one that fits your trip rather than the one with the flashiest ad.</p>
+      <h2>Practical Tips</h2>
+      <ul>
+        <li>Disclose activities and medical conditions accurately.</li>        <li>Compare like-for-like covers and limits.</p>        <li>Check the adventure-activity and destination lists.</p>        <li>Keep receipts and follow the claims process.</p>      </ul>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Can one policy cover adventure sports?</strong> Sometimes, but only if the activity is listed and any limits are met — check. <strong>Are pre-existing conditions covered?</strong> Usually not unless disclosed and covered — read the rules. <strong>Which is cheapest?</strong> It depends on your trip; compare the same scope.</p>
+      <h2>Bottom Line</h2>
+      <p>There is no single best insurer — there is the best fit for your trip. Compare like-for-like covers, read the exclusions and limits, disclose everything accurately, and choose the policy that matches your activities, length, and risk profile.</p>
+      <h2>Comparing the Same Policy Scope</h2>
+      <p>To compare fairly, build a sample cover with the same medical limit, evacuation limit, activities, destinations, and trip length for each insurer, then compare the premium and the exclusions. The cheapest quote is only the best deal if the scope matches what you actually need. Note any add-ons required for your activities or regions, and compare the all-in cost.</p>
+
+      <h2>A Simple Comparison Checklist</h2>
+      <p>List the covers you need (medical, evacuation, baggage, delays, liability), set the same limits for each quote, note the activities and destinations, and compare the all-in cost and exclusions. Add any mandatory add-ons. A one-page comparison keeps the decision objective and prevents the cheapest-looking quote from winning on paper alone.</p>
+`
   },
   {
     id: 'car-rental-insurance-excess-counter-hacks',
