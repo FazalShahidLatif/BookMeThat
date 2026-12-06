@@ -608,7 +608,36 @@ export const ARTICLES: Article[] = [
       </ul>
       <h2>Complete Financial Sovereignty While Romping the Globe</h2>
       <p>This configuration forces the phone to download multi-media data through your local data profile, while standard traditional SMS messages slide through native carrier structures for free—fully protecting your checking credentials without costly telecom overheads.</p>
-    `
+    
+      <h2>Why Keep Your Home Number Active</h2>
+      <p>Your home number is often tied to banking, email, and account verification — especially one-time passwords sent by SMS. If you lose access to it while abroad, you may be locked out of accounts just when you need them. Keeping a reliable way to receive SMS and calls to your home number is part of travel planning, not an afterthought.</p>
+      <h2>Your Main Options</h2>
+      <ul>        <li><strong>Roaming:</strong> keep your home SIM active and use your carrier's roaming for calls/texts, often at a cost.</p>        <li><strong>Keep the line active, use data:</strong> stay on the home line for SMS while using a travel eSIM or Wi-Fi for data.</p>        <li><strong>Number forwarding or a second number:</strong> forward calls/texts or use a VoIP/second-number service where supported.</p>      </ul>
+      <p>Each option has different costs and limitations. Check what your carrier and any second-number service support for SMS receiving specifically.</p>
+      <h2>Receiving SMS and OTP Abroad</h2>
+      <p>Many services send OTPs by SMS to your home number. To receive them, the home line must be able to receive texts abroad — this may require roaming or an active plan. Data-only eSIMs typically do not provide a home number for SMS, so do not rely on a data-only plan alone for OTP. Keep the home line able to receive texts.</p>
+      <h2>Costs to Expect</h2>
+      <p>Roaming for SMS/calls can be free or costly depending on your plan and destination. Some plans include texting; others charge. A second-number or forwarding service may have its own fee. Compare the cost of keeping the number reachable against the risk of being locked out.</p>
+      <h2>Dual SIM and eSIM Setups</h2>
+      <p>Many phones support a physical SIM plus an eSIM. You can keep your home line active for SMS and use a travel eSIM or Wi-Fi for data. Make sure the home line is enabled for messages and that you know which line is used for calls/data. Test before you travel.</p>
+      <h2>Avoiding a Missed OTP</h2>
+      <p>Turn on roaming or keep the line active for texts as needed, disable data on the home line if you want to avoid charges while still receiving SMS, and keep the phone reachable. If possible, set up backup verification methods (app-based codes, alternate emails) for important accounts.</p>
+      <h2>If You Miss an OTP</h2>
+      <p>Check that the home line can receive texts, that you are not in airplane mode, and that the message has not been filtered. If needed, use a backup verification method or contact the service to restore access. Keep records of attempts.</p>
+      <h2>Security Notes</h2>
+      <p>Receiving SMS on a roaming line is generally fine, but be careful with public Wi-Fi and phishing. Use official apps, avoid sharing codes, and enable strong authentication. A second number is not inherently more secure — protect it like your primary.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Can I get SMS on a data-only eSIM?</strong> Usually not for your home number — use a plan that supports it or keep your home line active. <strong>Is roaming required for OTP?</strong> Often, to receive SMS — check your plan. <strong>What if my phone is lost?</strong> Have backup verification and a way to restore your number.</p>
+      <h2>Bottom Line</h2>
+      <p>Keep a reliable way to receive SMS to your home number while abroad, especially for OTP. Decide between roaming, keeping the line active, or a second-number service, compare the cost and SMS support, and set up backup verification so you are not locked out.</p>
+      <h2>Setting Up Before You Leave</h2>
+      <p>Before travelling, confirm your plan's SMS and roaming rules, enable any needed settings, and test that you can receive a message. Set up backup verification for important accounts (app-based codes, alternate emails), and save your carrier and support contacts. A few minutes of setup prevents lockouts later.</p>
+      <h2>Roaming vs a Second Number</h2>
+      <p>Roaming keeps your number but can cost money; a second number or forwarding service may be cheaper or simpler, but depends on support for SMS. Compare the cost and what each actually delivers for texts, especially OTP. Choose the option that reliably receives the messages you need.</p>
+
+      <h2>A Simple Decision Framework</h2>
+      <p>Ask: which accounts depend on SMS to your home number, how often you need them, and what keeping the line reachable costs. If OTP is critical and roaming is expensive, look at a second-number or forwarding option that supports SMS. If costs are low and simplicity matters, keep the line active. Match the choice to your actual dependencies.</p>
+`
   },
   {
     id: 'install-esim-iphone-android',
@@ -1606,7 +1635,40 @@ export const ARTICLES: Article[] = [
         <li><strong>Instant virtual cards:</strong> Generate single-use digital cards on the Wise app to safely pay on unfamiliar regional travel sites without exposing your main credit info.</li>
         <li><strong>Lock cards instantly:</strong> If your card gets misplaced on a bus, you can toggle its active status in the mobile app with a single click. Open your free transparent ledger today at the <a href="https://tp.media/r?marker=685596&p=3697" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">Wise Account Portal</a>.</li>
       </ul>
-    `
+    
+      <h2>What the Wise Card Is</h2>
+      <p>The Wise debit card is a multi-currency card linked to a Wise account, designed to let you hold balances in several currencies and spend or withdraw in the local currency. The appeal is converting and spending without constantly moving money to a local account, and potentially reducing the cost of foreign transactions compared with some traditional cards.</p>
+      <h2>How It Works</h2>
+      <p>You add money to your Wise account, hold it in one or more currencies, and spend with the card. When you pay abroad, the card converts at the applicable rate and fee structure. ATM withdrawals follow the provider's limits and fees. Understanding how conversion and fees apply at the point of sale or withdrawal is key to knowing the real cost.</p>
+      <h2>Fees and the Exchange Rate</h2>
+      <p>Check the exchange-rate margin, ATM fees and withdrawal limits, any card fees, and fees for certain currencies or amounts. The cost depends on the currency, the amount, and how you use the card. Compare the effective cost on a realistic trip rather than a single advertised rate.</p>
+      <h2>Where It Works Well — and Its Limits</h2>
+      <p>The card can be convenient where accepted and where you hold or can convert the right currency. Limits include ATM withdrawal caps, acceptance in some places, and the need to have funds or a usable balance in the right currency. Check the current terms for your country and the currencies you use.</p>
+      <h2>Security and Protections</h2>
+      <p>Use a strong PIN, enable transaction alerts, and keep the card secure. Understand the provider's liability and dispute process, and keep backups of important cards and accounts. A travel card is a tool, not a guarantee — pair it with basic security practices.</p>
+      <h2>Setup and Usage Tips</h2>
+      <p>Set up the card, verify your account, and test a small transaction. Keep a backup payment method. Monitor balances and conversion, and check fees before larger withdrawals or purchases. Know how to lock or replace the card if it is lost.</p>
+      <h2>Pros and Cons</h2>
+      <p>Pros can include multi-currency convenience and potentially lower costs for some spending. Cons can include fees, limits, acceptance variation, and the need to understand the conversion. Compare the total cost for your trip.</p>
+      <h2>Who Should Use It</h2>
+      <p>It can suit travellers who spend in multiple currencies and want a multi-currency card, especially if they understand the fees. Keep a backup card and a local payment option.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Is it cheaper than a normal card?</strong> It depends on the rate, fees, and your usage — compare. <strong>Can I withdraw cash anywhere?</strong> Within limits and where ATMs accept the card — check. <strong>What if it is lost?</strong> Use the app to lock/replace it and follow the provider's process.</p>
+      <h2>Bottom Line</h2>
+      <p>A multi-currency card like Wise can simplify spending abroad, but the real cost depends on the rate, fees, limits, and your usage. Understand the mechanics, keep a backup, and compare the total cost for your trip.</p>
+      <h2>Using the Card Across Countries</h2>
+      <p>Check which currencies you can hold and spend, and how conversion works when you pay in a currency you do not hold. Some trips may be cheaper if you hold the local currency; others may not be supported. Plan around the currencies on your itinerary and keep a backup card for places where acceptance or limits are a concern.</p>
+      <h2>If a Transaction Is Declined</h2>
+      <p>A decline can happen for limit, verification, or bank-security reasons. Check the amount against your limits, ensure the account is verified, and try another method. Contact support if a legitimate payment is declined, and keep records. Do not assume the card is at fault without checking.</p>
+
+      <h2>Holding and Switching Currencies</h2>
+      <p>Holding the right currency can reduce conversion at the point of sale, but it ties up funds and may earn little or no interest. Switch only as needed, and check any fees or limits for holding and converting. For short trips, a simple approach — spend and convert as you go — may be easier than managing multiple balances.</p>
+      <h2>Records and Keeping Track</h2>
+      <p>Keep receipts and a simple record of significant transactions, especially for larger trips or expenses you may need to claim or reconcile. Understand how the provider reports activity and keep your login details secure. Good records make disputes and budgeting easier.</p>
+
+      <h2>When to Keep the Card vs a Backup</h2>
+      <p>Use the multi-currency card for everyday foreign spending where it fits, but keep a backup card and a way to pay locally. A backup protects you if the primary is declined, lost, or blocked, and it covers places where acceptance or limits are a concern. The goal is redundancy, not dependence on one card.</p>
+`
   },
   {
     id: 'nordvpn-travel-threat-defence',
@@ -1636,7 +1698,38 @@ export const ARTICLES: Article[] = [
       
       <h2>The Secret Hack: Saving Hundreds on Flight Bookings</h2>
       <p>Airlines use dynamic pricing based on your physical location. By clearing browser cookies, opening an incognito session, and switching your virtual IP to a lower-income country like India or Turkey on NordVPN, you can often unlock deep fare discounts on identical flight itineraries. Unlock this geo-arbitrage advantage and secure your travel internet now via the <a href="https://tp.media/r?marker=685596&p=5328" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">NordVPN Threat Shield</a>.</p>
-    `
+    
+      <h2>Why Public Wi-Fi Is Risky</h2>
+      <p>Airport, café, and hotel Wi-Fi can be untrusted. Risks include rogue hotspots that mimic legitimate networks, interception of unencrypted traffic, and man-in-the-middle attempts. Not every public network is dangerous, but the risk is higher on open networks, especially for sensitive logins and payments.</p>
+      <h2>What a VPN Does — and Does Not Do</h2>
+      <p>A VPN encrypts traffic between your device and the VPN server, which can help protect data on untrusted networks and hide your IP from the sites you visit. It is not a complete security solution: it does not replace updates, strong passwords, two-factor authentication, or common sense. A VPN also does not make you invisible to a determined adversary, and it cannot fix malware or phishing.</p>
+      <h2>Using a VPN While Travelling</h2>
+      <p>Connect before using sensitive services on a public network, and prefer HTTPS sites regardless. Be aware of split-tunneling settings and which apps route through the VPN. On some networks, a VPN may be restricted or interfere with local services; know how to disconnect safely.</p>
+      <h2>Geo-Arbitrage: What It Is and the Cautions</h2>
+      <p>Geo-arbitrage means using a VPN to appear in another region to access lower prices or regional content. It can violate the terms of service of many services, and pricing differences may not be worth the risk or legal/contractual issues. Treat it with caution: understand the terms, and do not assume it is acceptable or safe.</p>
+      <h2>Airport Wi-Fi Best Practices</h2>
+      <p>Prefer your mobile data or a trusted hotspot for sensitive tasks. Avoid logging into banking or sensitive accounts on open Wi-Fi if you can. Disable auto-connect to open networks, use HTTPS, and keep your device updated. If you must use public Wi-Fi, use a reputable VPN and avoid unnecessary sensitive activity.</p>
+      <h2>Device Hygiene</h2>
+      <p>Keep your device and apps updated, use strong unique passwords and two-factor authentication, back up important data, and enable device encryption. These matter more than any single tool. A VPN complements good hygiene; it does not replace it.</p>
+      <h2>Limits of a VPN</h2>
+      <p>A VPN does not protect against malware, phishing, or a compromised device, and it does not make all public Wi-Fi safe by itself. Choose a reputable provider, understand its privacy policy, and remember that the VPN provider itself can see your traffic unless you trust it.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Do I need a VPN on my phone?</strong> It can help on untrusted networks, but good security matters more. <strong>Is a VPN legal?</strong> It depends on your location and use — check the rules. <strong>Can geo-arbitrage get me in trouble?</strong> It may breach terms or have legal implications — be cautious.</p>
+      <h2>Bottom Line</h2>
+      <p>A VPN can add a layer of protection on untrusted networks, especially for sensitive traffic, but it is not a complete shield. Combine it with updates, strong authentication, and good habits, and treat geo-arbitrage with caution about terms and legality.</p>
+      <h2>Choosing a VPN and Red Flags</h2>
+      <p>If you use a VPN, choose a reputable provider with a clear privacy policy and a track record. Be wary of free VPNs that may monetise your data or have weak practices. Understand the jurisdiction, logging claims, and how the service handles your traffic. A VPN is a tool — trust and transparency matter.</p>
+      <h2>A Travel Checklist for Devices and Connections</h2>
+      <p>Before you go: update your device and apps, enable two-factor authentication, back up important data, and know how to use a hotspot if needed. On the road, prefer your own data for sensitive tasks, avoid auto-connect to open networks, and use a VPN where it adds value. Keep a backup connection and contact method.</p>
+
+      <h2>Common Myths About VPNs</h2>
+      <p>Myths include that a VPN makes you fully anonymous, that it blocks all malware, or that you always need it. In reality, a VPN encrypts traffic to the VPN server and can help on untrusted networks, but it does not stop phishing, malware, or a compromised device, and it is not needed for every connection. Use it where it helps, alongside good security.</p>
+      <h2>When a VPN Is the Wrong Tool</h2>
+      <p>A VPN is not a substitute for updating software, using strong authentication, or avoiding suspicious links. It may also conflict with some network services or be restricted in certain places. If your concern is a specific risk — like untrusted Wi-Fi — a VPN can help, but address the root risk with good habits and, where needed, your mobile data instead.</p>
+
+      <h2>A Simple Rule of Thumb</h2>
+      <p>If you are doing something sensitive — banking, work, or accessing private accounts — prefer your mobile data or a trusted hotspot over open Wi-Fi, and use a VPN if you do use public networks. For casual browsing, the risk is lower. Match the effort to the sensitivity of the task.</p>
+`
   },
   {
     id: 'world-nomads-adventure-insurance',
@@ -1951,7 +2044,36 @@ export const ARTICLES: Article[] = [
 
       <h2>A Critical Survival Guide: Bypassing Airport ATM Scams</h2>
       <p>When withdrawing currency from beach or airport terminals, the ATM computer will ask: "Would you like our system to convert this transaction into your home currency for you?" <strong>ALWAYS DECLINE</strong>. This is a scam known as Dynamic Currency Conversion (D DCC), which adds markups of up to 15% onto your withdrawal. Always select to be charged in the <strong>Local Currency</strong> of the country you are in, and let your <a href="https://tp.media/r?marker=685596&p=3697" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline">Wise Card</a> handle the conversion at true market rates. Create your free Wise account today via the <a href="https://tp.media/r?marker=685596&p=3697" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">Wise Portal</a>.</p>
-    `
+    
+      <h2>What Each One Is</h2>
+      <p>Wise and Revolut are multi-currency money apps that offer accounts, cards, and currency conversion, aimed at people who spend, travel, or transfer across borders. They are not the same as a traditional bank account, though each may offer banking-like features in some regions. The core appeal is holding and spending multiple currencies and converting at a rate that is often close to the mid-market rate, with fees layered on top.</p>
+      <h2>Core Features Compared</h2>
+      <p>Both typically offer multi-currency balances, a debit card, ATM access, and the ability to send money. Differences appear in card design, ATM limits, whether you can hold and spend many currencies, app features, and which countries and currencies are supported. Compare the features that matter to your trips: how many currencies, card acceptance, ATM access, and how you receive or send money.</p>
+      <h2>Fees: What to Compare</h2>
+      <p>Look at the exchange-rate margin (how far above the mid-market rate the provider charges), ATM fees and withdrawal limits, card fees, monthly or subscription costs, and fees for sending or receiving money. The headline "zero fee" claim often depends on the currency, amount, and method. Compare the total cost for a realistic trip, not just the advertised rate.</p>
+      <h2>Rate Transparency and How They Make Money</h2>
+      <p>Many multi-currency providers make money on the exchange-rate spread and fees rather than a flat charge. Check whether the rate shown is close to the mid-market rate and what margin applies. Understanding the spread helps you compare offers fairly: a "no fee" conversion can still include a margin.</p>
+      <h2>Sending, Receiving, and Compliance</h2>
+      <p>Both may let you send and receive money and hold local account details in some regions, subject to verification and local rules. Identity verification, source-of-funds checks, and country restrictions apply. Confirm what is supported for your country and the currencies you need, and keep your documents ready.</p>
+      <h2>Which Should You Choose?</h2>
+      <ul>        <li><strong>Frequent multi-currency spending and transfers:</strong> compare both on the currencies and flows you actually use.</p>        <li><strong>Card and ATM focus:</strong> compare ATM limits, fees, and acceptance.</p>        <li><strong>Sending money to others:</strong> compare transfer fees, speed, and supported routes.</p>      </ul>
+      <p>Match the app to your spending, transfer, and currency needs, then verify the current fees and limits before relying on it.</p>
+      <h2>Pros and Cons</h2>
+      <p>Both can reduce friction and cost for multi-currency use, but fees, limits, and supported features vary. Consider the spread, ATM charges, card acceptance, and how each handles your country and currencies. The better choice depends on your specific trips and flows.</p>
+      <h2>Practical Tips</h2>
+      <ul>        <li>Compare the exchange-rate margin, not just the fee label.</p>        <li>Check ATM limits and fees for your likely withdrawals.</p>        <li>Verify supported currencies and your country's rules.</p>        <li>Keep a backup payment method.</p>      </ul>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Are they free?</strong> Often low-cost, but fees and margins apply — check the specifics. <strong>Can I use them abroad?</strong> Usually, subject to acceptance and limits — verify. <strong>Do they replace a bank?</strong> They can complement one; keep a backup account.</p>
+      <h2>Bottom Line</h2>
+      <p>Both Wise and Revolut can be useful for multi-currency travel and transfers. Compare the exchange-rate margin, ATM and card fees, supported currencies and countries, and your actual flows, then choose the one that fits your spending and sending needs.</p>
+      <h2>Testing the Real Cost on a Small Trip</h2>
+      <p>Do a small test: make a purchase and an ATM withdrawal in a foreign currency, then compare the amount charged, the rate applied, and any fees against the mid-market rate. That reveals the real cost for your usage. Repeat with a realistic amount, because limits and tiers can change the outcome.</p>
+      <h2>Account Security and Backup</h2>
+      <p>Use strong unique passwords, two-factor authentication, and transaction alerts. Keep a backup payment method and know how to restore access if an account is locked. Understand the provider's support and dispute process before you rely on it while travelling.</p>
+
+      <h2>When a Traditional Card or Bank May Still Be Better</h2>
+      <p>A bank card or traditional account can be better for some needs: strong local protections, integration with existing banking, or support you already rely on. Many travellers use both — a travel card for foreign spending and a bank for local bills and backups. Decide based on your existing arrangements and the total cost of each option.</p>
+`
   },
   {
     id: 'expedia-hotel-bundle-secret-unlocked',
