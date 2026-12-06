@@ -783,7 +783,30 @@ export const ARTICLES: Article[] = [
           <p class="mt-2 text-sm text-gray-700">Localrent is often cheaper for the same car because you're booking directly with a local supplier, skipping the broker markup. Big rental companies add corporate fees, higher insurance charges, and rigid deposit rules. The savings are most noticeable in smaller destinations like Montenegro, Georgia, or Greece, where local operators undercut the big brands by 20-40%.</p>
         </details>
       </div>
-    `
+    
+      <h2>What International Ground Logistics Covers</h2>
+      <p>International ground logistics is the umbrella for getting people and bags from point to point by land: car rentals, private transfers, shared shuttles, and multi-country routes. It matters when air travel ends and you need to reach a hotel, a border, or a multi-stop itinerary. The right mix depends on distance, group size, luggage, budget, and how much flexibility you need.</p>
+      <h2>Rent vs Transfer vs Public Transport</h2>
+      <p>A car rental gives flexibility for multi-stop trips and groups, but you handle driving, parking, and insurance. Private transfers are convenient for point-to-point moves, especially with luggage or after a long flight. Shared shuttles can be cheaper but less flexible. Public transport can be economical where it exists. Compare the total cost, time, and comfort for each leg.</p>
+      <h2>Cross-Border Rental Rules</h2>
+      <p>Taking a rental across a border is not always allowed and may require notification, extra insurance, or a fee. Check the rental agreement and insurance for cross-border use, and confirm which countries are covered. Rules can vary by provider and route, so verify before you travel rather than assuming.</p>
+      <h2>Transfers: Shared vs Private</h2>
+      <p>Shared transfers can reduce cost but may involve waiting or multiple stops. Private transfers cost more but offer direct, schedule-friendly service. Consider your urgency, group size, luggage, and whether you value flexibility or cost. Book ahead during peak periods.</p>
+      <h2>Documents, Insurance, and Liability</h2>
+      <p>Keep the documents you need for rentals and transfers, and understand the insurance and liability terms. For rentals, check cross-border and excess rules; for transfers, confirm what is covered. Keep confirmations and emergency contacts.</p>
+      <h2>Route and Timing Considerations</h2>
+      <p>Plan routes with realistic times, especially for multi-country or mountain legs, and account for borders, seasonal conditions, and traffic. Build in buffer and confirm any pickup details. For complex itineraries, consider a local operator who knows the routes.</p>
+      <h2>Comparing Costs</h2>
+      <p>Compare the all-in cost: rental base and fees, fuel, insurance, cross-border charges, parking; transfer fares and any waiting; and your time. A cheap option that costs you hours or adds risk may not be the best value.</p>
+      <h2>Common Mistakes</h2>
+      <p>Common errors include assuming cross-border use is allowed, underestimating transfer time, and not checking insurance or excess. Confirm the rules and totals before booking, and keep documentation.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Should I rent or take a transfer?</strong> It depends on your route, group, and flexibility needs. <strong>Can I take a rental across a border?</strong> Only if the agreement and insurance allow — check first. <strong>How far ahead should I book?</strong> Peak periods and complex routes may need earlier booking.</p>
+      <h2>Bottom Line</h2>
+      <p>International ground logistics works best when you match the mode to each leg: rent for flexible multi-stop trips, use transfers for point-to-point moves, and compare the all-in cost, time, and insurance. Confirm cross-border rules and keep documentation.</p>
+      <h2>A Simple Planning Template</h2>
+      <p>For each leg, note the mode, the pickup and drop-off, the expected time, the cost (including fees and insurance), and the backup plan. Compare the options side by side. This keeps a multi-leg trip organised and helps you spot where a transfer, rental, or different route makes more sense.</p>
+`
   },
   {
     id: 'localrent-cars-deposit-secrets',
@@ -962,7 +985,38 @@ export const ARTICLES: Article[] = [
       </ul>
       <h2>Secure Zero-Mark Car Rental Experiences</h2>
       <p>By protecting yourself with localized platforms, you enjoy amazing freedom of movement without the fear of bogus cleaning fees or exaggerated paint scratch claims upon return.</p>
-    `
+    
+      <h2>Why These Regions Deserve Extra Planning</h2>
+      <p>Montenegro, Greece, and Georgia mix coastal, urban, and mountain environments, and driving conditions and rules can vary from place to place. Long transfers, seasonal roads, and different border and rental rules mean a little planning goes a long way. The goal is to understand the documents, insurance, and inspection steps before you drive, so a small issue does not become a trip disruption.</p>
+      <h2>Documents and Driving Requirements</h2>
+      <p>Check what licence, identification, and any international driving permit your rental and the countries require, and confirm your licence is valid for the vehicle and the areas you plan. Carry the rental agreement, your licence, and other required documents at all times. Rules can differ, so verify current requirements for your route before you travel.</p>
+      <h2>Road Conditions and Driving Style</h2>
+      <p>Roads and driving norms vary, including mountain routes, coastal roads, and urban traffic. Allow extra time for longer transfers, watch for seasonal road conditions, and drive to suit the conditions. If a route looks demanding, consider whether a driver or a different transport option suits you better.</p>
+      <h2>Inspect the Car and Document It</h2>
+      <p>At pickup, inspect the car thoroughly, photograph existing damage from multiple angles, and note the fuel level and mileage. Confirm the agreed fuel policy and return conditions. Clear photos and a written record protect you if a damage claim arises.</p>
+      <h2>Insurance and Excess</h2>
+      <p>Understand what insurance is included, what the excess is, and whether cross-border use is covered. Some policies restrict certain routes or vehicles outside the rental country. Check the terms for your specific itinerary, and consider whether additional cover is appropriate — read what it does and does not include.</p>
+      <h2>Police Stops and Paperwork</h2>
+      <p>Carry your documents and rental agreement, and be polite and cooperative if stopped. Know where the documents are kept. If asked for information, provide it clearly and keep copies of any paperwork. Follow local instructions.</p>
+      <h2>Routes, Borders, and Breakdowns</h2>
+      <p>Plan routes with buffer time, especially for multi-country or mountain transfers, and check any cross-border rules with the rental company. If the car breaks down, follow the rental company's instructions, keep your location safe, and document everything. Keep emergency contacts handy.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Can I take the car across borders?</strong> It depends on the rental agreement and insurance — check before you go. <strong>What if there is damage?</strong> Document it at pickup and follow the claims process. <strong>Do I need an international permit?</strong> It depends on your licence and the country — verify current requirements.</p>
+      <h2>Bottom Line</h2>
+      <p>Car rental in these regions is manageable with the right preparation: confirm documents and cross-border rules, understand insurance and excess, inspect and photograph the car, and plan routes with buffer. A little paperwork and documentation prevents most surprises.</p>
+      <h2>Seasonal and Weather Considerations</h2>
+      <p>Weather and seasons can affect driving and road conditions, from rain and wind to colder periods in some areas. Check seasonal guidance and forecasts for your route, and adjust plans for conditions that may slow you down. Coastal and mountain areas can behave differently, so plan for the specific places you will visit.</p>
+      <h2>Emergency and Breakdown Steps</h2>
+      <p>If the car breaks down, pull over safely, turn on warning lights where appropriate, and contact the rental company or local assistance. Keep yourself and passengers safe, document the situation, and follow the provider's instructions. Keep emergency and assistance contacts saved before you travel.</p>
+      <h2>Budget and Planning Checklist</h2>
+      <p>Budget for the rental, insurance or excess, fuel, tolls or permits where relevant, parking, and a buffer. Confirm what is included and what you will pay at pickup or return. A simple checklist — documents, insurance, inspection, route, and contacts — keeps the trip predictable.</p>
+
+      <h2>Accessibility and Special Requirements</h2>
+      <p>If you or a passenger needs specific assistance or equipment, confirm it with the rental provider in advance and check what is available. Requirements and vehicle options vary, so ask early and get confirmation. Clear communication helps ensure the car and arrangements suit your needs.</p>
+
+      <h2>Planning Day Trips and Long Transfers</h2>
+      <p>Mix day trips with longer transfers, and avoid over-scheduling. Short day trips let you explore without eating the day, while long transfers need realistic time and rest. Check the route and conditions, plan stops where sensible, and keep a buffer for delays. A flexible plan is usually more enjoyable than a packed one.</p>
+`
   },
 
   // ==========================================
@@ -2010,7 +2064,38 @@ export const ARTICLES: Article[] = [
 
       <h2>A Real-World Operating Review from Tbilisi and Montenegro</h2>
       <p>We tested Localrent's local networks across Georgia and Montenegro. Within 3 minutes of airport arrival, a local provider greeted us at the terminal, finalized a paper contract, and delivered a spotless 4WD SUV directly into our hands. Skip the corporate queues and review direct vehicles via the <a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">Localrent Network Portal</a>.</p>
-    `
+    
+      <h2>What to Expect on LocalMarketplace-Style Listings</h2>
+      <p>Local marketplaces connect you with local hosts or suppliers, so listings can vary widely in vehicle, terms, and service. The "secrets" are mostly about reading the specifics: the actual car, the deposit and insurance terms, the fuel and cleaning policy, and the pickup and return arrangements. Compare the details, not just the headline price.</p>
+      <h2>Vetting the Listing and Host</h2>
+      <p>Read recent reviews for patterns about vehicle condition, cleanliness, communication, and the return process. Check the photos for the actual car, and confirm the key details in writing where possible. A listing with clear information and consistent recent reviews is usually a better sign than a vague, overly cheap one.</p>
+      <h2>Total Cost and Hidden Fees</h2>
+      <p>Compare the full cost: base rate, any fees, fuel policy, cleaning, one-way charges, additional-driver costs, and cross-border fees if relevant. A lower base rate can be offset by fees or a different fuel policy. Confirm the total before you commit, and ask about anything unclear.</p>
+      <h2>Insurance and Excess</h2>
+      <p>Understand what insurance is included and what the excess is, and whether additional cover is available. Because vehicles and hosts can vary, read the specific listing's protection terms rather than assuming a standard policy. Keep documentation and inspect the car at pickup.</p>
+      <h2>Pickup, Return, and Inspection</h2>
+      <p>Confirm where and when you can pick up and return the car, and check the fuel and cleaning expectations. At pickup, inspect the car, photograph existing damage, and confirm the return process. Keep the booking confirmation and any messages.</p>
+      <h2>Cross-Border and Route Rules</h2>
+      <p>If your plan includes crossing borders or driving in different regions, confirm whether the rental allows it and whether extra insurance or fees apply. Rules can vary, so check with the provider and follow local requirements. Plan routes with buffer and seasonal conditions in mind.</p>
+      <h2>Common Mistakes</h2>
+      <p>Common errors include assuming a low price means low total cost, missing the deposit or excess terms, and not inspecting the car. Read the listing carefully, ask questions before booking, and document everything at pickup and return.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Is LocalRent safe?</strong> It uses listings and platform safeguards; read reviews and terms. <strong>Can I cross borders?</strong> Confirm with the provider — it may not be allowed. <strong>What if the car has an issue?</strong> Contact the provider/host promptly and document everything.</p>
+      <h2>Bottom Line</h2>
+      <p>Local hire can be a good fit for flexible, local trips, but the details decide the value. Vet the listing, compare the full cost, understand insurance and cross-border rules, and inspect the car. Clear communication and documentation prevent most problems.</p>
+      <h2>Communication and Confirming in Writing</h2>
+      <p>Keep key details in writing where possible: the car, the total price, the deposit, insurance and excess, pickup and return, and any cross-border plans. Clear messages prevent misunderstandings. If something is verbal, follow up with a message to confirm.</p>
+      <h2>When to Walk Away</h2>
+      <p>Consider walking away if a listing is vague, the reviews show repeated issues, the terms are unclear, or the price seems too good to be true. A little caution protects you from a frustrating rental. Trust patterns in reviews and the clarity of the listing over a low headline price.</p>
+
+      <h2>How to Handle a Problem During the Rental</h2>
+      <p>If something goes wrong — a breakdown, a damage dispute, or a booking issue — contact the provider or host promptly, document everything with photos and notes, and follow their process. Keep a timeline and copies of messages. A calm, documented response usually resolves issues faster and protects your position.</p>
+
+      <h2>Privacy, Valuables, and Vehicle Security</h2>
+      <p>Do not leave valuables visible in the car, and secure them when you stop. Follow the host's or provider's guidance on parking and vehicle security. If something is stolen or damaged, report it promptly, document it, and follow the agreed process. Good habits protect both your belongings and the vehicle.</p>
+<h2>When Plans Change</h2>
+      <p>If your plans shift — a delayed flight, a change of dates, or a different route — contact the provider as early as possible and confirm what changes are allowed and any cost. Clear, early communication usually gives you more options than a late request. Keep the new arrangements in writing.</p>
+`
   },
   {
     id: 'airhelp-flight-compensation-us-eu-acts',
@@ -2695,7 +2780,38 @@ export const ARTICLES: Article[] = [
 
       <h2>Now Plan the Whole Trip, Not Just the Car</h2>
       <p>A rental car is one piece. The rest of the journey — flying in, the Tbilisi airport transfer, a Georgia eSIM, leaving your bags at City Blommor, where to stay, and the EU261 claim if your return flight is delayed — is all on one page: <a href="/georgia-tbilisi-complete-travel-guide" class="text-brand-orange hover:underline font-bold">The Complete Trip to Georgia: Tbilisi in 5 Days</a>.</p>
-    `
+    
+      <h2>What This Guide Covers</h2>
+      <p>This guide looks at how to evaluate car-rental options in Tbilisi and Georgia through a LocalRent-style marketplace lens: how to read reviews, what a good listing looks like, and how the rental model works in practice. The aim is to help you compare listings on the things that matter — vehicle, terms, protection, and total cost — rather than the price alone.</p>
+      <h2>How to Read Reviews</h2>
+      <p>Look for patterns rather than single stars: recent reviews about vehicle condition, cleanliness, communication, and the return process matter most. Note whether reviewers mention hidden fees, deposit issues, or roadside help. A mix of positive and critical reviews with specific details is often more useful than a perfect average.</p>
+      <h2>What a Good Listing Looks Like</h2>
+      <p>A strong listing gives clear photos of the actual car, the model and year, the transmission, and the fuel policy. It states the deposit and insurance terms, the pickup and return process, and any restrictions. Vague listings or stock photos that do not match the car are a caution sign.</p>
+      <h2>Vehicle Choice for Georgian Roads</h2>
+      <p>Consider your route and season when choosing a car. Some areas and conditions may favour a certain vehicle type or comfort level, and mountain or longer transfers may need more planning. Match the car to your actual driving, and confirm any requirements for the vehicle you book.</p>
+      <h2>Deposit, Insurance, and Excess</h2>
+      <p>Check the deposit or hold, the insurance included, and the excess. Understand what happens if there is damage or a claim, and whether additional cover is available. Because terms can vary by listing, read the specific terms rather than assuming a standard policy.</p>
+      <h2>Pickup, Return, Fuel, and Cleaning</h2>
+      <p>Confirm pickup and return locations and hours, the fuel policy, and cleaning expectations. At pickup, inspect and photograph the car, and note the fuel level and mileage. Keep the booking confirmation and follow the return process carefully.</p>
+      <h2>Cross-Border and Regional Driving</h2>
+      <p>If you plan to drive beyond Tbilisi or across regions, confirm whether the rental allows it and what insurance or fees apply. Check route and seasonal conditions, and plan with buffer. Cross-border rules can be specific, so verify before you travel.</p>
+      <h2>A Quick Decision Checklist</h2>
+      <ul>        <li>Clear photos of the actual car and a specific model/year.</p>        <li>Recent reviews with specifics on condition and service.</p>        <li>Deposit, insurance, and excess terms stated clearly.</p>        <li>Fuel, cleaning, and return policies understood.</p>        <li>Cross-border rules confirmed if needed.</p>      </ul>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Are reviews reliable?</strong> Read recent, specific reviews and look for patterns. <strong>Is the deposit refundable?</strong> Check the terms and the return conditions. <strong>What if the car is not as described?</strong> Document it and contact the provider promptly.</p>
+      <h2>Bottom Line</h2>
+      <p>Choosing a LocalRent-style rental in Tbilisi and Georgia comes down to reading the listing and reviews carefully, understanding the money terms, and documenting the car. A clear, specific listing with consistent reviews and understood terms is the best sign.</p>
+      <h2>Using the Review Model for a Multi-Stop Trip</h2>
+      <p>If your trip spans several places, check that the rental terms match your whole plan — including any cross-region or cross-border moves. Read reviews from travellers with similar routes, and confirm the vehicle and insurance fit your use. A listing that fits a short city stay may not suit a multi-stop road trip.</p>
+      <h2>Deposit and Claim Scenarios</h2>
+      <p>Understand how the deposit or hold works and how claims are handled if there is damage or a dispute. Keep your inspection photos and the return confirmation. If a claim arises, follow the provider's process and keep a clear record of everything.</p>
+
+      <h2>Final Pre-Departure Checklist</h2>
+      <p>Before you leave, confirm the booking, the pickup details, the total price and deposit, the insurance and excess, and the fuel and return policy. Save the confirmation and contacts, and check your documents. A quick final check prevents day-of surprises and helps the rental go smoothly.</p>
+
+      <h2>Choosing the Right Pickup Time</h2>
+      <p>Pickup timing affects your day and stress level. Choose a time that fits your arrival and gives you buffer, and confirm the location and hours. If you are arriving late or from a distance, check whether the provider can accommodate it. A realistic pickup time avoids rushing and last-minute issues.</p>
+`
   },
   {
     id: 'expedia-discount-dynamic-bundling-algorithm-hacks',
