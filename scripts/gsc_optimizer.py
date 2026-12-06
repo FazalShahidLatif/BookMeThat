@@ -13,7 +13,7 @@ from urllib.parse import quote
 from google.auth.transport.requests import Request
 
 SERVICE_ACCOUNT_FILE = r"C:/Users/accts/scratchpad/bookmethat-513700-bef4fc9592b9.json"
-API_KEY = "AIzaSyDu1Ju-GbEagxL-tDC08pGIVulfruQpYbQ"
+API_KEY = os.environ.get("GOOGLE_API_KEY", "")
 SITE_URL = "https://www.bookmethat.com"
 INDEXING_API_URL = "https://indexing.googleapis.com/v3/urlNotifications:publish"
 GSC_SEARCH_ANALYTICS = "https://searchconsole.googleapis.com/webmasters/v3/sites/{site}/searchAnalytics/query"
@@ -165,7 +165,7 @@ def optimize_indexing():
     print("BookMeThat - GSC Optimization & Indexing")
     print("=" * 60)
     print(f"\nTarget: {SITE_URL}")
-    print(f"API Key: {API_KEY[:10]}...{API_KEY[-5:]}")
+    print("GOOGLE_API_KEY loaded:", bool(API_KEY))
     print("=" * 60)
     
     # 1. Get current page metrics

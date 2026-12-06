@@ -42,7 +42,10 @@ def load_config():
 
 
 def serp_api_key(cfg):
-    """Read the key, with a fallback to serp-api.txt if no config file."""
+    """Read the key from the environment first, then config, then serp-api.txt."""
+    key = os.environ.get("SERP_API_KEY")
+    if key:
+        return key
     key = cfg.get("api_key")
     if key:
         return key

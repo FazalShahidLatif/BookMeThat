@@ -15,3 +15,6 @@ SERP-RANKING-DIGEST-*.md
 # Temporary local verification assets (not part of the website)
 scripts/branding-assets/
 .vercel
+
+# Machine-specific Google config (client IDs / local paths) - keep local
+scripts/google-cloud-config.json

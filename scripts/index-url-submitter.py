@@ -9,7 +9,9 @@ import sys
 import json
 
 # Load API key from the user-provided file
-API_KEY = "AIzaSyDu1Ju-GbEagxL-tDC08pGIVulfruQpYbQ"
+API_KEY = os.environ.get("GOOGLE_API_KEY", "")
+if not API_KEY:
+    sys.exit("ERROR: Set the GOOGLE_API_KEY environment variable before running.")
 INDEXING_API_URL = "https://indexing.googleapis.com/v3/urlNotifications:publish"
 SITE_URL = "https://www.bookmethat.com"
 
@@ -85,7 +87,7 @@ if __name__ == "__main__":
     print("BookMeThat URL Indexing Utility")
     print("=" * 60)
     print(f"Target: {SITE_URL}")
-    print(f"API Key: {API_KEY[:10]}...{API_KEY[-5:]}")
+    print("GOOGLE_API_KEY configured:", bool(API_KEY))
     print("=" * 60)
     
     # Read URLs from command line argument or default from sitemap
