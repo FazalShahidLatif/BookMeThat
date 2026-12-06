@@ -494,3 +494,38 @@ ${sitemapEntries}
 fs.writeFileSync(path.join(distPath, 'sitemap.xml'), sitemapXml, 'utf-8');
 fs.writeFileSync(SITEMAP_PATH, sitemapXml, 'utf-8');
 console.log(`Generated sitemap.xml with ${pages.filter((pg) => !pg.noindex).length} indexable URLs.`);
+
+// ============================================================
+// Homepage: inject real content + keep meta so "/" is not a JS-only shell
+// ============================================================
+const HOME_CONTENT = `<h1>Plan a Cheaper, Smarter Trip</h1>
+  <p>BookMeThat compares travel eSIM data plans, direct local car and scooter rentals with low or zero deposits, and EU261 flight-delay compensation — so you see the real cost of a trip before you pay. Start with one of the three hubs below, or search what you need.</p>
+
+  <h2>Compare Before You Book</h2>
+  <ul>
+    <li><a href="/esim">Travel eSIM deals</a> — data prices and speeds by country and region, plus setup guides and how to keep your home number active for bank SMS.</li>
+    <li><a href="/car-rental">Car &amp; scooter rentals</a> — zero-hold companies, deposit policies, insurance included, and total-cost comparisons.</li>
+    <li><a href="/flights">Flight delay compensation</a> — EU261/UK261/US DOT eligibility, how much you can claim, and how to claim for free.</li>
+  </ul>
+
+  <h2>Popular Guides</h2>
+  <ul>
+    <li><a href="/best-esim-japan">Best eSIM for Japan</a> — tested plans and prices for a Japan trip.</li>
+    <li><a href="/saily-vs-airalo-esim-speed-performance-test">Saily vs Airalo</a> — real speed, latency and price-per-GB comparison.</li>
+    <li><a href="/discovercars-vs-localrent-vs-economybookings">DiscoverCars vs Localrent vs EconomyBookings</a> — which broker gives the best total and deposit terms.</li>
+    <li><a href="/airhelp-flight-delay-compensation-eu261-guide">EU261 flight delay compensation guide</a> — who qualifies and how to claim.</li>
+  </ul>
+
+  <h2>How We Choose</h2>
+  <p>We compare providers on the total price you actually pay, the deposit and cancellation terms, and whether the listed price is the price at the counter. Affiliate links do not change the price. Prices and policies change often, so confirm with the provider before booking.</p>
+`;
+
+{
+  let html = fs.readFileSync(path.join(distPath, 'index.html'), 'utf-8');
+  html = html.replace(
+    /(<div id="root">)[\s\S]*?(<\/div>\s*<\/body>)/,
+    function (_m, openTag, close) { return openTag + "\n" + HOME_CONTENT + "\n" + close; }
+  );
+  fs.writeFileSync(path.join(distPath, 'index.html'), html, 'utf-8');
+  console.log('Homepage content injected into dist/index.html');
+}
