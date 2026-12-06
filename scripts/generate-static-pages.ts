@@ -26,7 +26,7 @@ const template = fs.readFileSync(templatePath, 'utf-8');
 
 
 
-const pages: Array<{ path: string; title: string; description: string; noindex?: boolean }> = [
+const pages: Array<{ path: string; title: string; description: string; noindex?: boolean; content?: string }> = [
 
   {
 
@@ -34,8 +34,24 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     title: 'Travel Budget Planner & Vacation Estimator 2026 | BookMeThat',
 
-    description: 'Design custom travel itineraries and calculate real-time savings on regional cellular eSIM data, local car rentals, and airport transfers.'
+    description: 'Design custom travel itineraries and calculate real-time savings on regional cellular eSIM data, local car rentals, and airport transfers.',
 
+    content: `<h1>Travel Budget Planner &amp; Vacation Estimator</h1>
+      <p>Estimate the real cost of a trip before you book — eSIM data, a car or scooter, airport transfers, and daily spending — so your budget matches what the trip actually costs rather than what the flight ticket alone suggests.</p>
+      <h2>What Goes Into a Real Trip Budget</h2>
+      <ul>
+        <li><strong>Connectivity:</strong> a travel eSIM for data, priced per country or region.</li>
+        <li><strong>Ground transport:</strong> a rental car, scooter, or transfers.</li>
+        <li><strong>Stay and food:</strong> the largest line for most trips.</li>
+        <li><strong>Activities and insurance:</strong> tours, entries, and cover.</li>
+      </ul>
+      <h2>Start With</h2>
+      <ul>
+        <li><a href="/esim">Travel eSIM deals</a> — data costs by destination</li>
+        <li><a href="/car-rental">Car and scooter rentals</a> — deposits and total cost</li>
+        <li><a href="/flights">Flight delay compensation</a> — what to do if plans change</li>
+      </ul>
+      <p>Use these estimates as a planning frame, then confirm live prices with the providers before booking.</p>`,
   },
 
   {
@@ -44,8 +60,33 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     title: 'Car Rental With No Deposit 2026: Compare Zero-Hold Companies | BookMeThat',
 
-    description: 'Avoid the €3,000 card hold. Compare Localrent, QEEQ and Auto Europe car hire and find rentals with no credit card deposit at all.'
+    description: 'Avoid the €3,000 card hold. Compare Localrent, QEEQ and Auto Europe car hire and find rentals with no credit card deposit at all.',
 
+    content: `<h1>Direct Local Car Rentals &amp; Scooter Deals (No Credit Card Deposit)</h1>
+      <p>Book a car or scooter with the exact model you asked for, low or zero security deposits, and no surprise insurance upsells at the counter. This hub compares the broker networks and local rental companies that actually honor those terms, so you can compare rates on the same basis instead of guessing.</p>
+      <h2>What to Compare Before You Book</h2>
+      <ul>
+        <li><strong>Deposit policy:</strong> whether the hold is a true charge or an imprint, and when it releases.</li>
+        <li><strong>Insurance included:</strong> what the base rate covers versus what you must add at the desk.</li>
+        <li><strong>Vehicle accuracy:</strong> whether they guarantee the exact model or just a class.</li>
+        <li><strong>One-way and cross-border fees:</strong> the extras that quietly change the total.</li>
+      </ul>
+      <h2>Where to Compare</h2>
+      <ul>
+        <li><a href="/go/autoeurope">Auto Europe</a> — multi-country broker comparison</li>
+        <li><a href="/go/localrent">Localrent</a> — local companies, low-deposit rentals</li>
+        <li><a href="/go/economybookings">EconomyBookings</a> — budget brokers</li>
+        <li><a href="/go/bikesbooking">BikesBooking</a> — scooters and bikes</li>
+        <li><a href="/go/gettransfer">GetTransfer</a> — meet-and-greet transfers and rentals</li>
+        <li><a href="/go/qeeq">QEEQ</a> — price-drop protection on rentals</li>
+      </ul>
+      <h2>Guides</h2>
+      <ul>
+        <li><a href="/discovercars-vs-localrent-vs-economybookings">DiscoverCars vs Localrent vs EconomyBookings</a></li>
+        <li><a href="/localrent-cars-review-no-credit-card-deposits">Localrent: no credit card deposits</a></li>
+        <li><a href="/qeeq-car-rental-price-drop-protection-secrets">QEEQ price-drop protection</a></li>
+      </ul>
+      <p>Prices and deposit rules change often, so confirm the terms on the provider page before you pay. Some links are affiliate links; they do not change the price you pay.</p>`,
   },
 
   {
@@ -54,7 +95,32 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     title: 'Cheap Travel eSIM Deals 2026: Compare Saily, Airalo & Yesim | BookMeThat',
 
-    description: 'Compare cheap eSIM data plans for your destination. Real prices, real speeds and working discount codes for 150+ countries — updated every month.'
+    description: 'Compare cheap eSIM data plans for your destination. Real prices, real speeds and working discount codes for 150+ countries — updated every month.',
+    content: `<h1>Cheap Travel eSIM Deals 2026: Compare Saily, Airalo &amp; Yesim</h1>
+      <p>Compare cheap eSIM data plans for your destination. This hub gathers tested provider comparisons, setup guides and regional picks so you can choose the right plan before you fly. Prices and speeds are checked regularly, and every plan links to a full walkthrough.</p>
+
+      <h2>Most-Read eSIM Comparisons</h2>
+      <ul>
+        <li><a href="/saily-vs-airalo-esim-speed-performance-test">Saily vs Airalo: real speed, latency and price-per-GB test</a></li>
+        <li><a href="/drimsim-vs-airalo-saily-esim-roaming">Drimsim vs Airalo vs Saily: roaming costs compared</a></li>
+        <li><a href="/best-esim-japan">Best eSIM for Japan</a></li>
+        <li><a href="/best-esim-italy">Best eSIM for Italy</a></li>
+        <li><a href="/best-esim-usa">Best eSIM for the USA</a></li>
+        <li><a href="/best-esim-europe">Best eSIM for Europe (30+ countries)</a></li>
+      </ul>
+
+      <h2>Setup, Savings &amp; Keeping Your Number Active</h2>
+      <ul>
+        <li><a href="/step-by-step-esim-installation-manual">Step-by-step eSIM installation manual</a></li>
+        <li><a href="/keep-home-number-active-abroad-otp-sms-guide">Keep your home number active for bank 2FA SMS</a></li>
+        <li><a href="/cheap-regional-esim-southeat-asia-europe">Cheap regional eSIMs for Southeast Asia &amp; Europe</a></li>
+        <li><a href="/best-regional-esim-southeast-asia-saily-tour">Best regional eSIM for Southeast Asia (Saily tour)</a></li>
+        <li><a href="/yesim-mobile-deep-dive-review-unlimited-data">Yesim mobile deep dive: unlimited data</a></li>
+        <li><a href="/nomad-esim-review">Nomad eSIM review for digital nomads</a></li>
+      </ul>
+
+      <h2>How We Choose</h2>
+      <p>We compare providers on data price per GB, real-world speed and latency, coverage across the destinations you actually visit, and how easy activation is. Where a plan is part of a bundle or has a promo code, we say so. Links marked as affiliate may earn a commission, at no extra cost to you.</p>`
 
   },
 
@@ -64,8 +130,28 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     title: 'Flight Delay Compensation 2026: Claim Up To €600 Free | BookMeThat',
 
-    description: 'Claim up to €600 for a delayed or canceled flight. Check your eligibility in 30 seconds and learn how to claim free under EU261, UK261 and US DOT rules.'
+    description: 'Claim up to €600 for a delayed or canceled flight. Check your eligibility in 30 seconds and learn how to claim free under EU261, UK261 and US DOT rules.',
 
+    content: `<h1>EU261 Flight Delay Compensation &amp; Claim Help</h1>
+      <p>If your flight is delayed, canceled, or you were denied boarding, EU Regulation 261/2004 can entitle you to between €250 and €600 (roughly $270–$650) depending on the distance and how much you were delayed. This hub explains who qualifies, what counts, and how to claim — with partners that handle the paperwork for you.</p>
+      <h2>How Compensation Is Calculated</h2>
+      <ul>
+        <li><strong>Distance:</strong> under 1,500 km = €250; 1,500–3,500 km = €400; over 3,500 km = €600 (with extra bands for certain routes).</li>
+        <li><strong>Delay:</strong> 3+ hours at your final destination generally qualifies, subject to extraordinary-circumstances rules.</li>
+        <li><strong>Cancellation:</strong> usually eligible unless the airline proves extraordinary circumstances.</li>
+      </ul>
+      <h2>Claim Help</h2>
+      <ul>
+        <li><a href="/go/airhelp">AirHelp</a> — submit a claim and they handle the process</li>
+        <li><a href="/go/compensair">Compensair</a> — flight delay and cancellation claims</li>
+      </ul>
+      <h2>Guides</h2>
+      <ul>
+        <li><a href="/airhelp-flight-delay-compensation-eu261-guide">EU261 flight delay compensation guide</a></li>
+        <li><a href="/flight-delay-cancellation-refund-chargeback-guide">Delay, cancellation and chargeback guide</a></li>
+        <li><a href="/airhelp-assignment-agreements">AirHelp assignment agreements explained</a></li>
+      </ul>
+      <p>Rules vary by airline, route and circumstances, and extraordinary circumstances can reduce or remove entitlement. Check your specific case before claiming.</p>`,
   },
 
   {
@@ -116,8 +202,17 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     description: 'AI-assisted travel itinerary builder for flights, accommodations, and transit hubs with real-time saving hacks.',
 
-    noindex: true
+    noindex: true,
 
+    content: `<h1>AI-Powered Trip &amp; Route Planner</h1>
+      <p>Generate a practical trip plan: a suggested route, rough flight and stay budgets, and a day-by-day outline you can adjust. It is a planning starting point, not a booking engine — confirm prices and availability with the providers before you pay.</p>
+      <h2>What It Helps With</h2>
+      <ul>
+        <li>Picking a route and rough timing for your trip.</li>
+        <li>Estimating flight and accommodation ranges for your budget tier.</li>
+        <li>Suggesting where an eSIM, rental car, or transfer fits the plan.</li>
+      </ul>
+      <p>For connectivity costs, see the <a href="/esim">eSIM hub</a>; for ground transport, the <a href="/car-rental">car rental hub</a>.</p>`,
   },
 
   {
@@ -128,8 +223,17 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     description: 'Real-time interactive matrix comparing regional eSIM speeds, rental car deposit rules, and flight compensation win-rates.',
 
-    noindex: true
+    noindex: true,
 
+    content: `<h1>Travel Keyword &amp; Topic Insights</h1>
+      <p>A plain-language overview of the topics this site covers and how they cluster: travel eSIMs and regional data plans, direct local car rentals and deposits, and EU261 flight delay compensation. Use it to find the guide that matches what you are trying to figure out.</p>
+      <h2>Topic Areas</h2>
+      <ul>
+        <li><strong>Connectivity:</strong> eSIM providers, regional plans, setup, and keeping your home number active.</li>
+        <li><strong>Ground transport:</strong> car and scooter rentals, deposits, insurance, and transfers.</li>
+        <li><strong>Passenger rights:</strong> flight delays, cancellations, and claims.</li>
+      </ul>
+      <p>Start with the <a href="/esim">eSIM hub</a>, <a href="/car-rental">car rental hub</a>, or <a href="/flights">flights hub</a> depending on your trip.</p>`,
   },
 
   {
@@ -140,8 +244,11 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     description: 'Test your knowledge on flight passenger compensation rights, eSIM coverage, and rental car deposit secrets.',
 
-    noindex: true
+    noindex: true,
 
+    content: `<h1>Digital Nomad IQ Speed Challenge</h1>
+      <p>Test your travel-knowledge speed on eSIM data roaming, car-rental insurance, and flight-delay compensation. Answer as many as you can in the time given, then see where you landed and what to review.</p>
+      <p>It is a quick self-check, not a certification. For the details behind each answer, start with the <a href="/esim">eSIM hub</a>, the <a href="/car-rental">car rental hub</a>, and the <a href="/flights">flights hub</a>.</p>`,
   },
   {
 
@@ -164,7 +271,16 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     title: 'Frequently Asked Questions & Travel Guide | BookMeThat',
 
-    description: 'Answers to common questions about buying direct eSIMs, rental car zero deposit policies, and claiming flight delay compensation.'
+    description: 'Answers to common questions about buying direct eSIMs, rental car zero deposit policies, and claiming flight delay compensation.',
+    content: `<h1>Travel eSIM, Car Rental &amp; Flight Compensation FAQ</h1>
+      <p>Straight answers to the questions visitors ask most: how travel eSIMs work and activate, how to rent a car without a credit card deposit, and how much you can claim for a delayed or canceled flight under EU rules.</p>
+      <h2>eSIMs</h2>
+      <p>A travel eSIM activates digitally over the internet (QR code or app) and lets you use data without swapping your home SIM. Keep your home line active for bank SMS codes by following the keep-your-number guide.</p>
+      <h2>Car Rentals</h2>
+      <p>Some local rental companies let you reserve with a low or zero deposit and pay on arrival, and some guarantee the exact model rather than a class. Check the deposit method and insurance included before booking.</p>
+      <h2>Flight Compensation</h2>
+      <p>Under EU261, delays of 3+ hours at your final destination, cancellations, and denied boarding can qualify for €250–€600 depending on distance, subject to extraordinary-circumstances rules.</p>
+      <p>For step-by-step answers, see the <a href="/esim">eSIM hub</a>, the <a href="/car-rental">car rental hub</a>, and the <a href="/flights">flights hub</a>.</p>`,
   },
 ];
 
@@ -199,7 +315,10 @@ for (const art of ARTICLES) {
 
     description: art.metaDescription || art.summary || 'Comprehensive travel analysis and insider booking advice from BookMeThat.',
 
-    noindex: isNoIndex(slug)
+    noindex: isNoIndex(slug),
+
+    content: `<h1>${art.title}</h1>
+    ${art.content}`
 
   });
 
@@ -262,6 +381,15 @@ for (const page of pages) {
   }
 
 
+
+  if (page.content) {
+
+    html = html.replace(
+      /(<div id="root">)[\s\S]*?(<\/div>\s*<\/body>)/,
+      function (_m, openTag, close) { return openTag + '\n' + page.content + '\n' + close; }
+    );
+
+  }
 
   fs.writeFileSync(path.join(pageDir, 'index.html'), html, 'utf-8');
 

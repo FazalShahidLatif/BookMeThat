@@ -19,7 +19,7 @@ const ai = new GoogleGenAI({
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   // Intercept malformed URIs (e.g. %80 or invalid decoding) immediately to prevent 400 Bad Request errors on mobile or bot crawlers
   app.use((req, res, next) => {
@@ -53,7 +53,7 @@ async function startServer() {
   } else {
     // Serve static files from the build output directory
     const distPath = path.join(process.cwd(), "dist");
-    app.use(express.static(distPath, { index: false, dotfiles: "allow" }));
+    app.use(express.static(distPath, { index: false, dotfiles: "allow", redirect: false }));
   }
 
   // Serve static files from public directory as fallback (sitemaps, robots.txt, etc.)
@@ -601,6 +601,18 @@ async function startServer() {
 
     if (!validStaticPaths.includes(pathname) && !isArticle) {
       return res.redirect(301, "/");
+    }
+
+    // Serve the fully prerendered page (real content + JSON-LD) when the build produced one,
+    // instead of the JS shell. This is what makes pages indexable and readable by crawlers.
+    if (process.env.NODE_ENV === "production") {
+      const prerendered = path.join(process.cwd(), "dist", pathname, "index.html");
+      if (fs.existsSync(prerendered)) {
+        let html = fs.readFileSync(prerendered, "utf-8");
+        // Normalize canonical / og:url / JSON-LD hosts to the canonical www domain.
+        html = html.replace(/https:\/\/bookmethat\.com\//g, "https://www.bookmethat.com/");
+        return res.status(200).set({ "Content-Type": "text/html; charset=utf-8" }).end(html);
+      }
     }
 
     const url = req.originalUrl;

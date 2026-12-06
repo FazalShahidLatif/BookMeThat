@@ -8,6 +8,11 @@
       "statusCode": 301
     },
     {
+      "source": "/tag/:path*",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "statusCode": 301
