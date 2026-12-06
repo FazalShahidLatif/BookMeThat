@@ -1062,7 +1062,25 @@ export const ARTICLES: Article[] = [
       </ul>
 
       <p>This is the Georgia journey in one sentence: <strong>fly in, drive out, fly home, get paid for the delay.</strong> Do those seven things and the trip costs you almost nothing while it actually pays you.</p>
-    `,
+    
+      <h2>Best Time to Visit</h2>
+      <p>Georgia has varied geography and seasons, so the best time depends on where you go and what you want. Warmer months suit many outdoor and city plans, while cooler periods can be pleasant for sightseeing. Check current conditions and consider that local holidays and events can affect crowds and availability.</p>
+      <h2>Getting Around</h2>
+      <p>Tbilisi has local transport options, and the wider region is often explored by road or a mix of transport. For multi-stop trips, compare the time and cost of each option, and consider booking intercity travel ahead where helpful. Within cities, walking and local transport can cover many needs.</p>
+      <h2>Where to Stay</h2>
+      <p>In Tbilisi, areas differ in character and access to transport and sights. Read recent reviews, check location relative to what you plan to do, and confirm what is included. Consider whether you prefer a central, walkable base or somewhere quieter, and check amenities that matter to you.</p>
+      <h2>Food and Culture</h2>
+      <p>Georgian food and wine culture are a highlight. Explore local places, markets, and regional dishes, and take time to enjoy the social side of meals. Learn a few basic phrases and etiquette notes, and be respectful at religious and cultural sites.</p>
+      <h2>Safety and Practical Notes</h2>
+      <p>Use common sense with transport and belongings, especially in busy areas. Keep documents secure, check current travel advice, and consider travel insurance. Stay aware of local conditions and follow guidance, particularly for outdoor or remote plans.</p>
+      <h2>A Sample Route</h2>
+      <p>A flexible plan is a few days in Tbilisi for the city and culture, then time in surrounding regions for scenery and slower travel. Build in rest days and avoid overpacking the itinerary. Check transport times and book key transfers or stays ahead, especially in peak periods.</p>
+      <h2>Budget and Practical Tips</h2>
+      <p>Costs vary by style, season, and location. Budget for accommodation, transport, food, activities, and a buffer. Check payment norms and keep a mix of payment methods where useful. Pack for the weather and terrain you expect, and keep documents secure.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>How many days do I need?</strong> It depends on your base and pace; a few days in the city plus time in regions is a reasonable start. <strong>Do I need a car?</strong> It depends on your plan — compare with other transport. <strong>Is it safe for tourists?</strong> Use common sense and check current advice.</p>
+      <h2>Bottom Line</h2>
+      <p>Georgia rewards a pace that balances cities, food, and scenery. Plan the essentials, use practical transport, and leave room to explore. A relaxed, flexible trip usually suits the region best.</p>`,
   },
   {
     id: 'japan-tokyo-kyoto-complete-trip',
@@ -1129,7 +1147,25 @@ export const ARTICLES: Article[] = [
       </ul>
 
       <p>This is the Japan journey in one sentence: <strong>fly in, calculate the rail, forward the bags, tap the card, see it all.</strong> Get those eight things right and the trip runs itself.</p>
-    `,
+    
+      <h2>Best Time to Visit</h2>
+      <p>Japan has distinct seasons, and the best time depends on what you want. Spring and autumn are popular for weather and seasonal scenery, while summer can be hot and humid and winter brings colder conditions in some areas. Crowds and prices can rise around popular seasons, so check current conditions and plan accordingly.</p>
+      <h2>Getting Around</h2>
+      <p>Japan has an extensive rail network, and trains are a common way to move between cities and within them. IC cards and rail passes can help depending on your route and travel style. Within cities, public transport is extensive; walking is often best for short hops. Check the best options for your itinerary and consider a pass only if the routes fit.</p>
+      <h2>Where to Stay</h2>
+      <p>In Tokyo, areas differ in vibe and access to transport; in Kyoto, central locations suit sightseeing. Read recent reviews, check transport links, and confirm what is included. Consider whether you prefer a lively atmosphere or a quieter base, and check noise and amenities.</p>
+      <h2>Food and Culture</h2>
+      <p>Japanese food is diverse, from casual to formal. Explore local spots, markets, and regional dishes, and respect dining customs. Cultural sites and neighbourhoods reward curiosity and a relaxed pace. Learn a few etiquette basics, and follow signs and local guidance at religious or traditional sites.</p>
+      <h2>Safety and Practical Notes</h2>
+      <p>Japan is generally safe for travellers, but common-sense precautions still apply: keep belongings secure, follow local rules, and stay aware in busy areas. Cash can still be useful in some places, and checking current practical advice is wise. Keep copies of important documents.</p>
+      <h2>A Sample Route</h2>
+      <p>A classic plan is a few days in Tokyo for cities and neighbourhoods, then a transfer to Kyoto for temples and traditional areas, with time for day trips if you wish. Build in rest and avoid overloading the schedule. Check transport times and book key sights or trains ahead when advised.</p>
+      <h2>Budget and Practical Tips</h2>
+      <p>Costs vary by season, style, and location. Budget for accommodation, transport, food, entries, and a buffer. Check payment norms and keep a mix of payment methods where useful. Pack comfortable walking shoes and layers, and keep documents secure.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Do I need a rail pass?</strong> Only if your route and travel fit — compare the cost with individual tickets. <strong>How many days?</strong> It depends on your pace; a few days per city is a reasonable start. <strong>Is it expensive?</strong> It varies — budgeting and planning help.</p>
+      <h2>Bottom Line</h2>
+      <p>Japan works well when you plan transport and pacing around your interests. Use trains and local transport sensibly, book key items ahead, and leave room to explore. A relaxed rhythm usually makes the trip better.</p>`,
   },
   {
     id: 'italy-rome-florence-complete-trip',
@@ -1191,7 +1227,25 @@ export const ARTICLES: Article[] = [
       </ul>
 
       <p>This is the Italy journey in one sentence: <strong>fly in, ride the train, see it all, get paid for the delay.</strong> Get those seven things right and the trip runs itself.</p>
-    `
+    
+      <h2>Best Time to Visit</h2>
+      <p>Italy has distinct seasons, and the right time depends on whether you prefer city sightseeing, weather, or fewer crowds. Spring and autumn often bring pleasant temperatures, while summer can be hot and busy, especially in cities and popular areas. Check current conditions and consider that major events and holidays can affect prices and availability.</p>
+      <h2>Getting Around</h2>
+      <p>Trains connect many Italian cities efficiently, and regional transport serves smaller towns and routes. Within cities, walking and public transport are often best, with taxis or ride-hailing for specific needs. For a Rome-and-Florence trip, check the train options and times, and book popular routes or trains ahead where helpful.</p>
+      <h2>Where to Stay</h2>
+      <p>In Rome, consider which area fits your plans — central locations are convenient for sightseeing, while quieter areas may suit a slower stay. In Florence, the centre is walkable, but check noise and access. Read recent reviews, confirm transport links, and check what is included in your stay.</p>
+      <h2>Food and Culture</h2>
+      <p>Italian food varies by region, so try local specialties rather than assuming one menu fits everywhere. Explore markets, neighbourhoods, and local places, and respect service and dining customs. Cultural sites and neighbourhoods reward a slower pace; book popular attractions ahead where advised.</p>
+      <h2>Safety and Practical Notes</h2>
+      <p>Cities can have pickpocketing in busy areas, so keep belongings secure and be aware in crowded spots. Keep copies of documents, use secure transport, and check current travel advice. Manage tickets and reservations, and stay mindful of heat or weather depending on the season.</p>
+      <h2>A Sample Route</h2>
+      <p>A classic plan is a few days in Rome for ancient sites and neighbourhoods, then a train to Florence for art and streets, with time for day trips if you wish. Build in rest and avoid rushing between sights. Check travel times and book key attractions or trains ahead during busy periods.</p>
+      <h2>Budget and Practical Tips</h2>
+      <p>Costs depend on season, city, and style. Budget for accommodation, transport, food, entries, and a buffer. Carry some cash for small purchases where useful, keep cards secure, and check local payment norms. Pack comfortable walking shoes and layers for changing weather.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Do I need a car?</strong> Often not for city-based trips; trains and walking can cover a lot. <strong>How far ahead to book?</strong> Popular stays and attractions can fill — booking ahead helps. <strong>How many days?</strong> It depends on your pace; a few days per city is a reasonable base.</p>
+      <h2>Bottom Line</h2>
+      <p>Italy rewards planning that matches your interests and season. Use trains and walking where sensible, book key items ahead, and leave room to explore. A relaxed pace usually beats a packed schedule.</p>`
   },
   {
     id: 'thailand-bangkok-phuket-complete-trip',
@@ -1253,7 +1307,25 @@ export const ARTICLES: Article[] = [
       </ul>
 
       <p>This is the Thailand journey in one sentence: <strong>fly in, get connected, island-hop, stay insured.</strong> Get those seven things right and the trip runs itself.</p>
-    `
+    
+      <h2>Best Time to Visit</h2>
+      <p>Thailand has distinct seasons that affect weather and crowding. The cool, drier season is generally the most comfortable for sightseeing and beaches, while the rainy season brings shorter heavy showers and greener landscapes. Check current forecasts and consider that peak periods can mean higher prices and more crowds. Plan around the season that suits whether you prefer beaches, cities, or festivals.</p>
+      <h2>Getting Around</h2>
+      <p>Bangkok has an airport rail link, metro, and bus options that can be convenient for many trips, alongside taxis and ride-hailing. Phuket is more spread out, so road transport and local taxis or hire are common. For intercity travel, trains and flights connect the main regions. Compare the time and cost of each option for your route, and book intercity travel ahead during busy periods.</p>
+      <h2>Where to Stay</h2>
+      <p>In Bangkok, consider the location relative to transport and the kind of trip you want — central areas for sightseeing, quieter neighbourhoods for a slower stay. In Phuket, different areas suit different vibes, from lively beaches to quieter coves. Read recent reviews, check access to transport and amenities, and confirm what is included (such as breakfast or beach access).</p>
+      <h2>Food and Culture</h2>
+      <p>Thai food is a highlight, from street stalls to restaurants. Eat where it looks busy and fresh, and use common-sense hygiene practices. Learn a few basic greetings and etiquette notes, and be respectful at religious sites — cover shoulders and knees where required, and follow local customs.</p>
+      <h2>Safety and Practical Notes</h2>
+      <p>Use common sense with transport and belongings, especially in busy tourist areas. Keep an eye on your belongings, use agreed fares or apps, and check travel advice for your situation. Consider travel insurance, keep copies of important documents, and stay aware of health and water guidance.</p>
+      <h2>A Sample Route</h2>
+      <p>A flexible plan is a few days in Bangkok for cities, food, and sightseeing, then a transfer to Phuket or another base for beaches and islands. Build in rest days and avoid overpacking the schedule. Check transport times and book key transfers or stays ahead, especially in peak season.</p>
+      <h2>Budget and Packing</h2>
+      <p>Costs vary by style, season, and location. Budget for accommodation, transport, food, activities, and a buffer for surprises. Pack light, bring comfortable shoes, and check what to know about weather and local customs. Keep documents secure and have a backup plan for bookings.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Do I need to book ahead?</strong> Popular stays and transport can fill in peak times — booking ahead helps. <strong>Is it safe for tourists?</strong> Use common sense and check current advice. <strong>How many days do I need?</strong> It depends on your base and pace; a few days per area is a reasonable start.</p>
+      <h2>Bottom Line</h2>
+      <p>Thailand works best when you match the season and base to your style, use practical transport, and leave room to slow down. Plan the essentials, keep flexible where you can, and enjoy the variety between cities and beaches.</p>`
   },
   {
     id: 'airhelp-delayed-flight-eu261',
