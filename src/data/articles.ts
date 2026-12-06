@@ -1203,7 +1203,50 @@ export const ARTICLES: Article[] = [
         <li><strong>Take a smartphone photo of the departure board:</strong> Document the official delay announcement at your gate showing actual time logs.</li>
         <li><strong>Verify your claim inside 3 minutes:</strong> Scan your boarding passes directly within the <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">AirHelp Legal Database</a> for an instant, free eligibility audit.</li>
       </ol>
-    `
+    
+      <h2>What EU261 Actually Is</h2>
+      <p>EU261 is European Regulation 261/2004, the law that gives passengers on flights from the EU (and on many flights to the EU) a right to compensation when an airline cancels a flight or causes a long delay. It is not a refund scheme on its own — it is a fixed payment for the disruption, on top of your right to a refund or rebooking. The regulation applies to flights departing from an EU airport, and to flights arriving in the EU from outside the EU when the airline is EU-based.</p>
+
+      <h2>When You Qualify</h2>
+      <p>You usually qualify when the airline cancels the flight, or when you arrive at your final destination with a delay beyond a set threshold: three hours or more for flights of 1,500 km or less, three hours for flights within the EU over 1,500 km, and four hours for long-haul flights over 3,500 km. There is an exception: the airline does not have to pay if it can show "extraordinary circumstances" that it could not have avoided even with all reasonable measures — for example severe weather, air traffic control bans, or security risks. Technical problems are treated differently and are generally the airline's responsibility.</p>
+
+      <h2>How Much You Can Claim</h2>
+      <ul>
+        <li><strong>€250</strong> for flights up to 1,500 km.</li>
+        <li><strong>€400</strong> for flights between 1,500 and 3,500 km within Europe, and up to 3,500 km elsewhere.</li>
+        <li><strong>€600</strong> for long-haul flights over 3,500 km.</li>
+      </ul>
+      <p>The amount can be reduced by 50% if the airline offers you a rebooking at a similar time or a suitable alternative, depending on the distance and the circumstances.</p>
+
+      <h2>How to Claim</h2>
+      <ol>
+        <li>Keep your booking confirmation, ticket, boarding pass, and any delay or cancellation notices.</li>
+        <li>Check whether the airline's own claim form covers your route and the delay length.</li>
+        <li>Submit a direct claim first where possible; it is usually cheaper than using an agent.</li>
+        <li>If the airline refuses or ignores you, escalate: the national enforcement body (NEB) in the country of departure or the airline's base, or a claim service such as AirHelp.</li>
+        <li>Keep a paper trail and note dates, flight numbers, and what the airline told you.</li>
+      </ol>
+
+      <h2>Common Reasons Claims Are Denied</h2>
+      <p>Airlines often deny claims by citing "extraordinary circumstances" or arguing the delay was shorter than the legal threshold. A denial is not always the final word — many are overturned on review or by the enforcement body. Keep evidence: boarding passes, gate notices, screenshots, and the airline's written response. If you were not informed of the cancellation in good time, that can strengthen your case.</p>
+
+      <h2>Do You Need an Agent?</h2>
+      <p>No. You can claim directly and keep the full amount. Agents such as AirHelp handle the paperwork and take a commission if they win, which is convenient but not free. If your claim is straightforward, doing it yourself is usually the better value. Use an agent when the airline is uncooperative or the case is complex.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Does it cover flights from the US to Europe?</strong> Only if the airline is EU-based, or the flight departs from the EU. <strong>How long do I have to claim?</strong> Rules vary by country; act quickly and keep evidence. <strong>Can I get both a refund and compensation?</strong> Usually you choose one route — refund or rebooking — and compensation is separate for the disruption.</p>
+
+      <h2>Bottom Line</h2>
+      <p>EU261 gives you a real, fixed payment for qualifying cancellations and long delays, with a set amount by flight distance. Check your route and delay length, keep your documents, claim directly where you can, and escalate through the enforcement body if the airline refuses.</p>
+
+      <h2>Strengthening Your Claim</h2>
+      <p>A strong claim is specific and evidenced. State the flight number, dates, route, and what happened, then attach the documents that prove it. If you were not told about a cancellation in good time, say so — that can matter. If you incurred costs, keep receipts. Avoid vague language; explain the sequence of events clearly and reference the rule you believe applies.</p>
+      <h2>What Happens After You Submit</h2>
+      <p>The airline reviews the claim and may pay, partially pay, or deny it with a reason. If denied, read the reason carefully — it often points to what evidence is missing. You can then escalate to the national enforcement body or a claim service. Keep following up in writing and track your claim so you can show a clear timeline.</p>
+
+      <h2>Deadlines and Record-Keeping</h2>
+      <p>Act quickly and keep a clear record: save the airline's responses, note every follow-up with dates and references, and keep your documents together. Some enforcement bodies have time limits, so do not wait too long after a refusal. A tidy file makes escalation faster and your case stronger.</p>
+`
   },
   {
     id: 'expedia-bundle-deals-hacks',
@@ -1265,7 +1308,49 @@ export const ARTICLES: Article[] = [
         <li><strong>Hold and document all receipts:</strong> If the airline refuses to provide lodging, book a reasonably-priced nearby hotel and save all taxi and meal receipts to claim absolute reimbursement later.</li>
         <li><strong>Scan for legal compensation:</strong> Use <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">AirHelp Compensation</a> to check if you are entitled to €600 on top of your standard route rebook. Check details instantly via the <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">AirHelp Legal Desk</a>.</li>
       </ul>
-    `
+    
+      <h2>The First 30 Minutes</h2>
+      <p>When a flight is canceled at the airport, act quickly. Get written confirmation of the cancellation if you can, ask what your options are, and find out whether rebooking or a refund is available. Speak to the airline desk, keep notes of who helped you and what they said, and photograph any notices. If you are told to go elsewhere for help, ask for a reference or a contact.</p>
+
+      <h2>Your Rights Right After a Cancellation</h2>
+      <p>Depending on the route and rules, you may be entitled to a choice between a refund and rebooking, and to assistance such as meals, hotel, and communication during a long delay. Under EU261/UK261-style rules, compensation may also be due for qualifying cancellations, unless the airline can prove extraordinary circumstances. Under US rules, refund rights focus on getting your money back when you do not fly.</p>
+
+      <h2>Rebooking or Refund — Choose Wisely</h2>
+      <p>If you still need to travel, rebooking may get you moving sooner; if you do not, a refund is usually the safer choice. Compare the cost and timing of alternatives, including other airlines or routes, and get any offer in writing. Make sure you understand whether an offer is a full refund, a partial refund, or travel credit.</p>
+
+      <h2>If the Airline Refuses to Help</h2>
+      <p>Ask for the refusal in writing and the reason. Escalate: for European routes, the national enforcement body; for US routes, the DOT; or a consumer complaints body. Keep your evidence and follow up in writing. A documented claim is stronger than a phone call.</p>
+
+      <h2>Keep a Clear Record</h2>
+      <p>Save booking confirmations, cancellation notices, receipts for meals and hotels, and notes of conversations. If you pay for alternatives out of pocket, keep receipts. A clear record supports your claim and any expense reimbursement.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Do I have to accept the airline's rebooking?</strong> You usually have a choice between rebooking and a refund, subject to the rules. <strong>Can I get hotel and meals?</strong> Often yes for long delays, depending on the cause and the rules. <strong>What if they say it was unavoidable?</strong> Ask for the reason in writing and check whether it qualifies as extraordinary circumstances.</p>
+
+      <h2>Bottom Line</h2>
+      <p>When a flight is canceled, act fast: confirm in writing, know your options, choose rebooking or refund deliberately, get assistance where you are entitled, and escalate with evidence if the airline refuses. Document everything as you go.</p>
+
+      <h2>Reimbursing Expenses</h2>
+      <p>If you have to pay for meals, accommodation, or transport because of a cancellation or long delay, keep every receipt and claim them back where the rules or the airline's policy require assistance. Ask the airline for a receipt or written confirmation of the cancellation to support your expense claim. Keep costs reasonable and itemized.</p>
+      <h2>Connecting Flights and Multi-City Trips</h2>
+      <p>If a cancellation affects a connection, tell the airline staff immediately and ask about rebooking the whole itinerary. Your rights may depend on whether the cancellation is on the first or a later leg, and on the route. Get written guidance and keep the original booking confirmation so you can show the full journey.</p>
+      <h2>Documentation Checklist</h2>
+      <ul>
+        <li>Booking confirmation and itinerary.</li>
+        <li>Cancellation or delay notice, with time and gate if shown.</li>
+        <li>Boarding pass or booking reference.</li>
+        <li>Receipts for meals, hotel, and transport.</li>
+        <li>Notes of who you spoke to and what they said.</li>
+      </ul>
+
+      <h2>Special Assistance and Accessibility</h2>
+      <p>If you or a passenger needs extra help — mobility, medical, or other assistance — tell the airline as early as possible and keep written confirmation. Disruption can make arranging support harder, so flag it at the desk and in writing. Your rights to assistance may be stronger when the airline knew or should have known about the need.</p>
+      <h2>Language and Communication</h2>
+      <p>If there is a language barrier, ask for written information or an interpreter where available, and note what you were told. Keep your own notes in a clear language you can rely on later. Clear records help when you escalate or claim expenses.</p>
+
+      <h2>Escalation Steps at the Airport</h2>
+      <p>If the desk will not help, ask to speak to a supervisor, request the refusal in writing, and contact the airline customer service or the relevant complaints channel before you leave the airport if possible. Note the names, times, and reference numbers of everyone you speak to. If you need to continue your journey, get the rebooking or refund confirmed in writing, and keep your receipts for anything you must pay in the meantime.</p>
+`
   },
   {
     id: 'passenger-rights-namer-asia',
@@ -1295,7 +1380,43 @@ export const ARTICLES: Article[] = [
       
       <h2>Bypassing Corporate Adjuster Obstacles</h2>
       <p>If you have struggled with corporate adjuster delays, using an experienced passenger advocate like <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">AirHelp Compensation</a> ensures your claim is backed by legal machinery. They handle US and international claims alike, forcing carriers to comply. Initiate your cases directly on the <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline">AirHelp Claims Portal</a>.</p>
-    `
+    
+      <h2>Why Rights Vary by Region</h2>
+      <p>Air passenger rights are not global. They are set by national and regional rules, so what you can claim depends on where you fly, the carrier, and what went wrong. The United States, Canada, and Asia-Pacific countries each have their own frameworks, and the strengths and remedies differ. Knowing the rules for your route helps you ask for the right thing.</p>
+
+      <h2>North America</h2>
+      <p>In the US, DOT rules cover refunds when a flight is canceled or significantly delayed and you do not travel, plus protections around tarmac delays and fee disclosure. Compensation for inconvenience is not a fixed payment in the way EU261 does. In Canada, the Air Passenger Protection Act sets requirements for refunds, compensation for irregular operations, and tarmac delay limits, with amounts and timelines that depend on the situation.</p>
+
+      <h2>Asia-Pacific</h2>
+      <p>Asia-Pacific rules vary widely. Some countries have strong compensation and refund rules; others rely more on carrier policy and consumer law. Australia, for example, has rules on refunds and compensation for disrupted flights, while other markets may focus on rebooking and consumer protection. Check the rules for the specific country and carrier, because the same disruption can lead to different outcomes.</p>
+
+      <h2>What to Do When Rights Are Denied</h2>
+      <p>Ask for the reason in writing. Then escalate: the national civil aviation authority or consumer protection body, a transport ombudsman where one exists, or a small claims process for smaller amounts. Keep your documentation and follow up formally. A clear, well-evidenced complaint is more likely to succeed.</p>
+
+      <h2>Cross-Border Tips</h2>
+      <p>For multi-country trips, the relevant rules can depend on the operating carrier and the departure point. Keep your booking, boarding passes, and delay or cancellation notices. Know the key contact for the relevant authority, and act within any time limits. If you connect through multiple countries, each leg may have different rules.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Is there one global compensation scheme?</strong> No — rights are regional. <strong>What if I fly a US carrier from Europe?</strong> The operating carrier and route determine which rules apply. <strong>How do I enforce a denial?</strong> Escalate to the relevant authority or regulator with your evidence.</p>
+
+      <h2>Bottom Line</h2>
+      <p>Passenger rights depend on your route and carrier. Learn the rules for North America and Asia-Pacific as they apply to you, document everything, ask for refusals in writing, and escalate to the right authority when an airline does not meet its obligations.</p>
+
+      <h2>Country Spotlights</h2>
+      <p><strong>Australia:</strong> rules cover refunds and, in some cases, compensation for disrupted flights, with a regulator that can handle complaints. <strong>Japan:</strong> consumer protections and carrier policies apply, with compensation often tied to the cause and carrier practice. <strong>India:</strong> the DGCA has rules on refunds and compensation for cancellations and delays, with amounts that depend on the case. <strong>Singapore:</strong> the Civil Aviation Authority of Singapore and consumer rules address refunds and disruption, with details that vary by situation.</p>
+      <h2>The Enforcement Path</h2>
+      <p>When an airline denies a valid claim, escalate in steps: first the airline's complaints process, then the relevant regulator or ombudsman, and finally a legal or small-claims route for smaller amounts. Keep your timeline clear and your evidence organized. Regulators can order remedies or fine carriers, and a complaint to the right body often moves things along.</p>
+      <h2>Scenario Examples</h2>
+      <p><strong>Canceled flight, EU-style rules:</strong> you may choose a refund or rebooking and may be owed compensation. <strong>Long tarmac delay, US:</strong> DOT rules set limits and require assistance and information. <strong>Canceled flight, Canada:</strong> the Air Passenger Protection Act sets refund and compensation requirements. Match your situation to the rule that applies and claim accordingly.</p>
+
+      <h2>Common Denials and How to Answer Them</h2>
+      <p>Airlines often deny by citing extraordinary circumstances, arguing the delay was short, or saying you chose a refund instead of compensation. Check the specific rule for your route and ask for the reason in writing. If the reasoning does not hold, escalate with your evidence and a clear explanation of the rule you believe applies.</p>
+
+      <h2>International Connections and Which Rules Apply</h2>
+      <p>When a trip crosses borders, the rules can depend on the operating carrier for each leg and where the disruption happens. A connection from Europe to Asia on a non-EU carrier may follow different rules than an all-EU itinerary. Keep the full itinerary and boarding passes, and when you claim, explain the whole journey so the operator can see which rules and which leg are relevant. If more than one set of rules could apply, ask the relevant authorities or a specialist which applies to your flight.</p>
+<h2>Keep Your Evidence Organized</h2>
+      <p>Create one folder per trip with the booking, itinerary, boarding passes, delay or cancellation notices, receipts, and a simple timeline of calls and messages. When you escalate, a clear bundle with a short summary gets faster results than scattered messages. Save copies offline as well as in the cloud, and note the dates of every key event so the timeline tells the story without guesswork.</p>
+`
   },
 
   // ==========================================
@@ -1606,7 +1727,45 @@ export const ARTICLES: Article[] = [
 
       <h2>Automating Recovery with AirHelp's Legal Machine</h2>
       <p>Instead of corresponding with corporate adjusters who drag claims on for months, using <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">AirHelp Compensation Advocates</a> lets you automate the legal process. AirHelp reads your flight’s digital itinerary, references live weather databases, and files lawsuits directly on your behalf with a zero-risk "No Win, No Fee" model. Run a free eligibility check on your boarding passes instantly at the <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">AirHelp Legal Desk</a>.</p>
-    `
+    
+      <h2>Two Systems, Two Different Jobs</h2>
+      <p>US DOT rules and EU261 are separate legal frameworks. The US Department of Transportation's rules focus largely on refunds, tarmac delays, and disclosure, and they do not create a fixed "€600" payment the way EU261 does. EU261 is a compensation regulation with set amounts for cancellations and long delays on qualifying flights. Understanding which system applies to your ticket is the first step to a successful claim.</p>
+
+      <h2>What the US DOT Covers</h2>
+      <p>US rules require airlines to refund tickets when a flight is canceled or significantly delayed and you choose not to travel, and they set limits on tarmac delays for certain flights. The DOT also has rules on automatic refunds and clear disclosure of fees. These rules are mainly about getting your money back for a canceled or badly disrupted flight, not about a fixed compensation payment for inconvenience.</p>
+
+      <h2>What EU261 Covers</h2>
+      <p>EU261 gives fixed compensation for qualifying cancellations and long delays on flights from the EU or on EU-based airlines arriving in the EU, with amounts based on distance (€250, €400, or €600). It also gives rights to assistance (hotel, meals, communication) during long delays and to rebooking or a refund. The key concept is "extraordinary circumstances" as a defence for the airline.</p>
+
+      <h2>Side-by-Side</h2>
+      <ul>
+        <li><strong>Compensation amount:</strong> EU261 sets fixed sums; US DOT rules focus on refunds and consumer protection rather than a fixed inconvenience payment.</li>
+        <li><strong>Trigger:</strong> EU261 uses delay/cancellation thresholds and distance; US rules center on cancellations, significant delays, and refund obligations.</li>
+        <li><strong>Defence:</strong> EU261 allows the airline to escape compensation for extraordinary circumstances; US rules differ in focus.</li>
+        <li><strong>Where it applies:</strong> EU261 for qualifying EU flights; US DOT for flights to/from the US and on US carriers.</li>
+      </ul>
+
+      <h2>Which One Applies to You?</h2>
+      <p>Look at the route and the airline. A flight from the EU, or on an EU carrier arriving in the EU, can fall under EU261. A flight to or from the US, or on a US carrier, falls under US DOT rules. Some itineraries touch both; the relevant jurisdiction depends on the operating carrier and the route. If you are unsure, the operating airline's home country rules usually matter most.</p>
+
+      <h2>How to Claim Under Each</h2>
+      <p>For EU261, submit a claim with your booking and delay evidence, then escalate to the national enforcement body if refused. For US DOT rules, request a refund in writing if the airline canceled or significantly delayed and you did not fly; if it refuses, you can escalate to the DOT. In both cases, keep everything in writing and note dates and references.</p>
+
+      <h2>Realistic Expectations</h2>
+      <p>Claims succeed when the facts are clear and the evidence is strong. "Extraordinary circumstances" defences can complicate EU261 claims, and US refund processes can be slow. Acting early, documenting everything, and knowing the rules for your route gives you the best chance.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Can I get both US and EU compensation?</strong> Generally you claim under the rules that apply to your flight, not both for the same disruption. <strong>Is EU261 payment automatic?</strong> No — you must claim and the airline may contest it. <strong>What is the fastest route?</strong> A clear, well-documented direct claim, escalating only if needed.</p>
+
+      <h2>Bottom Line</h2>
+      <p>US DOT is about refunds and consumer protection on US routes; EU261 is about fixed compensation on qualifying European routes. Identify your route and carrier, claim under the rules that apply, keep proof, and escalate when an airline refuses.</p>
+
+      <h2>Quick Scenarios</h2>
+      <p><strong>A flight from the EU is canceled a week before departure:</strong> EU261 likely applies if the airline is EU-based or the flight departs the EU; you may be owed compensation plus rebooking or refund choices. <strong>A US flight is canceled and you do not fly:</strong> US DOT refund rights apply — request a refund in writing. <strong>A flight arrives over four hours late on a long-haul EU route:</strong> EU261 delay thresholds may apply. Match the facts to the right rule, then claim accordingly.</p>
+
+      <h2>What to Keep Ready</h2>
+      <p>Have your booking confirmation, ticket, boarding pass, and any delay or cancellation notices ready before you submit. A short, factual summary of what happened, plus the documents, speeds up review. If the airline asks for more, respond quickly and in writing.</p>
+`
   },
   {
     id: 'wise-vs-revolut-travel-card-fees',
@@ -1748,7 +1907,43 @@ export const ARTICLES: Article[] = [
         <li>Take a photo of the flight status screen displaying the delay, or check the carrier's announcement email.</li>
         <li>Submit your flight number, date, and delay length immediately onto the <a href="https://compensair.tpk.lu/NgywpzQL" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline">Compensair Portal</a> for an instant, free eligibility scan.</li>
       </ol>
-    `
+    
+      <h2>What Claim Services Do</h2>
+      <p>AirHelp and CompensAir are claim-management services for flight disruption compensation. You give them your booking details and documents, they prepare and submit the claim to the airline, and if you win they pay you the compensation minus their fee. They are useful when the airline is unresponsive or the process feels overwhelming, but they are not free — they typically take a percentage of what they recover.</p>
+
+      <h2>How Each One Works</h2>
+      <p>You submit a claim through the service's website or app with your flight details. The service checks eligibility under the relevant rules (such as EU261), gathers what it needs, and files the claim. If the airline pays, the service takes its fee and passes the rest to you. If the claim fails, most services charge nothing, but you should read the fee terms before you start.</p>
+
+      <h2>Fees and What You Keep</h2>
+      <p>These services usually work on a contingency basis: they take a share of the compensation if you receive it, and often nothing if the claim fails. The share varies, so compare the terms. If you could claim directly and keep the full amount, an agent's fee is the price of convenience and handling the fight for you.</p>
+
+      <h2>Speed, Success, and Control</h2>
+      <p>Agents can speed up filing and follow-up, and they know the escalation routes. The trade-off is less control and a fee. If your claim is simple and the airline is responsive, doing it yourself is usually faster and keeps more money. If the airline is stonewalling or the case is complex, an agent can be worth the fee.</p>
+
+      <h2>Which Should You Choose?</h2>
+      <p>Choose an agent when the airline is ignoring you, the amount is large, or you want someone else to handle the paperwork. Claim directly when the case is straightforward and you want the full amount. You can also start directly and bring in an agent only if the airline refuses, though some terms may differ.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Do they guarantee payment?</strong> No — they work for a fee if successful, but outcomes depend on the airline and the rules. <strong>What if the claim fails?</strong> Usually you pay nothing, but confirm the terms. <strong>Can I claim myself instead?</strong> Yes, and you keep the full amount.</p>
+
+      <h2>Bottom Line</h2>
+      <p>AirHelp and CompensAir handle the claim process for a fee if they win. They are worth it for difficult or high-value claims; for simple cases, claiming directly usually costs you nothing extra and keeps the full compensation.</p>
+
+      <h2>Fee Comparison in Practice</h2>
+      <p>Because fees are usually a percentage, the cost scales with the outcome. On a small claim, a percentage fee can feel steep; on a large one, it may be reasonable for the convenience and the escalation work. Compare the effective fee against what you would keep claiming directly, and check whether the service charges if the claim fails. Read the terms before you hand over your case.</p>
+      <h2>Decision Guide: Agent or Direct</h2>
+      <ul>
+        <li><strong>Claim directly</strong> when the airline responds, the case is clear, and you want the full amount.</li>
+        <li><strong>Use an agent</strong> when the airline is silent, the amount is large, or the process is complex.</li>
+        <li><strong>Escalate first, then consider an agent</strong> if a direct claim is refused and you want help with the next step.</li>
+      </ul>
+
+      <h2>When Agents Can Struggle</h2>
+      <p>Agents work the rules and the paperwork, but they cannot overcome an airline's evidence of extraordinary circumstances or a case that genuinely falls outside the rules. If the airline has a strong defence, a service may still lose. Ask how the service handles refusals and what happens to your fee in that scenario before you commit.</p>
+
+      <h2>Questions to Ask Before You Hire an Agent</h2>
+      <p>Ask exactly how the fee is calculated, whether you pay anything if the claim fails, how long they expect the process to take, and who handles the case. Confirm whether they handle escalation to regulators or courts, and what happens if the airline offers a partial settlement. Get the key terms in writing so there are no surprises, and compare two or three services before choosing. A clear fee structure and a realistic timeline matter more than a promise of a high success rate.</p>
+`
   },
   {
     id: 'road-trip-car-hire-rental-comparison',
@@ -3119,7 +3314,43 @@ export const ARTICLES: Article[] = [
 
       <h2>Claim on Time</h2>
       <p>This matters as much as the claim itself — most travelers never file at all, and delays only build the case if you document them while they happen. Keep your booking confirmation and any delay messages, and note the time you actually landed.</p>
-    `
+    
+      <h2>The Three Systems in One Place</h2>
+      <p>Flight disruption rules differ by region. EU261 (and the similar UK261) set fixed compensation for qualifying cancellations and long delays on European routes. US DOT rules focus on refunds, tarmac delays, and consumer protection for flights to and from the US. Knowing which system applies to your ticket determines what you can claim and from whom.</p>
+
+      <h2>Delay vs Cancellation: What Changes</h2>
+      <p>A delay and a cancellation are not treated the same. Cancellation usually triggers stronger rights, including the choice of a refund or rebooking, and often compensation. Long delays can also qualify for compensation once they pass the legal threshold (for example, three hours at your final destination for many flights). Assistance such as meals and hotels may be due during a long delay depending on the cause and the rules.</p>
+
+      <h2>Compensation Amounts and Thresholds</h2>
+      <p>Under EU261-style rules, compensation is typically €250, €400, or €600 depending on flight distance, for cancellations and delays beyond set thresholds. The airline can avoid payment for extraordinary circumstances it could not have avoided. Under US rules, the focus is on getting a refund when you do not fly, plus protections around tarmac delays and disclosures.</p>
+
+      <h2>Refund vs Compensation — Do Not Confuse Them</h2>
+      <p>A refund gives you your money back for the ticket. Compensation is a separate payment for the disruption. Depending on the rules and your choice, you may rebook, take a refund, or claim compensation for the inconvenience. Read what you are being offered: a refund is not the same as compensation, and accepting one does not always extinguish a separate claim.</p>
+
+      <h2>How to Claim, Step by Step</h2>
+      <ol>
+        <li>Confirm your eligibility: route, carrier, delay length, and whether extraordinary circumstances apply.</li>
+        <li>Gather documents: booking, ticket, boarding pass, cancellation or delay notices, receipts for expenses.</li>
+        <li>Submit a claim directly where possible, with a clear written explanation.</li>
+        <li>If refused or ignored, escalate: the national enforcement body for EU261, the DOT for US rules, or a complaints process.</li>
+        <li>Keep records and follow up in writing.</li>
+      </ol>
+
+      <h2>Chargebacks and When They Help</h2>
+      <p>A credit card chargeback asks your card issuer to reverse a payment. It can help when an airline takes money and does not provide the service you paid for, but it is not a substitute for the proper claims process, and it can complicate things if misused. Use chargebacks as a last-resort escalation with evidence, and understand the rules and timing.</p>
+
+      <h2>Timelines and What to Expect</h2>
+      <p>Claims can take weeks or months, especially if the airline contests them. Act early, keep everything in writing, and track your claim. Escalation through the enforcement body or regulator can speed things up when an airline is unresponsive.</p>
+
+      <h2>Common Mistakes</h2>
+      <p>Common errors include missing the deadline, not keeping proof, confusing a refund with compensation, accepting a poor offer without checking your rights, and not escalating a refusal. Read the rules for your route, document everything, and follow up.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Can I claim compensation and a refund?</strong> Usually you choose a route; compensation is separate for the disruption. <strong>What if the airline says extraordinary circumstances?</strong> Ask for evidence and consider escalation. <strong>How long do I have?</strong> Rules vary — act quickly.</p>
+
+      <h2>Bottom Line</h2>
+      <p>Identify whether EU261/UK261 or US DOT rules apply, know the difference between a refund and compensation, claim directly with strong evidence, and escalate when an airline refuses. That path recovers the most, in the shortest time, for the least hassle.</p>
+`
   },
   {
     id: 'best-esim-europe',
