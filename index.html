@@ -66,9 +66,8 @@
       }
     </style>
 
-    <!-- Google Analytics 4 -->
-
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS"></script>
+    <!-- Google Analytics 4 (library is deferred until after window.load to protect Core Web Vitals;
+         the inline config below queues commands that the deferred library will process) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -89,6 +88,21 @@
       gtag('config', 'G-W3YTBFV1LS', {
         allow_google_signals: false
       });
+    </script>
+
+    <!-- Deferred GA4 loader: fetch+execute the gtag library only after the window load event so it
+         never competes with first paint, LCP or main-thread work (Core Web Vitals). -->
+    <script>
+      (function () {
+        function loadGtag() {
+          var s = document.createElement('script');
+          s.async = 1;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS';
+          document.head.appendChild(s);
+        }
+        if (document.readyState === 'complete') { setTimeout(loadGtag, 0); }
+        else { window.addEventListener('load', function () { setTimeout(loadGtag, 0); }); }
+      })();
     </script>
     <!-- End Google Analytics 4 -->
 
@@ -298,10 +312,14 @@
          Travelpayouts and its affiliate links, so the script stays. -->
     <script>
       (function () {
-        var script = document.createElement("script");
-        script.async = 1;
-        script.src = 'https://emrldtp.cc/NDc0ODQx.js?t=474841';
-        document.head.appendChild(script);
+        function loadTp() {
+          var script = document.createElement("script");
+          script.async = 1;
+          script.src = 'https://emrldtp.cc/NDc0ODQx.js?t=474841';
+          document.head.appendChild(script);
+        }
+        if (document.readyState === 'complete') { setTimeout(loadTp, 0); }
+        else { window.addEventListener('load', function () { setTimeout(loadTp, 0); }); }
       })();
     </script>
 

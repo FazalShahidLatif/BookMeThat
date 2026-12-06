@@ -1,0 +1,69 @@
+{
+  "project": {
+    "id": "bookmethat-513700",
+    "name": "BookMeThat",
+    "display_name": "BookMeThat (bookmethat.com)",
+    "domain": "bookmethat.com",
+    "site_url": "https://bookmethat.com/"
+  },
+  "google_search_console": {
+    "property": "sc-domain:bookmethat.com",
+    "property_type": "Domain",
+    "sc_domain": "sc-domain:bookmethat.com",
+    "api": "https://searchconsole.googleapis.com/webmasters/v3/",
+    "scope": "https://www.googleapis.com/auth/webmasters.readonly"
+  },
+  "google_analytics": {
+    "property_id": "514028007",
+    "property_name": "BookMeThat",
+    "api": "https://analyticsdata.googleapis.com/v1beta/",
+    "scope": "https://www.googleapis.com/auth/analytics.readonly"
+  },
+  "oauth": {
+    "token_path": "C:\\\\Users\\\\accts\\\\AppData\\\\Local\\\\hermes\\\\google_token.json",
+    "client_id": "665478836137-nikb8v46von1g2v2crpn173hrdpqms39.apps.googleusercontent.com",
+    "client_secret_source": "C:\\\\Users\\\\accts\\\\AppData\\\\Local\\\\hermes\\\\google_client_secret.json",
+    "scopes_granted": ["webmasters.readonly", "analytics.readonly", "userinfo.email", "userinfo.profile", "openid"],
+    "refresh_token": true,
+    "re_authorized": "2026-10-28",
+    "note": "OAuth re-authorized 2026-10-28 with GSC + GA4 scopes. Token saved with refresh token for long-term access."
+  },
+  "gcp": {
+    "project_number": "624501594514",
+    "service_account": "support@saasskul-xyz.iam.gserviceaccount.com",
+    "service_account_file": "C:\\\\Users\\\\accts\\\\Downloads\\\\saasskul-xyz-9acb3da4db85.json"
+  },
+  "adsterra": {
+    "publisher_id": "id723194",
+    "account": "Fazal1966",
+    "website_id": "6112813",
+    "zones": {
+      "leaderboard": { "zone_id": "31657941", "key": "7329c4e64bae7da3d58f530f76605126", "size": "728x90" },
+      "rectangle": { "zone_id": "31657939", "key": "c24c5fa0ca416b18e274984483fd14be", "size": "300x250" },
+      "skyscraper": { "zone_id": "31657940", "key": "3222e3d2386f6549c6d7142fae656294", "size": "160x600" }
+    },
+    "script_host": "https://ballisticcomainvitation.com",
+    "ads_txt": "placeholder"
+  },
+  "travelpayouts": {
+    "marker": "685596",
+    "trs": "474841",
+    "script": "emrldtp.cc/NDc0ODQx.js?t=474841",
+    "programs": {
+      "87": "Radical Storage",
+      "62": "Unknown - needs identification",
+      "172": "Unknown - needs identification"
+    }
+  },
+  "vercel": {
+    "project_name": "bookmethat",
+    "domain": "www.bookmethat.com",
+    "repo": "https://github.com/FazalShahidLatif/BookMeThat.git",
+    "branch": "main"
+  },
+  "serp_api": {
+    "provider": "SerpAPI.io",
+    "key_location": "C:\\\\Users\\\\accts\\\\scratchpad\\\\serp-api.txt",
+    "config_file": "scripts/serp-config.json"
+  }
+}
