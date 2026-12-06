@@ -784,7 +784,34 @@ export const ARTICLES: Article[] = [
       
       <h2>Getting the Exact Vehicle Model You Paid For</h2>
       <p>Generic aggregators always hide behind the frustrating phrase "or similar". When you land on mountain terrain requiring a powerful 4x4, being handed a standard front-wheel sedan is a terrible surprise. Localrent guarantees you receive the exact engine model and configuration displayed on check-out. Run a vehicle inventory check directly via the <a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">Localrent Network Portal</a>.</p>
-    `
+    
+      <h2>What LocalRent Is</h2>
+      <p>LocalRent is a car-rental marketplace that connects travellers with cars from local suppliers and hosts, often for daily or longer rentals. Instead of only big airport counters, it can surface local vehicles and hosts, which may mean different cars, prices, and pickup options. The appeal is choice and often competitive rates, but the terms and protection depend on the specific listing and the platform's rules.</p>
+      <h2>What "No Credit Card Deposit" Means</h2>
+      <p>A no-credit-card-deposit option generally means the rental does not require an upfront credit-card hold or deposit at pickup, or it handles the deposit differently than traditional rentals. This can make the process easier if you do not want to tie up a credit limit. However, "no deposit" does not always mean no cost — there may be a higher rate, a different payment method, or a refundable pre-authorization handled another way. Read exactly what the listing promises.</p>
+      <h2>Who It Suits</h2>
+      <p>It can suit travellers who prefer a local or peer-to-peer car, need a vehicle outside airport counters, or want to avoid a large credit-card hold. It may be less ideal if you need a specific corporate rental agreement, extensive fleet standardisation, or a supplier with a fixed, well-known branch network. Check the listing details for the car, host, location, and terms.</p>
+      <h2>Requirements and Verification</h2>
+      <p>Expect standard requirements: a valid driving licence, often a minimum age, and possibly a credit card for the driver even if the deposit is handled differently. Some listings verify identity or the host's car. Confirm the licence, age, and payment requirements before booking, and check whether a deposit is truly absent or simply structured differently.</p>
+      <h2>Total Cost: Beyond the Base Rate</h2>
+      <p>Compare the full cost: base rate, any fees, fuel policy, cleaning, one-way charges, and additional-driver costs. A lower base rate can be offset by fees or a different fuel policy. Check what insurance is included and what the excess is, and whether the no-deposit option affects the protection you get. The cheapest headline is not always the cheapest total.</p>
+      <h2>Insurance and Excess on LocalRent</h2>
+      <p>Understand the insurance included and the excess you would pay if there is damage. Check whether additional cover is available and what it costs. Because vehicles and hosts can vary, read the specific listing's protection terms rather than assuming a standard policy. Keep your own documentation and inspect the car at pickup.</p>
+      <h2>Pros and Cons</h2>
+      <p>Pros can include local choice, potentially competitive rates, and flexible pickup. Cons can include variation in vehicle condition and host quality, terms that vary by listing, and the need to vet the specific arrangement. Read recent reviews and the listing terms carefully.</p>
+      <h2>How to Book and Inspect Safely</h2>
+      <p>Confirm the total cost and deposit terms before paying. At pickup, inspect the car, photograph existing damage, check the fuel level and mileage, and confirm the return process and fuel policy. Keep the booking confirmation and any messages. If something is unclear, get it in writing before you drive off.</p>
+      <h2>When to Choose It vs a Traditional Rental</h2>
+      <p>Choose a local marketplace when you want local vehicles, flexible arrangements, or a different deposit structure. Choose a traditional or broker rental when you need a standardised fleet, a known branch, or a specific corporate agreement. Compare the total cost and protection for your trip.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Is there really no deposit?</strong> Check the exact listing terms — it may be structured differently. <strong>Do I need a credit card?</strong> Often yes for the driver even without a deposit; confirm. <strong>Is the car insured?</strong> Check the listing's included protection and excess.</p>
+      <h2>Bottom Line</h2>
+      <p>LocalRent can be a good option for local, flexible car hire, especially if a large credit-card hold is a concern. Verify the deposit terms, total cost, insurance, and requirements for the specific listing, inspect the car, and keep clear records.</p>
+      <h2>Pickup, Return, and Fuel Policy</h2>
+      <p>Confirm where and when you can pick up and return the car, and whether the location has access, parking, or hours that work for you. Check the fuel policy — full-to-full, same-level, or another arrangement — and the cleaning expectations. A mismatch here can add cost or disputes, so get the details in writing before you drive off.</p>
+      <h2>Reviews, Host Vetting, and Communication</h2>
+      <p>Read recent reviews for patterns about vehicle condition, cleanliness, communication, and the return process, not just overall stars. Check how the platform vets hosts or suppliers and what protection applies if something goes wrong. Keep messages and confirmations in the platform where possible, so you have a record if a dispute arises.</p>
+`
   },
   {
     id: 'gettransfer-driver-bidding',
@@ -844,7 +871,35 @@ export const ARTICLES: Article[] = [
       
       <h2>Free Driving Permit Translations Included</h2>
       <p>QEEQ gives you free translations of your driving permit along with your rental. That means you can handle questions from local police without worry. Book your car through <a href="https://qeeq.tpk.lu/nAGGDc6e" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">QEEQ</a> to get this automatic price protection.</p>
-    `
+    
+      <h2>What Qeeq Does</h2>
+      <p>Qeeq is a car-rental price comparison and booking service, particularly known in the UK market. It lets you compare rental prices and book, and it has offered price-drop protection so you can benefit if the price falls after you book. The core idea is simple: book when it suits you, and if the price drops, you can claim the difference or rebook at the lower rate.</p>
+      <h2>How Price-Drop Protection Works</h2>
+      <p>With price-drop protection, you book and, if the same or a comparable rental becomes cheaper for the same dates and terms within the protection window, you can claim the difference or take advantage of the lower price. The exact mechanism — a cash difference, a credit, or a rebook — and the conditions depend on the offer and the terms at the time. Read the specific protection terms for your booking.</p>
+      <h2>Eligibility and Conditions</h2>
+      <p>Protection usually has conditions: the rental must be booked in a certain way, for certain dates, with certain suppliers, and within a specified window. There may be limits on how much you can claim and how you must request it. Check the terms before you book, because the protection is only as good as its fine print.</p>
+      <h2>How to Claim</h2>
+      <p>If the price drops, act within the stated timeframe and through the claimed channel. Provide your booking details and evidence of the lower price (such as a screenshot or the provider's quote), and follow the claims steps exactly. Keep copies of everything. A clear, timely claim with the right evidence has the best chance.</p>
+      <h2>Tips to Use It Well</h2>      <ul>
+        <li>Book when the price is right for you, then monitor for drops if you are flexible.</li>        <li>Compare the same car, dates, and terms — a different car or extras is not a true drop.</li>        <li>Note the protection window and claim promptly if the price falls.</li>        <li>Consider whether a price alert would serve you better if you are flexible on timing.</li>      </ul>
+      <h2>Limitations and Fine Print</h2>
+      <p>Price-drop protection is not a guarantee of the lowest price, and it may not apply to every supplier, fare type, or change. It may exclude certain additions, changes, or non-refundable bookings. Read the terms and understand what qualifies before relying on it.</p>
+      <h2>Combining It With Other Deals</h2>
+      <p>Price-drop protection can sit alongside other savings, but check that conditions do not conflict. Compare the total cost with and without extras, and confirm that any discount or loyalty offer does not affect the protection. Keep the claims simple and documented.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Is price-drop protection free?</strong> It depends on the offer and how you booked — check the terms. <strong>How long does the window last?</strong> It varies; read the specific terms. <strong>What if the price drops after the window?</strong> You may need another offer or a price alert — act within the protection period.</p>
+      <h2>Bottom Line</h2>
+      <p>Qeeq's price-drop protection can help if prices fall after you book, but it works only within its conditions and window. Read the terms, book the right car and dates, monitor, and claim promptly with evidence if the price drops.</p>
+      <h2>How Price Drops Are Detected</h2>
+      <p>Price-drop monitoring typically tracks the same or a comparable rental for your dates and terms. A drop is usually confirmed when the supplier or fare is genuinely cheaper under matching conditions — not merely a different car, a different fare type, or an added extra that changes the product. Understand what counts as comparable before you assume you are entitled to a difference.</p>
+      <h2>Rebooking vs Cash Difference</h2>
+      <p>Depending on the offer, you may be able to rebook at the lower price or claim the difference. Rebooking can get you the new price directly, while a cash difference pays you the gap. Check which is available, any time limits, and whether rebooking affects other protections or extras. Choose the option that gives you the best total outcome.</p>
+      <h2>Is It Worth It vs a Price Alert?</h2>
+      <p>Price-drop protection suits travellers who want to book now but stay flexible on the final price. A price alert suits those who can wait and monitor. Compare the two with your timing and flexibility: if you need certainty now, protection may be worth it; if you can watch the market, an alert may be simpler. Read the terms either way.</p>
+<h2>Keep a Simple Booking Record</h2>
+      <p>Save the booking confirmation, the protection terms, and any price screenshots with dates. If you claim, a tidy record — original booking, the lower price you found, and the steps you took — makes the process quicker. Note the protection deadline and diarise it so you do not miss the window.</p>
+<p>Always confirm the final total and the protection terms at the time you book, since supplier rules and offers can change.</p>
+`
   },
   {
     id: 'rent-car-montenegro-greece',
@@ -3052,7 +3107,35 @@ export const ARTICLES: Article[] = [
           Book transparent vehicles with zero hidden airport charges. Apply coupon code <strong class="font-mono text-[#B84200]">LOCALRENT10</strong> on <a href="https://localrent.tpk.lu/G4vT6NUE" target="_blank" rel="noopener noreferrer" class="font-bold underline text-[#B84200]">Localrent</a> or use <strong class="font-mono text-[#B84200]">IG2026</strong> for 8% off on <a href="https://qeeq.tpk.lu/D7nSxEBA" target="_blank" rel="noopener noreferrer" class="font-bold underline text-[#B84200]">QEEQ Global</a>.
         </p>
       </div>
-    `
+    
+      <h2>What the Excess and Deposit Actually Are</h2>
+      <p>The excess is the amount you may have to pay toward damage or theft if a claim is made, before insurance kicks in. The deposit (or a pre-authorization) is money held by the rental company and usually released after the car is returned and checked. They are related but not the same: the excess is your potential liability, while the deposit is a hold. Confusing the two is a common source of surprises.</p>
+      <h2>How Counter "Damage Cover" Works</h2>
+      <p>At the counter, the rental company may offer to reduce or waive the excess for a daily or one-off fee. This can be worthwhile if the excess is high and you want peace of mind, but it is not the only option. Check what the cover includes and excludes, whether it covers third-party vehicle or body damage, and whether it replaces or supplements the excess. Read the terms, not just the sales pitch.</p>
+      <h2>The Credit-Card Hold Explained</h2>
+      <p>Many rentals place a pre-authorization on your credit card for the deposit or excess. This is not usually a charge — it is a hold that reduces your available credit until it is released. The amount and release time vary. Using a credit card (not a debit card) is often preferred because of the protections and because many rentals require one. Understand the hold amount and when it should drop off.</p>
+      <h2>Ways to Reduce the Counter Charge</h2>
+      <ul>
+        <li>Check whether your credit card includes rental car cover, and what it excludes.</li>
+        <li>Consider third-party excess reimbursement, which you pay upfront and claim back if needed — read the terms carefully.</li>
+        <li>Decline covers you do not need, but only if you have alternative protection that fits.</li>
+        <li>Compare the cost of the counter cover against the excess and your own cover.</li>
+      </ul>
+      <h2>Reading the Terms and the Deposit Return</h2>
+      <p>Read what the excess covers and does not, the fuel and cleaning policies, and the conditions for releasing the deposit. Keep the rental agreement, your inspection photos, and the return receipt. Deposit release can take time; if it does not, use the company's refund process and keep evidence.</p>
+      <h2>Common Traps</h2>
+      <p>Common mistakes include accepting redundant cover, misunderstanding the excess versus the deposit, missing damage at pickup, and disputing a charge without evidence. Inspect and photograph the car before and after, note existing damage, and keep all paperwork. If a charge looks wrong, ask for a breakdown and dispute with evidence.</p>
+      <h2>Disputing an Incorrect Charge</h2>
+      <p>Contact the rental company first with your evidence and a clear request. If unresolved, escalate to the platform or your card issuer as appropriate. For a card dispute, act within the allowed timeframe and provide the agreement, inspection notes, and receipts. A well-documented case is far stronger.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Is the counter cover worth it?</strong> It depends on the excess and your own cover — compare the cost. <strong>Is the deposit a charge?</strong> Usually a hold, not a charge, released after return. <strong>Can I use a debit card?</strong> Sometimes, but credit cards are often preferred or required — check.</p>
+      <h2>Bottom Line</h2>
+      <p>Understand the difference between the excess and the deposit, know what counter cover actually includes, check your own credit-card and third-party options, and document the car at pickup and return. That reduces the chance of an unexpected charge and helps you dispute one if it is wrong.</p>
+      <h2>Fuel, Cleaning, and Return Charges</h2>
+      <p>Fuel and cleaning are common sources of unexpected charges. Return the car with the fuel level agreed at pickup, photograph the gauge, and follow the cleaning policy (some charges for interior or exterior cleaning, pets, or smoking). Keep the return receipt and any fuel receipt. Clear documentation prevents disputes and supports a deposit release.</p>
+      <h2>If Damage Happens: The Claim Process</h2>
+      <p>If the car is damaged or involved in an incident, notify the rental company promptly, follow their instructions, and document everything with photos and, where safe, a report. Do not admit fault or sign away your rights. Understand the excess you may owe, any cover you have, and the claims steps. Keep all correspondence and receipts.</p>
+`
   },
   {
     id: 'japan-rail-pass-2026-worth-it-calculator',
@@ -3193,7 +3276,45 @@ export const ARTICLES: Article[] = [
 
       <h2>Our Final Recommendation</h2>
       <p>If you are traveling in <strong>Montenegro, Albania, Greece, Spain, Georgia, or Turkey</strong>, <a href="https://localrent.tpk.lu/G4vT6NUE" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Localrent</a> is unmatched because you can reserve the exact car model (not just "or similar") with transparent zero-deposit options. For global airport pickups across major European or North American hubs, <a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">EconomyBookings</a> and <a href="https://qeeq.tpk.lu/D7nSxEBA" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">QEEQ</a> deliver wholesale pricing.</p>
-    `
+    
+      <h2>What Each Platform Actually Is</h2>
+      <p>DiscoverCars is mainly a comparison and booking marketplace that lists cars from many local rental suppliers, so you compare prices and terms across providers in one place. LocalRent is a peer-to-peer-style marketplace where you rent cars from private hosts or local suppliers, often for longer or more flexible arrangements. EconomyBookings is a comparison and booking site that aggregates offers from multiple suppliers. The key difference is who owns the rental: a broker listing third-party cars (DiscoverCars, EconomyBookings) versus a marketplace connecting you directly with local providers (LocalRent).</p>
+      <h2>How the Booking Flow Differs</h2>
+      <p>On the comparison sites, you search dates and location, compare cars and prices, then book through the platform, which handles the supplier match and often the payment. On LocalRent, you search local hosts, review their listings and reviews, and book directly or through the marketplace's safeguards. The flow is similar — search, compare, book — but the payment protection, cancellation rules, and customer service route can differ depending on whether you are booking with a broker or a local provider.</p>
+      <h2>Price, Deposits, and What Is Included</h2>
+      <p>Headline prices are rarely the full cost. Check the total, including any deposit or pre-authorization, additional driver fees, young-driver surcharges, one-way fees, and airport or delivery charges. Comparison sites can show a lower base rate that grows at checkout, while local listings may look simple but include host-specific rules. Always compare the final payable total and the deposit terms, not just the starting price.</p>
+      <h2>Cars, Requirements, and Availability</h2>
+      <p>Each platform has different supplier networks, so availability varies by location and date. Comparison sites aggregate many suppliers, which can mean more choice but also more variation in quality and terms. Local marketplaces can offer unusual or larger vehicles and local knowledge, but availability depends on individual hosts. Check age limits, licence requirements, and any restrictions on the car type or route before you book.</p>
+      <h2>Insurance, Excess, and Protection</h2>
+      <p>Insurance and excess handling are where prices and risks diverge. Some platforms include basic protection; others show a high excess and sell or suggest additional cover at checkout. Understand what the included insurance covers, what the excess is, and whether you can reduce it. Read whether the protection is with the supplier or the platform, and what exclusions apply.</p>
+      <h2>Service, Disputes, and Flexibility</h2>
+      <p>If something goes wrong — a breakdown, a cleaning dispute, a refund request — the route matters. Broker bookings often go through the platform's support, while direct local arrangements may rely on the host. Check the cancellation and change policy before booking, and read reviews for patterns about service, not just stars. Clear cancellation terms and responsive support are worth paying for.</p>
+      <h2>Which Should You Choose?</h2>
+      <ul>
+        <li><strong>Cheapest base rate for a standard car:</strong> compare across the comparison sites and check the total.</li>
+        <li><strong>Unique, larger, or local vehicles:</strong> a local marketplace may have what brokers do not.</li>
+        <li><strong>No credit card or deposit concerns:</strong> check each platform's deposit and payment options before committing.</li>
+        <li><strong>Complex or multi-driver trips:</strong> compare fees for additional drivers and any restrictions.</li>
+      </ul>
+      <h2>Pros and Cons at a Glance</h2>
+      <p>Comparison sites win on choice and price comparison; local marketplaces can win on unique vehicles and flexible, local arrangements. The trade-offs are variation in supplier quality, different terms, and the need to read the specifics. Book with a clear view of the total cost, deposit, and cancellation policy.</p>
+      <h2>Practical Tips Before You Book</h2>
+      <ul>
+        <li>Compare the final payable total, not the headline rate.</li>
+        <li>Check the deposit/hold amount and when it is released.</li>
+        <li>Read the insurance and excess terms, not just the price.</li>
+        <li>Confirm age, licence, and additional-driver fees.</li>
+        <li>Inspect the car and document its condition on pickup.</li>
+      </ul>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Are comparison sites the cheapest?</strong> Often, but always check the total and deposit. <strong>Is LocalRent safe?</strong> It uses host listings and platform safeguards; read reviews and terms. <strong>Can I book without a credit card?</strong> It depends on the provider and platform — check before you commit.</p>
+      <h2>Bottom Line</h2>
+      <p>The best platform depends on your car, dates, and priorities. Compare final totals and deposit terms, understand the insurance and excess, read the cancellation policy, and match the platform to whether you need choice, unique vehicles, or local flexibility.</p>
+      <h2>One-Way, Multi-Drop, and Group Trips</h2>
+      <p>One-way and multi-city rentals often carry extra fees or restrictions that vary by supplier and platform. Check whether a one-way fee applies, whether the return location has hours that suit you, and whether the platform passes those rules through. For group trips, confirm how many drivers are covered, whether an additional-driver fee applies, and whether the car's size and seats actually fit everyone and the luggage.</p>
+      <h2>Comparing the Same Car Fairly</h2>
+      <p>To compare platforms honestly, keep the car class, dates, pickup and return locations, driver age, and extras identical. Then compare the final total, the deposit or hold, the insurance and excess, and the cancellation policy. A cheaper headline with a large deposit or weak protection is not a better deal.</p>
+`
   },
   {
     id: 'viator-vs-getyourguide-vs-klook',
