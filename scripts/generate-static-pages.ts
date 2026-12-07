@@ -301,6 +301,20 @@ const isNoIndex = (path: string) =>
 
 
 
+
+function relatedGuidesHtml(art) {
+  var same = ARTICLES.filter(function (a) { return a.silo === art.silo && a.id !== art.id; });
+  var pick = same.slice(0, 4);
+  if (!pick.length) return '';
+  var links = pick.map(function (a) { return '<li><a href="/' + a.slug + '">' + a.title + '</a></li>'; }).join('');
+  var hub = art.silo === 'connectivity' ? '/esim' : art.silo === 'transport' ? '/car-rental' : art.silo === 'booking' ? '/flights' : '/about';
+  return '<div class="bm-related" style="margin:2rem 0 0;padding:1.25rem;border:1px solid #E5E5E1;background:#FAF9F6;">'
+    + '<h3 style="margin:0 0 .5rem;font-size:1rem;font-weight:700;">Related guides in ' + art.silo + '</h3>'
+    + '<ul style="margin:0 0 .75rem;padding-left:1.1rem;line-height:1.6;">' + links + '</ul>'
+    + '<p style="margin:0;font-size:.85rem;"><a href="' + hub + '" style="color:#E55B13;font-weight:600;">Browse the full ' + art.silo + ' hub &rarr;</a></p>'
+    + '</div>';
+}
+
 // Add all articles
 
 for (const art of ARTICLES) {
@@ -318,7 +332,9 @@ for (const art of ARTICLES) {
     noindex: isNoIndex(slug),
 
     content: `<h1>${art.title}</h1>
-    ${art.content}`
+    ${art.content}
+
+    ${relatedGuidesHtml(art)}`
 
   });
 

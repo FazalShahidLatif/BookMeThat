@@ -239,7 +239,7 @@ export default function SiloGuides({
                 <span className="text-[9px] font-mono bg-[#E55B13]/10 text-[#E55B13] px-2 py-0.5 font-bold uppercase">Verified Partner Rates</span>
               </div>
               <p className="text-xs text-gray-700 leading-relaxed font-sans">
-                <strong>Core Logistics Answer:</strong> Comparing top-tier providers across cellular connectivity, car rentals, and flight delay claims. Booking directly through verified affiliate gateways unlocks direct wholesale pricing with zero broker surcharges.
+                <strong>Core Logistics Answer:</strong> This guide covers {viewedArticle.longTailKeywords?.[0] || viewedArticle.title} — compare real prices, deposit and coverage terms before you book.
               </p>
               <div className="flex flex-wrap gap-2 text-[10px] font-mono text-gray-600 pt-1">
                 <span className="bg-white border border-[#E5E5E1] px-2 py-0.5">Primary Target: {viewedArticle.longTailKeywords[0] || viewedArticle.title}</span>
