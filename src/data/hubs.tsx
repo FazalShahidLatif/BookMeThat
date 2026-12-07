@@ -59,6 +59,7 @@ export const HUBS = {
   <li><a href="/saily-esim-japan">Saily eSIM for Japan</a> — plan and activation notes.</li>
   <li><a href="/saily-esim-for-japan-easy">Saily eSIM for Japan (easy setup)</a> — a simpler option.</li>
   <li><a href="/best-esim-for-japan-reddit">Best eSIM for Japan per Reddit</a> — real user picks.</li>
+  <li><a href="/cookie-policy">Cookie Policy</a> — how this site uses cookies.</li>
 </ul>
 
 <h2>How we choose</h2>
