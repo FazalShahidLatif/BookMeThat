@@ -901,7 +901,7 @@ export const ARTICLES: Article[] = [
 <div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
-<li><a href="/localrent-car-hire-secrets-balkans-georgia">Localrent Secret Deals: Renting Under-$20 Cars in Montenegro, Greece &amp; Georgia</a></li><li><a href="/car-rental-insurance-excess-counter-hacks">Car Rental Insurance Excess Explained: How to Avoid Counter Scams &amp; €3,000 Deposit Holds</a></li><li><a href="/localrent-georgia-tbilisi-car-rental-reviews-model">Localrent Georgia Tbilisi Car Rental Reviews: Verified Vehicle Models Guide</a></li><li><a href="/renting-cars-montenegro-greece-georgia-safety">Driving Abroad: Montenegro, Greece &amp; Georgia Checklist</a></li>
+<li><a href="/localrent-car-hire-secrets-balkans-georgia">Localrent Secret Deals: Renting Under-$20 Cars in Montenegro, Greece &amp; Georgia</a></li><li><a href="/car-rental-insurance-excess-counter-hacks">Car Rental Insurance Excess Explained: How to Avoid Counter Scams &amp; €3,000 Deposit Holds</a></li><li><a href="/localrent-georgia-tbilisi-car-rental-reviews-model">Localrent Georgia Tbilisi Car Rental Reviews: Verified Vehicle Models Guide</a></li><li><a href="/renting-cars-montenegro-greece-georgia-safety">Driving Abroad: Montenegro, Greece &amp; Georgia Checklist</a></li><li><a href="/discovercars-vs-localrent-vs-economybookings">DiscoverCars vs Localrent vs EconomyBookings</a> — compare the brokers.</li>
 </ul>
 </div>
 `
@@ -1105,7 +1105,7 @@ export const ARTICLES: Article[] = [
 <div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
-<li><a href="/localrent-car-hire-secrets-balkans-georgia">Localrent Secret Deals: Renting Under-$20 Cars in Montenegro, Greece &amp; Georgia</a></li><li><a href="/localrent-georgia-tbilisi-car-rental-reviews-model">Localrent Georgia Tbilisi Car Rental Reviews: Verified Vehicle Models Guide</a></li><li><a href="/car-rental-insurance-excess-counter-hacks">Car Rental Insurance Excess Explained: How to Avoid Counter Scams &amp; €3,000 Deposit Holds</a></li><li><a href="/renting-cars-montenegro-greece-georgia-safety">Driving Abroad: Montenegro, Greece &amp; Georgia Checklist</a></li>
+<li><a href="/localrent-car-hire-secrets-balkans-georgia">Localrent Secret Deals: Renting Under-$20 Cars in Montenegro, Greece &amp; Georgia</a></li><li><a href="/localrent-georgia-tbilisi-car-rental-reviews-model">Localrent Georgia Tbilisi Car Rental Reviews: Verified Vehicle Models Guide</a></li><li><a href="/car-rental-insurance-excess-counter-hacks">Car Rental Insurance Excess Explained: How to Avoid Counter Scams &amp; €3,000 Deposit Holds</a></li><li><a href="/discovercars-vs-localrent-vs-economybookings">DiscoverCars vs Localrent vs EconomyBookings</a> — compare the brokers.</li>
 </ul>
 </div>
 `
