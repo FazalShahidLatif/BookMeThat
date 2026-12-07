@@ -6,6 +6,7 @@ export const ARTICLES_JAPAN_ESIM: Article[] = [
   // ============================================================
   {
     id: 'best-esim-for-japan',
+    atAGlance: { topPick: "Saily", bestFor: "Best overall for most Japan travelers — flexible plans, fast 5G, from $2.53/GB", runnerUp: "Airalo", note: "Airalo is best for short trips (simplest app)." },
     title: 'Best ESIM for Japan 2026: Airalo vs Ubigi vs Holafly vs Saily vs Klook',
     slug: 'best-esim-for-japan',
     silo: 'connectivity',

@@ -249,6 +249,43 @@ export default function SiloGuides({
             </div>
           </div>
 
+          <div className="my-6 rounded-none border border-[#E5E5E1] bg-white p-4 sm:p-5">
+            <div className="flex items-center justify-between mb-2">
+              <span className="text-xs font-mono font-bold text-[#E55B13] uppercase tracking-wider">⚡ At a Glance</span>
+              <span className="text-[9px] font-mono text-gray-500 uppercase">Quick decision</span>
+            </div>
+            {viewedArticle.atAGlance ? (
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                <div className="border border-[#E5E5E1] bg-[#FAF9F6] p-2.5">
+                  <div className="text-[9px] font-mono text-gray-500 uppercase">Top pick</div>
+                  <div className="font-bold text-sm mt-0.5">{viewedArticle.atAGlance.topPick}</div>
+                  <div className="text-gray-600 mt-0.5">{viewedArticle.atAGlance.bestFor}</div>
+                </div>
+                {viewedArticle.atAGlance.runnerUp && (
+                  <div className="border border-[#E5E5E1] p-2.5">
+                    <div className="text-[9px] font-mono text-gray-500 uppercase">Runner-up</div>
+                    <div className="font-bold text-sm mt-0.5">{viewedArticle.atAGlance.runnerUp}</div>
+                  </div>
+                )}
+                <div className="border border-[#E5E5E1] p-2.5">
+                  <div className="text-[9px] font-mono text-gray-500 uppercase">Compare before booking</div>
+                  <div className="text-gray-600 mt-0.5">{viewedArticle.atAGlance.note || "Check price, coverage and deposit terms."}</div>
+                </div>
+              </div>
+            ) : (
+              <p className="text-xs text-gray-700 leading-relaxed">
+                <strong className="text-gray-900">At a glance:</strong> this guide compares the top options in the {viewedArticle.silo} space on real price, coverage and terms — start with the quickest answer, then compare the table below before you book.
+              </p>
+            )}
+            <div className="flex flex-wrap gap-2 mt-3">
+              <button type="button" onClick={() => window.dispatchEvent(new CustomEvent("bookmethatNav", { detail: { tab: "quiz" } }))} className="inline-flex items-center gap-1.5 bg-[#E55B13] hover:bg-[#cf4f10] text-white text-xs font-bold px-3 py-2 rounded-none">
+                Find your match in 60s →
+              </button>
+              <button type="button" onClick={() => window.dispatchEvent(new CustomEvent("bookmethatNav", { detail: { tab: "calculators" } }))} className="inline-flex items-center gap-1.5 border border-[#E5E5E1] hover:border-[#E55B13] text-gray-800 text-xs font-semibold px-3 py-2 rounded-none">
+                Run a calculator
+              </button>
+            </div>
+          </div>
           {/* Optimized Image with Alt Text markup visible */}
           <div className="relative aspect-video rounded-none overflow-hidden border border-[#E5E5E1] bg-[#FAF9F6]">
             <OptimizedImage 

@@ -9,6 +9,13 @@ export interface AffiliatePartner {
   features: string[];
 }
 
+export interface AtAGlance {
+  topPick: string;
+  bestFor: string;
+  runnerUp?: string;
+  note?: string;
+}
+
 export interface Article {
   id: string;
   title: string;
@@ -24,6 +31,7 @@ export interface Article {
   altTextMap: Record<string, string>; // Image optimization
   metaTitle?: string; // SEO optimization
   metaDescription?: string; // SEO optimization
+  atAGlance?: AtAGlance;
 }
 
 export interface SiloCategory {

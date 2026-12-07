@@ -7,6 +7,7 @@ export const ARTICLES: Article[] = [
   // ==========================================
   {
     id: 'best-esim-italy',
+    atAGlance: { topPick: "Saily", bestFor: "Best overall for most Italy travelers (5GB ~$14, nationwide)", runnerUp: "Airalo", note: "Airalo is better for short trips (simple app)." },
     title: 'Best eSIM for Italy 2026: Honest Comparison (Tested with Real Data)',
     slug: 'best-esim-italy',
     silo: 'connectivity',
@@ -3783,6 +3784,7 @@ export const ARTICLES: Article[] = [
   // ==========================================
   {
     id: 'best-esim-japan',
+    atAGlance: { topPick: "Saily eSIM", bestFor: "Best overall & speed — NTT Docomo/SoftBank, lowest latency (5GB ~$13.50)", runnerUp: "Airalo Moshi Moshi", note: "Best for light trips (3GB ~$8.50). Yesim for heavy video/tethering." },
     title: 'Best eSIM for Japan 2026: Pocket Wi-Fi vs. eSIM Tested on Shinkansen & Tokyo Metro',
     slug: 'best-esim-japan',
     silo: 'connectivity',
@@ -3918,6 +3920,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: 'best-esim-usa',
+    atAGlance: { topPick: "Saily", bestFor: "Cheapest overall — T-Mobile 5G, best rural/national park coverage", runnerUp: "Yesim", note: "Airalo for small data (<5GB); Yesim for unlimited no-throttle on AT&T/T-Mobile." },
     title: 'Best Travel eSIM for USA 2026: T-Mobile vs AT&T Network Coverage & Unlimited Plans',
     slug: 'best-esim-usa',
     silo: 'connectivity',

@@ -315,6 +315,22 @@ function relatedGuidesHtml(art) {
     + '</div>';
 }
 
+function atAGlanceHtml(art: any) {
+  var a = art.atAGlance;
+  var style = 'margin:1rem 0 0;padding:1rem;border:1px solid #E5E5E1;background:#FAF9F6;';
+  if (a) {
+    return '<div style="' + style + '">'
+      + '<div style="font:700 11px/1 sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#E55B13;margin-bottom:.5rem;">At a Glance</div>'
+      + '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.6rem;font-size:.82rem;">'
+      + '<div style="border:1px solid #E5E5E1;background:#fff;padding:.5rem;"><div style="color:#6b6b66;font-size:10px;text-transform:uppercase;letter-spacing:.05em;">Top pick</div><div style="font-weight:700;font-size:.9rem;">' + a.topPick + '</div><div style="color:#444;">' + a.bestFor + '</div></div>'
+      + (a.runnerUp ? '<div style="border:1px solid #E5E5E1;background:#fff;padding:.5rem;"><div style="color:#6b6b66;font-size:10px;text-transform:uppercase;letter-spacing:.05em;">Runner-up</div><div style="font-weight:700;font-size:.9rem;">' + a.runnerUp + '</div></div>' : '')
+      + '<div style="border:1px solid #E5E5E1;background:#fff;padding:.5rem;"><div style="color:#6b6b66;font-size:10px;text-transform:uppercase;letter-spacing:.05em;">Compare before booking</div><div>' + (a.note || 'Check price, coverage and deposit terms.') + '</div></div>'
+      + '</div>'
+      + '<div style="margin-top:.6rem;"><a href="/?tab=quiz" style="color:#E55B13;font-weight:600;">Find your match in 60s &rarr;</a></div>'
+      + '</div>';
+  }
+  return '<div style="' + style + 'font-size:.85rem;color:#333;"><strong style="color:#111;">At a glance:</strong> this guide compares the top options in the ' + art.silo + ' space on real price, coverage and terms — start with the quickest answer, then compare before you book. <a href="/?tab=quiz" style="color:#E55B13;font-weight:600;">Find your match in 60s &rarr;</a></div>';
+}
 // Add all articles
 
 for (const art of ARTICLES) {
@@ -332,6 +348,7 @@ for (const art of ARTICLES) {
     noindex: isNoIndex(slug),
 
     content: `<h1>${art.title}</h1>
+    ${atAGlanceHtml(art)}
     ${art.content}
 
     ${relatedGuidesHtml(art)}`
