@@ -21,12 +21,18 @@ import AIFlightStayPlanner from './components/AIFlightStayPlanner';
 import { AffiliateLink } from './components/AffiliateLink';
 import BrandLogo, { BrandIcon } from './components/BrandLogo';
 import OutboundClickTracker from './components/OutboundClickTracker';
+import HubGuide from './data/hubs';
 
 type ActiveTab = 'overview' | 'planner' | 'calculators' | 'guides' | 'legal' | 'heatmap' | 'faq' | 'quiz' | 'flightsRooms';
 type EdgeNode = 'fra' | 'nrt' | 'sfo' | 'sin' | 'lhr';
 type AppLanguage = 'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'ja' | 'ko' | 'th' | 'vi' | 'id' | 'da' | 'sv' | 'no' | 'fi' | 'pl' | 'nl' | 'ru' | 'zh' | 'ar';
 
 export default function App() {
+  const currentPath = typeof window !== 'undefined' ? window.location.pathname : '/';
+  const isEsimHub = currentPath === '/esim';
+  const isCarHub = currentPath === '/car-rental';
+  const isFlightsHub = currentPath === '/flights';
+
   const [activeTab, setActiveTab ] = useState<ActiveTab>('overview');
   const [appLanguage, setAppLanguage] = useState<AppLanguage>('en');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -2008,11 +2014,23 @@ body {
                   <div className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
                     Direct Travel Deals & <span className="not-italic font-bold block mt-2 text-[#B84200]">Promo Code Vault.</span>
                   </div>
-                ) : (
-                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
-                    Direct Travel Deals & <span className="not-italic font-bold block mt-2 text-[#B84200]">Promo Code Vault.</span>
-                  </h1>
-                )}
+                ) : isEsimHub ? (
+                                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
+                                    Travel eSIM Guide 2026: How to Choose, Install and Save
+                                  </h1>
+                                ) : isCarHub ? (
+                                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
+                                    Car Rental Without a Credit Card Deposit: What to Check
+                                  </h1>
+                                ) : isFlightsHub ? (
+                                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
+                                    Flight Delay Compensation Hub: EU261, UK261 &amp; US Rules
+                                  </h1>
+                                ) : (
+                                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
+                                    Direct Travel Deals & <span className="not-italic font-bold block mt-2 text-[#B84200]">Promo Code Vault.</span>
+                                  </h1>
+                                )}
                 
                 <p className="text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl">
                   Bypass costly travel brokers. Secure wholesale-direct eSIM cell connectivity, premium scooter/car rentals, delayed flight cash-backs, and attraction passes with active promotion codes verified in real time.
@@ -2796,12 +2814,18 @@ body {
             </div>
 
             <div className="bg-white border border-[#E5E5E1] p-6 sm:p-8 shadow-[0_4px_25px_rgba(0,0,0,0.02)] view-enter">
-              {activeTab === 'flightsRooms' && <AIFlightStayPlanner />}
-              {activeTab === 'planner' && <InteractivePlanner />}
-              {activeTab === 'calculators' && <ComparisonCalculators />}
-              {(activeTab === 'guides' || activeTab === 'overview') && (
-                <SiloGuides onViewArticle={(art) => setActiveArticle(art)} initialArticle={activeArticle} />
-              )}
+              {activeTab === 'flightsRooms' && !isFlightsHub && <AIFlightStayPlanner />}
+                            {activeTab === 'planner' && <InteractivePlanner />}
+                            {activeTab === 'calculators' && !isCarHub && <ComparisonCalculators />}
+                            {(activeTab === 'guides' || activeTab === 'overview') && (
+                              isEsimHub ? (
+                                <HubGuide hub="esim" />
+                              ) : (
+                                <SiloGuides onViewArticle={(art) => setActiveArticle(art)} initialArticle={activeArticle} />
+                              )
+                            )}
+                            {isCarHub && <HubGuide hub="car-rental" />}
+                            {isFlightsHub && <HubGuide hub="flights" />}
               {activeTab === 'heatmap' && <SEOHeatmapConsole />}
               {activeTab === 'faq' && <TravelFAQConsole />}
               {activeTab === 'quiz' && <TravelQuizWidget />}
