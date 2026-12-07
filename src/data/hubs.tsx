@@ -114,7 +114,7 @@ export const HUBS = {
   <li><a href="/qeeq-car-rental-price-drop-protection-secrets">QEEQ price-drop protection</a> — price changes and cancellation rules.</li>
   <li><a href="/localrent-georgia-tbilisi-car-rental-reviews-model">Localrent in Georgia</a> — a real pickup and driving example.</li>
   <li><a href="/international-ground-logistics-car-rental-transfers">International ground logistics</a> — when to rent and when to take a transfer.</li>
-  <li><a href="/discovercars-vs-localrent-vs-economybookings">Zero-deposit comparison</a> — what to check across brokers.</li>
+  <li><a href="/renting-cars-montenegro-greece-georgia-safety">Montenegro, Greece &amp; Georgia checklist</a> — what to check before you book.</li>
 </ul>
 
 <h2>How we choose</h2>
