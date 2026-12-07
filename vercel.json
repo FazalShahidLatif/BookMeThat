@@ -10,6 +10,11 @@
     {
       "source": "/tag/:path*",
       "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/tag/:path*",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -241,16 +246,132 @@
       "source": "/go/yesim",
       "destination": "https://yesim.tpk.lu/G4BRVuDa",
       "statusCode": 301
+    },
+    {
+      "source": "/category/economics/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/cars.html",
+      "destination": "/car-rental",
+      "statusCode": 301
+    },
+    {
+      "source": "/flights.html",
+      "destination": "/flights",
+      "statusCode": 301
+    },
+    {
+      "source": "/destinations/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/projects/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/services/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/travel-guides/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/flight-deals/",
+      "destination": "/flights",
+      "statusCode": 301
+    },
+    {
+      "source": "/hello-world/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/the-global-shuffle/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/the-visa-revolution/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/earning-in-usd-eur-and-investing-in-emerging-markets/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/5-emerging-digital-nomad-hubs-for-2026-including-the-2-year-visa/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/5-emerging-digital-nomad-hubs-for-2026-including-the-2-year-colombia-visa/",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/nomad-internet-explained/",
+      "destination": "/ultimate-global-travel-connectivity-blueprint",
+      "statusCode": 301
+    },
+    {
+      "source": "/ai-seo",
+      "destination": "/planner",
+      "statusCode": 301
+    },
+    {
+      "source": "/compliance",
+      "destination": "/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/transport",
+      "destination": "/car-rental",
+      "statusCode": 301
+    },
+    {
+      "source": "/heatmap",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/guides/cheap-car-rental-low-deposit-secrets",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/guides/travel-security-borderless-finance-vpn-guide",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/guides/double-savings-booking-bundles-compensation-guide",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/guides/ultimate-travel-esim-comparison-guide",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/vendor/blue-ocean-hub/",
+      "destination": "/",
+      "statusCode": 410
     }
   ],
   "rewrites": [
     {
       "source": "/(favicon.ico|favicon.png|apple-touch-icon.png|apple-touch-icon-precomposed.png|site.webmanifest|manifest.json|ads.txt|sitemap.xml|sitemap.xsl|robots.txt|llms.txt|llms-full.txt)",
       "destination": "/$1"
-    },
-    {
-      "source": "/:path*",
-      "destination": "/index.html"
     }
   ],
   "headers": [

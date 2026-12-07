@@ -34,11 +34,12 @@ async function startServer() {
   // Support JSON request parsing
   app.use(express.json());
 
-  // Redirect non-www to www in production for SEO and canonicalization
+  // Canonical host is bookmethat.com (apex). Redirect www to apex so the
+  // canonical, sitemap and internal links all agree on one host.
   app.use((req, res, next) => {
     const host = req.headers.host;
-    if (host && host.split(':')[0] === "bookmethat.com") {
-      return res.redirect(301, `https://www.bookmethat.com${req.originalUrl}`);
+    if (host && host.split(':')[0] === "www.bookmethat.com") {
+      return res.redirect(301, `https://bookmethat.com${req.originalUrl}`);
     }
     next();
   });
@@ -604,7 +605,7 @@ async function startServer() {
     const isArticle = ARTICLES.some(art => pathname === art.slug.toLowerCase());
 
     if (!validStaticPaths.includes(pathname) && !isArticle) {
-      return res.redirect(301, "/");
+      return res.status(404).type("text/plain").send("Not found");
     }
 
     // Serve the fully prerendered page (real content + JSON-LD) when the build produced one,
@@ -613,8 +614,6 @@ async function startServer() {
       const prerendered = path.join(process.cwd(), "dist", pathname, "index.html");
       if (fs.existsSync(prerendered)) {
         let html = fs.readFileSync(prerendered, "utf-8");
-        // Normalize canonical / og:url / JSON-LD hosts to the canonical www domain.
-        html = html.replace(/https:\/\/bookmethat\.com\//g, "https://www.bookmethat.com/");
         return res.status(200).set({ "Content-Type": "text/html; charset=utf-8" }).end(html);
       }
     }
@@ -631,7 +630,7 @@ async function startServer() {
 
       const pathname = req.path.toLowerCase().replace(/^\/+|\/+$/g, ""); // strip slashes
       const normalizedPath = req.path === "/" ? "" : req.path.replace(/\/+$/, "");
-      const canonicalUrl = `https://www.bookmethat.com${normalizedPath}`;
+      const canonicalUrl = `https://bookmethat.com${normalizedPath}`;
 
       let title = "BookMeThat — Travel eSIM, Local Car Rental & Flight Delay Deals";
       let description = "Compare verified 5G travel eSIMs, direct local car rentals with zero credit card deposits, and claim up to €600 EU261 flight delay compensation with zero broker markups.";

@@ -171,6 +171,17 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
   <li><a href="/step-by-step-esim-installation-manual">Step-by-step eSIM installation</a> — a hands-on setup guide.</li>
   <li><a href="/keep-home-number-active-abroad-otp-sms-guide">Keep your home number active</a> — bank 2FA and SMS strategies.</li>
   <li><a href="/nomad-esim-review">Nomad eSIM review</a> — long-stay and digital-nomad use.</li>
+  <li><a href="/abroad-in-japan-esim">Abroad in Japan: eSIM setup</a> — arrival and activation steps.</li>
+  <li><a href="/airalo-japan-esim">Airalo eSIM for Japan</a> — coverage and plan notes.</li>
+  <li><a href="/best-esim-japan-easy">Best eSIM for Japan (easy setup)</a> — a simpler option.</li>
+  <li><a href="/esim-for-japan-travel">eSIM for Japan travel</a> — what to buy before you fly.</li>
+  <li><a href="/esims-for-japan">eSIMs for Japan</a> — comparing the main options.</li>
+  <li><a href="/holafly-esim-japan">Holafly eSIM for Japan</a> — unlimited-plan details.</li>
+  <li><a href="/klook-esim-for-japan">Klook eSIM for Japan</a> — bundle and discount notes.</li>
+  <li><a href="/airalo-esim-for-japan">Airalo eSIM for Japan</a> — setup and coverage details.</li>
+  <li><a href="/saily-esim-japan">Saily eSIM for Japan</a> — plan and activation notes.</li>
+  <li><a href="/saily-esim-for-japan-easy">Saily eSIM for Japan (easy setup)</a> — a simpler option.</li>
+  <li><a href="/best-esim-for-japan-reddit">Best eSIM for Japan per Reddit</a> — real user picks.</li>
 </ul>
 
 <h2>How we choose</h2>
