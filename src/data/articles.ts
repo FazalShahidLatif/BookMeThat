@@ -783,8 +783,8 @@ export const ARTICLES: Article[] = [
     altTextMap: {
       hero: 'A beautiful sleek rental hatchback vehicle parked along a pristine seaside cliffside highway overlooking intense blue waters.'
     },
-    metaTitle: "Car Rental Abroad 2026: How to Rent a Car Without a €3,000 Deposit Hold",
-    metaDescription: "Renting a car overseas? Skip the huge credit card holds. Compare Localrent, GetTransfer, and QEEQ to find low-deposit deals and save up to 30% on car hire — with current promo codes.",
+    metaTitle: "Rent a Car Abroad Without a €3,000 Deposit Hold",
+    metaDescription: "Compare Localrent, GetTransfer and QEEQ for low-deposit car hire abroad. Save up to 30% and avoid the €3,000 card hold.",
     content: `
       <h2>Reclaiming Control of Your On-Ground Vacation Travel</h2>
       <p>Airport ground logistics can represent a stressful roadblock. From pushy desk agents pushing overpriced coverage products to unreliable municipal taxi queues, securing ground travel is plagued with hidden costs. Deploying smart decentralized rental engines bypasses standard corporate brokers.</p>
@@ -831,8 +831,6 @@ export const ARTICLES: Article[] = [
       <p>Compare the all-in cost: rental base and fees, fuel, insurance, cross-border charges, parking; transfer fares and any waiting; and your time. A cheap option that costs you hours or adds risk may not be the best value.</p>
       <h2>Common Mistakes</h2>
       <p>Common errors include assuming cross-border use is allowed, underestimating transfer time, and not checking insurance or excess. Confirm the rules and totals before booking, and keep documentation.</p>
-      <h2>Frequently Asked Questions</h2>
-      <p><strong>Should I rent or take a transfer?</strong> It depends on your route, group, and flexibility needs. <strong>Can I take a rental across a border?</strong> Only if the agreement and insurance allow — check first. <strong>How far ahead should I book?</strong> Peak periods and complex routes may need earlier booking.</p>
       <h2>Bottom Line</h2>
       <p>International ground logistics works best when you match the mode to each leg: rent for flexible multi-stop trips, use transfers for point-to-point moves, and compare the all-in cost, time, and insurance. Confirm cross-border rules and keep documentation.</p>
       <h2>A Simple Planning Template</h2>
@@ -1299,8 +1297,8 @@ export const ARTICLES: Article[] = [
     altTextMap: {
       hero: 'A traveler standing on the Shinkansen platform at Kyoto Station with a rolling suitcase and a Suica card in hand.'
     },
-    metaTitle: 'Complete Trip to Japan 2026: Tokyo to Kyoto in 7 Days + Rail, eSIM & Tours',
-    metaDescription: 'The complete Japan journey in one page: flights, the rail pass math, an eSIM that holds 5G on the Shinkansen, luggage forwarding, Suica card, hotels and day tours. Verified 2026.',
+    metaTitle: 'Complete Japan 2026: Tokyo to Kyoto in 7 Days',
+    metaDescription: 'The complete Japan trip: flights, rail pass math, eSIM, luggage forwarding, Suica, hotels and day tours. Verified 2026.',
     content: `
       <h2>The Traveler’s Japan Journey, Step by Step</h2>
       <p>Tokyo to Kyoto in seven days is the classic Golden Route, and it is where most first-time visitors actually go. This page puts the whole route in one place: fly in, sort the rail math, stay connected, forward your bags, tap on with a card, sleep, see the sights, and know what a delayed flight is worth on the way home.</p>
@@ -1383,8 +1381,8 @@ export const ARTICLES: Article[] = [
     altTextMap: {
       hero: 'Colosseum in Rome at golden hour with a traveler holding a smartphone showing an active eSIM connection.'
     },
-    metaTitle: 'Complete Trip to Italy 2026: Rome to Florence 7-Day Guide + eSIM, Trains & Tours',
-    metaDescription: 'The complete Italy journey in one page: Rome to Florence by train, eSIM, luggage storage, Vatican tours, and EU261 flight delay claims. Verified 2026 with promo codes.',
+    metaTitle: 'Complete Italy 2026: Rome to Florence 7-Day Guide',
+    metaDescription: 'The complete Italy trip: Rome to Florence by train, eSIM, luggage storage, Vatican tours and EU261 claims. Verified 2026.',
     content: `
       <h2>The Traveler's Italy Journey, Step by Step</h2>
       <p>Starting in Rome and ending in Florence, this is not one article. It is the complete journey you will actually make: fly in, get connected, ride the train, leave your bags, see the sights and claim your money back when the flight home goes wrong.</p>
@@ -1469,7 +1467,7 @@ export const ARTICLES: Article[] = [
     altTextMap: {
       hero: 'Longtail boat on turquoise water in Phuket with limestone cliffs in the background and a smartphone showing active eSIM connection.'
     },
-    metaTitle: 'Complete Trip to Thailand 2026: Bangkok to Phuket 10-Day Guide + eSIM, Tours & Insurance',
+    metaTitle: 'Complete Trip to Thailand 2026: Bangkok to Phuket 10-Day Guide',
     metaDescription: 'The complete Thailand journey in one page: Bangkok to Phuket, eSIM, luggage storage, island tours, and travel insurance. Verified 2026 with promo codes.',
     content: `
       <h2>The Traveler's Thailand Journey, Step by Step</h2>
@@ -2296,7 +2294,7 @@ export const ARTICLES: Article[] = [
     altTextMap: {
       hero: 'A pristine mountain pass road in Mestia, Georgia, with a compact rental SUV parked safely on the side of a wildflower field.'
     },
-    metaTitle: "Localrent Deals: Renting Under-$20/Day Cars with €0 Deposit (Montenegro & Georgia)",
+    metaTitle: "Localrent Deals: Under-$20/Day Cars, No Deposit",
     metaDescription: "How to book verified local supplier rental cars under $20/day in Montenegro, Greece, Georgia & Albania. No credit card deposit, cash accepted.",
     content: `
       <h2>The Corporate Car Rental Cartel: Exposing Hidden Penalties</h2>
@@ -2811,8 +2809,8 @@ export const ARTICLES: Article[] = [
     altTextMap: {
       hero: 'Happy traveler walking down a scenic city sidewalk with only a lightweight backpack, completely baggage-free.'
     },
-    metaTitle: "Radical Storage Review 2026: Is It Safe, and What Are the Bag Size Limits?",
-    metaDescription: "Is Radical Storage safe? What are the real bag size limits? We cover the $5 flat rate, the $500 guarantee, hotel storage alternatives, and the 10% discount code that works.",
+    metaTitle: "Radical Storage Review 2026: Safe? Bag Limits & Costs",
+    metaDescription: "Is Radical Storage safe? Real bag size limits, the $5 flat rate, the $500 guarantee and the 10% discount code.",
     content: `
       <h2>Is Radical Storage Safe? The 30-Second Answer</h2>
       <p><strong>Yes.</strong> Radical Storage works with vetted local businesses — cafes, hotels, and shops they call "Angels" — that agree to watch a bag for the day. You pick the location on a map, pay online, and get a QR code. Every bag is covered by a <strong>$500 security guarantee</strong>, so if a bag goes missing you are compensated rather than simply losing it.</p>
@@ -3137,7 +3135,7 @@ export const ARTICLES: Article[] = [
     ],
     searchVolume: '2,800/mo',
     metaTitle: "Localrent Georgia Review: Rent a Car in Tbilisi From $15/Day",
-    metaDescription: "We rented through Localrent in Tbilisi and drove to Kazbegi. Real prices from $15/day, zero-deposit options, what the handover is actually like, and the insurance traps to avoid.",
+    metaDescription: "We rented through Localrent in Tbilisi and drove to Kazbegi. Real $15/day prices, zero-deposit options and the insurance traps to avoid.",
     altTextMap: {
       hero: 'Independent rental SUV parked near a scenic medieval church complex in Tbilisi, Georgia with high Caucasus mountains behind.'
     },
@@ -3801,8 +3799,8 @@ export const ARTICLES: Article[] = [
     altTextMap: {
       hero: 'Traveler checking Google Maps on smartphone at Shibuya Crossing Tokyo with high-speed 5G eSIM connected.'
     },
-    metaTitle: "Best eSIM for Japan 2026: Pocket Wi-Fi vs eSIM — Tested on Bullet Trains (From $13.50)",
-    metaDescription: "Going to Japan and need data? We tested Saily, Airalo & Ubigi on Shinkansen bullet trains and Tokyo Metro. Compare 5G speeds and find the best eSIM — plans from $13.50 with working promo codes.",
+    metaTitle: "Best eSIM for Japan 2026: Tested on Bullet Trains",
+    metaDescription: "We tested Saily, Airalo & Ubigi on Shinkansen and Tokyo Metro. Compare 5G speeds and plans from $13.50.",
     content: `
       <p>Planning a trip to Japan in 2026? Carrying a bulky physical Pocket Wi-Fi router, managing its charging cable, and risking a $200 penalty for losing the return envelope at Narita Airport is officially outdated. Modern travel eSIMs connect directly to Japan's tier-1 cellular operators—<strong>NTT Docomo</strong> and <strong>SoftBank</strong>—for a fraction of the cost.</p>
 
@@ -3907,8 +3905,6 @@ export const ARTICLES: Article[] = [
       <p>Japan is well covered by mobile networks, so the main choice is how much data you need and how long you stay. For a short city trip, a modest data plan is often enough if you use Wi-Fi for larger tasks. For longer stays or heavy use, choose a larger plan or a longer validity. Check that the plan covers Japan and matches your trip length.</p>
       <h2>Practical Tips for the Trip</h2>
       <p>Install the eSIM before you travel and set it as your data line, keeping your home line available for calls and messages where needed. Use Wi-Fi for large downloads, and keep an offline map ready. If you cross between islands or regions, coverage is generally good, but check your plan for any roaming details.</p>
-      <h2>Frequently Asked Questions</h2>
-      <p><strong>Can I keep my home number?</strong> Yes — the eSIM is for data; your home line can stay for calls and texts. <strong>Do I need to swap my SIM?</strong> No — you add the eSIM on a compatible phone. <strong>What if data does not work?</strong> Check the data line settings, enable data roaming for the travel line, and restart if needed.</p>
       <h2>Bottom Line</h2>
       <p>For Japan, pick an eSIM that matches your data needs and trip length, install it before you fly, and manage your data with Wi-Fi and offline maps. Keep your home line for calls and messages, and test data on arrival.</p><div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
@@ -3937,8 +3933,8 @@ export const ARTICLES: Article[] = [
     altTextMap: {
       hero: 'Traveler using smartphone with Brooklyn Bridge in New York background checking USA 5G eSIM cellular signal.'
     },
-    metaTitle: "Cheapest USA eSIM 2026: Compare Saily, Airalo & Yesim (From $22.95)",
-    metaDescription: "Cheap flat-rate USA eSIM plans from $22.95, tested on T-Mobile & AT&T 5G. Compare Saily, Airalo & Yesim — no hidden fees, 15% off with code TECH, real coverage tested.",
+    metaTitle: "Cheapest USA eSIM 2026: Saily, Airalo & Yesim",
+    metaDescription: "Cheap flat-rate USA eSIM plans from $22.95, tested on T-Mobile and AT&T 5G. Compare Saily, Airalo and Yesim.",
     content: `
       <h2>What Is the Best eSIM for USA Travel?</h2>
       <p><strong>The short answer:</strong> for most trips, <strong>Saily</strong> is the cheapest eSIM for USA travel because it runs on T-Mobile 5G — the network with the widest coverage across the whole country, including smaller cities and national parks where AT&T drops out. If you only need light data, <strong>Airalo</strong> has cheaper starter plans. If you want truly unlimited data with no throttling, <strong>Yesim</strong> is the one to pick.</p>
@@ -4268,7 +4264,7 @@ export const ARTICLES: Article[] = [
     altTextMap: {
       hero: 'Japanese Shinkansen high-speed bullet train speeding past Mount Fuji on a clear sunny morning.'
     },
-    metaTitle: "Japan Rail Pass 2026: Is JR Pass Worth It After the 65% Price Hike? (Calculator)",
+    metaTitle: "Japan Rail Pass 2026: Is It Worth It? (Calculator)",
     metaDescription: "Calculate Tokyo-Kyoto-Osaka train costs. Why individual Shinkansen tickets on Klook beat the 7-day JR Pass for 85% of Japan travelers.",
     content: `
       <p>Following JR Group's massive 65% price increase, the 7-day Ordinary Japan Rail Pass now costs approximately <strong>¥50,000 (~$340 USD)</strong>. For 90% of tourists traveling the classic "Golden Route" (Tokyo → Kyoto → Osaka → Tokyo), <strong>the National JR Pass is no longer worth it.</strong></p>

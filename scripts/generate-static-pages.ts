@@ -160,8 +160,12 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     title: 'Regulatory Compliance, FTC & Privacy Terms | BookMeThat',
 
-    description: 'Publisher terms, GDPR-compliant privacy policy, FTC affiliate disclosures, and editorial guidelines for BookMeThat services.'
+    description: 'Publisher terms, GDPR-compliant privacy policy, FTC affiliate disclosures, and editorial guidelines for BookMeThat services.',
 
+    content: `<h1>About BookMeThat</h1>
+<p>BookMeThat is a travel comparison site. We publish practical guides on travel eSIMs, low-deposit car rentals and flight-delay compensation, so readers can compare the same costs and terms before they book.</p>
+<p>Our reviews focus on real-world price, coverage, setup steps and the fine print that changes the total: deposits, insurance excess, roaming charges and cancellation rules. Where a page includes an affiliate link, the price does not change, and the relationship is disclosed.</p>
+<p>We are a small editorial team. We correct errors, update prices and keep the comparison criteria visible. If you spot a wrong price or a broken guide, contact us through the address on the contact page. Updated December 2026.</p>`
   },
 
   {
@@ -170,8 +174,13 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     title: 'Contact Editorial Desk & Publisher Information | BookMeThat',
 
-    description: 'Contact BookMeThat editorial staff, partnership representatives, and corporate headquarters.'
+    description: 'Contact BookMeThat editorial staff, partnership representatives, and corporate headquarters.',
 
+    content: `<h1>Contact the BookMeThat Desk</h1>
+<p>This is the contact desk for partnership, press, support and privacy inquiries. Include your name, the organization you represent, and the specific issue so we can route it correctly.</p>
+<p>For editorial and affiliate questions, mention the guide or page you are asking about. For privacy or data requests, include the email address you use and any account details needed to verify your request.</p>
+<p>Email: accts.pak@gmail.com</p>
+<p>We aim to respond to legitimate requests within a reasonable time. This page is a summary of how to reach us; the privacy and terms pages explain how information is handled. Updated December 2026.</p>`
   },
 
   {
@@ -180,8 +189,12 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     title: 'Privacy Policy & Data Rights | BookMeThat',
 
-    description: 'Comprehensive GDPR, CCPA, and global privacy policy for BookMeThat visitors and customers.'
+    description: 'Comprehensive GDPR, CCPA, and global privacy policy for BookMeThat visitors and customers.',
 
+    content: `<h1>Privacy Policy</h1>
+<p>This page explains what BookMeThat collects, why, and the choices you have. We use analytics and affiliate links; analytics may record page views and device data, and affiliate links may track a click to a partner.</p>
+<p>We collect information you give us through forms, plus technical data needed to run the site. We do not sell personal data. We use service providers to host, analyze and deliver the site, and we keep data only as long as needed for the service, legal obligations or disputes.</p>
+<p>You can ask to access, correct or delete your information, or object to certain processing, by emailing the contact address. We will respond within the time required by applicable law. Updated December 2026.</p>`
   },
 
   {
@@ -190,8 +203,12 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     title: 'Terms of Service & Usage Agreement | BookMeThat',
 
-    description: 'Review the official terms of service and conditions governing your access to BookMeThat travel resources.'
+    description: 'Review the official terms of service and conditions governing your access to BookMeThat travel resources.',
 
+    content: `<h1>Terms of Service</h1>
+<p>These terms cover your use of the BookMeThat site and guides. The site is for information; it is not a booking engine, insurance policy or travel contract. Always confirm prices, coverage, cancellation and deposit terms with the provider before you pay.</p>
+<p>You may not use the site to violate law, upload malicious code, or scrape content without permission. Links to partners are provided for convenience; we are not responsible for their acts, omissions or terms.</p>
+<p>If part of these terms is found invalid, the rest remains in effect. These terms are governed by the laws applicable to the site operator, and disputes will be handled in the courts for that jurisdiction. Updated December 2026.</p>`
   },
 
   {
@@ -254,17 +271,28 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     path: 'cookie-policy',
     title: 'Cookie Policy & Tracking Technologies | BookMeThat',
-    description: 'Comprehensive overview of cookies, tracking technologies, GDPR/CCPA compliance, and user data controls on BookMeThat.'
+    description: 'Comprehensive overview of cookies, tracking technologies, GDPR/CCPA compliance, and user data controls on BookMeThat.',
+    content: `<h1>Cookie Policy</h1>
+<p>Like many sites, BookMeThat uses cookies and similar technologies to keep the site working, measure traffic, and support affiliate links. Some cookies are necessary; others are used for analytics or advertising and may depend on consent where required.</p>
+<p>You can control cookies in your browser settings. Blocking some cookies may affect site features. If you consent to analytics or advertising, those tools may set or read cookies in line with their policies.</p>
+<p>We may update this page when the tools or legal requirements change. The version shown is the current policy; check the date before relying on it. Updated December 2026.</p>`
   },
   {
     path: 'disclosure',
     title: 'Affiliate Disclosure & Commercial Transparency | BookMeThat',
-    description: 'FTC and EU-compliant disclosure of affiliate relationships, advertising partnerships, and commercial terms.'
+    description: 'FTC and EU-compliant disclosure of affiliate relationships, advertising partnerships, and commercial terms.',
+    content: `<h1>Affiliate Disclosure</h1>
+<p>BookMeThat earns money through affiliate links and advertising. When you click some links and make a purchase or booking, we may receive a commission. This does not change the price you pay.</p>
+<p>We label affiliate relationships where required and try to recommend based on the same criteria we would use for a reader: price, coverage, terms and service. A commission is not a reason to hide a drawback.</p>
+<p>This page is a disclosure, not a promise of a particular ranking. Prices, plans and partner terms change; confirm the current details with the provider. Updated December 2026.</p>`
   },
   {
     path: 'imprint',
     title: 'Impressum & Contact Information | BookMeThat',
-    description: 'Legal registration details, corporate information, contact channels, and data protection officer contact for BookMeThat.'
+    description: 'Legal registration details, corporate information, contact channels, and data protection officer contact for BookMeThat.',
+    content: `<h1>Impressum &amp; Contact</h1>
+<p>BookMeThat is a travel affiliate and content publisher operating at bookmethat.com. The responsible person is Fazal Shahid Latif. The site is hosted on Vercel and served through a global CDN.</p>
+<p>For legal, data-protection or advertising inquiries, use the contact details on the contact page. This page is a summary of the business information required for transparency; the privacy policy and terms explain how data and site use are handled. Updated December 2026.</p>`
   },
   {
     path: 'faq',

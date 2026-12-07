@@ -564,8 +564,8 @@ async function startServer() {
     if (pathname === "legal" || pathname === "compliance" || pathname === "about-us") {
       return res.redirect(301, "/about");
     }
-    if (pathname === "disclosure") {
-      return res.redirect(301, "/disclosure");
+    if (pathname === "impressum") {
+      return res.redirect(301, "/imprint");
     }
     if (pathname === "quiz") {
       return res.redirect(301, "/challenge");
@@ -589,9 +589,13 @@ async function startServer() {
       "flights",
       "privacy",
       "terms",
+      "disclosure",
+      "cookie-policy",
       "ai-seo",
       "about",
       "contact",
+      "imprint",
+      "impressum",
       "heatmap",
       "utm",
       "faq",

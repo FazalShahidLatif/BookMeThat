@@ -19,8 +19,8 @@ export const ARTICLES_JAPAN_ESIM: Article[] = [
       table: 'ESIM Japan provider comparison table with pricing and features',
       setup: 'ESIM Japan setup steps on smartphone'
     },
-    metaTitle: 'Best ESIM for Japan 2026: Airalo vs Ubigi vs Holafly vs Saily vs Klook',
-    metaDescription: 'The definitive 2026 ESIM comparison for Japan. We compare the top 5 providers side by side — prices, data speeds, coverage, setup times — and give you a clear pick for every type of traveler.',
+    metaTitle: 'Best ESIM for Japan 2026: 5 Providers Compared',
+    metaDescription: 'Compare Airalo, Ubigi, Holafly, Saily and Klook for Japan. Prices, 5G coverage, setup time and a clear pick for every trip.',
     content: `
 <p><strong>Quick answer:</strong> For most travelers in 2026, <strong>Saily</strong> is the best overall ESIM for Japan — flexible plans, fast 5G and competitive pricing from $2.53/GB. <strong>Airalo</strong> is the best for short trips because its app is the simplest. <strong>Holafly</strong> is the best if you need truly unlimited data. <strong>Ubigi</strong> is the best for multi-country trips and long stays. <strong>Klook</strong> is the best value if you are already using Klook for other travel bookings.</p>
 

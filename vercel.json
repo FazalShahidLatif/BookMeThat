@@ -88,23 +88,8 @@
       "statusCode": 301
     },
     {
-      "source": "/disclosure",
-      "destination": "/disclosure",
-      "statusCode": 301
-    },
-    {
-      "source": "/imprint",
-      "destination": "/impressum",
-      "statusCode": 301
-    },
-    {
       "source": "/impressum",
-      "destination": "/impressum",
-      "statusCode": 301
-    },
-    {
-      "source": "/disclosure",
-      "destination": "/disclosure",
+      "destination": "/imprint",
       "statusCode": 301
     },
     {
