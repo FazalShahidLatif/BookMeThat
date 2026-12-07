@@ -20,6 +20,7 @@ import VoucherCard from './components/VoucherCard';
 import AIFlightStayPlanner from './components/AIFlightStayPlanner';
 import { AffiliateLink } from './components/AffiliateLink';
 import BrandLogo, { BrandIcon } from './components/BrandLogo';
+import OutboundClickTracker from './components/OutboundClickTracker';
 
 type ActiveTab = 'overview' | 'planner' | 'calculators' | 'guides' | 'legal' | 'heatmap' | 'faq' | 'quiz' | 'flightsRooms';
 type EdgeNode = 'fra' | 'nrt' | 'sfo' | 'sin' | 'lhr';
@@ -253,39 +254,6 @@ export default function App() {
     return () => clearInterval(interval);
   }, [redirectModal.isOpen, edgeNode]);
 
-  // GA4 outbound-click tracking: fire an 'outbound_click' event on external/affiliate
-  // link clicks (capture phase, before any redirect/navigation) so partner clicks and
-  // engagement are measurable in the same property as page views.
-  useEffect(() => {
-    if (typeof window === 'undefined') return;
-    const AFFILIATE = /(tpk\.lu|tp\.media|saily|airalo|yesim|localrent|economybookings|nordvpn|wise|worldnomads|gettransfer|getrentacar|qeeq|expedia|airhelp|getyourguide|klook|viator)/i;
-    const handleGaOutbound = (e: MouseEvent) => {
-      const el = (e.target as HTMLElement | null)?.closest?.('a') as HTMLAnchorElement | null;
-      if (!el || !el.href) return;
-      const href = el.getAttribute('href') || '';
-      if (!href || /^(#|mailto:|tel:)/.test(href)) return;
-      let external = false; let domain = '';
-      try { const u = new URL(el.href, window.location.href); external = u.origin !== window.location.origin; domain = u.hostname; } catch { external = true; }
-      const isAffiliate = AFFILIATE.test(href) || href.startsWith('/go/') || href.includes('tp.media');
-      if (!external && !isAffiliate) return;
-      const m = href.match(/(saily|airalo|yesim|localrent|economybookings|nordvpn|wise|worldnomads|gettransfer|getrentacar|qeeq|expedia|airhelp|getyourguide|klook|viator)/i);
-      const partner = m ? m[1].toLowerCase() : (href.startsWith('/go/') ? 'redirect' : 'external');
-      const g = (window as any).gtag;
-      const params = {
-        outbound: true,
-        link_url: el.href,
-        link_domain: domain,
-        link_text: (el.textContent || '').trim().slice(0, 80),
-        partner: partner,
-        is_affiliate: isAffiliate,
-        page_path: window.location.pathname
-      };
-      if (typeof g === 'function') g('event', 'outbound_click', params);
-      else if ((window as any).dataLayer) (window as any).dataLayer.push(Object.assign({ event: 'outbound_click' }, params));
-    };
-    document.addEventListener('click', handleGaOutbound, true);
-    return () => document.removeEventListener('click', handleGaOutbound, true);
-  }, []);
   // Automatically capture all manual HTML and layout links pointing to /go/ redirection proxy
   useEffect(() => {
     const handleOutboundLinkClicks = (e: MouseEvent) => {
@@ -1900,6 +1868,8 @@ body {
   return (
     <div className={`min-h-screen bg-[#FAF9F6] flex flex-col font-sans text-[#1A1A1A] selection:bg-brand-orange/10 selection:text-brand-orange leading-normal w-full max-w-full overflow-x-hidden ${isScrolling ? 'scrolling-active pointer-events-none' : ''}`} id="global-layout-root">
       
+      <OutboundClickTracker />
+
       {/* Accessibility Skip Link */}
       <a 
         href="#main-content" 
