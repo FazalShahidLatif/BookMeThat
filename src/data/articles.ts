@@ -48,6 +48,61 @@ export const ARTICLES: Article[] = [
 
       <p style="margin-bottom:0.5rem;"><strong>Related guides:</strong> <a href="/keep-home-number-active-abroad-otp-sms-guide" class="text-brand-orange hover:underline font-medium">Keep your home number active abroad (dual-SIM guide)</a> · <a href="/best-regional-esim-southeast-asia-saily-tour" class="text-brand-orange hover:underline font-medium">Cheap regional eSIMs for Southeast Asia & Europe</a> · <a href="/smart-jetsetter-booking-savings-compensation-playbook" class="text-brand-orange hover:underline font-medium">Smart Jetsetter's Booking Playbook (save 20% on stays)</a> · <a href="/best-esim-japan" class="text-brand-orange hover:underline font-medium">Best eSIM for Japan 2026</a></p>
 
+      <div class="bg-[#F8F7F2] border-2 border-[#E5E5E1] p-5 my-6">
+        <h3 class="text-sm font-mono font-bold uppercase text-[#B84200] tracking-wider mb-2">⚡ Quick 2026 Verdict: Which Italy eSIM to Pick</h3>
+        <ul class="text-xs space-y-2 text-gray-800">
+          <li><strong>Best Overall &amp; Speed:</strong> <a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Saily eSIM</a> (5GB for ~$14 with code <strong>TECH</strong>) — Connects to TIM and Vodafone nationwide, including the Amalfi Coast and train tunnels.</li>
+          <li><strong>Best for Light Trips:</strong> <a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Airalo "Moshi Moshi"</a> (3GB for ~$8.50 with code <strong>JETSET10</strong>) — The cleanest app and the easiest activation for a weekend break.</li>
+          <li><strong>Best for Heavy Video/Tethering:</strong> <a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Yesim Unlimited Italy</a> — Zero throttling on video calls, laptop hotspotting and streaming on high-speed trains.</li>
+        </ul>
+      </div>
+
+      <h2>Quick Verdict Table: Best Italy eSIM</h2>
+      <div class="overflow-x-auto my-4 border border-[#E5E5E1]">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-[#F8F7F2] border-b border-[#E5E5E1] text-[11px] font-mono uppercase tracking-wider text-gray-700">
+              <th class="p-3">Provider</th>
+              <th class="p-3">Best for</th>
+              <th class="p-3">5GB / Key Plan</th>
+              <th class="p-3">Coverage</th>
+              <th class="p-3">Verdict</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[#E5E5E1] text-xs">
+            <tr>
+              <td class="p-3 font-bold"><a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Saily</a></td>
+              <td class="p-3">Most Italy travelers</td>
+              <td class="p-3 font-bold text-emerald-800">$14</td>
+              <td class="p-3">TIM/Vodafone, 4G/5G nationwide</td>
+              <td class="p-3 font-bold text-emerald-700">Best overall — choose for a 1–2 week trip</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-bold"><a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Airalo</a></td>
+              <td class="p-3">Short trips / first eSIM user</td>
+              <td class="p-3">$16 (5GB)</td>
+              <td class="p-3">200+ countries, Italy-specific plans</td>
+              <td class="p-3">Best for 1–3 day city breaks</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-bold"><a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Yesim</a></td>
+              <td class="p-3">Unlimited / heavy video</td>
+              <td class="p-3">$18 (5GB)</td>
+              <td class="p-3">5G, 150+ countries</td>
+              <td class="p-3">Best for hotspot and video work</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-bold"><a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Holafly</a></td>
+              <td class="p-3">Truly unlimited data</td>
+              <td class="p-3">$19 (starting)</td>
+              <td class="p-3">4G/LTE, 180+ countries</td>
+              <td class="p-3">Pick only if you need no data cap</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-[10px] text-gray-500 italic mt-1">Prices as of December 2026. Affiliate links — the price does not change.</p>
+
       <h2>Best Italy eSIMs at a Glance (June 2026)</h2>
       <div class="overflow-x-auto my-4 border border-[#E5E5E1]">
         <table class="w-full text-left border-collapse">
@@ -1105,6 +1160,42 @@ export const ARTICLES: Article[] = [
         <li><strong>Verify local toll and border rules:</strong> Many agencies charge extra for cross-border permits (such as green cards required to cross from Montenegro into Croatia or Albania). Confirm these are fully pre-arranged before pulling out of the garage.</li>
         <li><strong>Verify mandatory safety equipment:</strong> Ensure your trunk is fully stocked with a warning triangle, high-visibility vest, and a complete emergency physical first-aid kit.</li>
       </ul>
+
+      <div class="bg-[#F8F7F2] border-2 border-[#E5E5E1] p-5 my-6">
+        <h3 class="text-sm font-mono font-bold uppercase text-[#B84200] tracking-wider mb-2">⚡ Quick 2026 Verdict: Montenegro, Greece &amp; Georgia Car Hire</h3>
+        <div class="overflow-x-auto my-2 border border-[#E5E5E1]">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-white border-b border-[#E5E5E1] text-[11px] font-mono uppercase tracking-wider text-gray-700">
+                <th class="p-3">Option</th>
+                <th class="p-3">Best for</th>
+                <th class="p-3">Typical rate</th>
+                <th class="p-3">Deposit</th>
+                <th class="p-3">Check prices</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[#E5E5E1] text-xs">
+              <tr>
+                <td class="p-3 font-bold"><a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Localrent</a></td>
+                <td class="p-3">Local depots and zero-deposit picks for the Balkans and Georgia</td>
+                <td class="p-3">From ~$19/day</td>
+                <td class="p-3">Zero-deposit options on selected cars</td>
+                <td class="p-3"><a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check Localrent →</a></td>
+              </tr>
+              <tr>
+                <td class="p-3 font-bold"><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">EconomyBookings</a></td>
+                <td class="p-3">Comparing many local agencies in one search</td>
+                <td class="p-3">From ~$22/day</td>
+                <td class="p-3">Depends on agency; read the quote</td>
+                <td class="p-3"><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check EconomyBookings →</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[11px] text-gray-700 mt-2"><strong>Compare the brokers:</strong> <a href="/discovercars-vs-localrent-vs-economybookings" class="text-[#B84200] font-bold hover:underline">Localrent vs EconomyBookings vs DiscoverCars</a> — total price, deposit hold, excess and cancellation.</p>
+        <p class="text-[10px] text-gray-500 italic mt-1">Prices are examples from 2026 listings, not a quote. Affiliate links — the price does not change.</p>
+      </div>
+      
       <h2>Secure Zero-Mark Car Rental Experiences</h2>
       <p>By protecting yourself with localized platforms, you enjoy amazing freedom of movement without the fear of bogus cleaning fees or exaggerated paint scratch claims upon return.</p>
     
@@ -3179,6 +3270,41 @@ export const ARTICLES: Article[] = [
       <p>Driving through the mountain passes of Mestia or the winding roads of Kakheti in Georgia requires a sturdy car. Unfortunately, high-volume international rental brands in Tbilisi airports frequently use bait-and-switch billing, leaving travelers with small sedans completely unsuited for remote mountain driving.</p>
       
       <p>To secure a reliable 4WD vehicle without credit-block vulnerabilities, independent tourists utilize localized car broker channels. We audited local independent depots in Georgia to find the most cost-effective solution.</p>
+
+      <div class="bg-[#F8F7F2] border-2 border-[#E5E5E1] p-5 my-6">
+        <h3 class="text-sm font-mono font-bold uppercase text-[#B84200] tracking-wider mb-2">⚡ Quick 2026 Verdict: Where to Book in Tbilisi</h3>
+        <div class="overflow-x-auto my-2 border border-[#E5E5E1]">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-white border-b border-[#E5E5E1] text-[11px] font-mono uppercase tracking-wider text-gray-700">
+                <th class="p-3">Option</th>
+                <th class="p-3">Best for</th>
+                <th class="p-3">Typical rate</th>
+                <th class="p-3">Deposit</th>
+                <th class="p-3">Check prices</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[#E5E5E1] text-xs">
+              <tr>
+                <td class="p-3 font-bold"><a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Localrent</a></td>
+                <td class="p-3">Exact model + photo verification, best for mountain routes</td>
+                <td class="p-3">From ~$15/day</td>
+                <td class="p-3">Zero-deposit options on selected cars</td>
+                <td class="p-3"><a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check Localrent →</a></td>
+              </tr>
+              <tr>
+                <td class="p-3 font-bold"><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">EconomyBookings</a></td>
+                <td class="p-3">Comparing many local agencies in one search</td>
+                <td class="p-3">From ~$18/day</td>
+                <td class="p-3">Depends on agency; read the quote</td>
+                <td class="p-3"><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check EconomyBookings →</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[11px] text-gray-700 mt-2"><strong>Compare the brokers:</strong> <a href="/discovercars-vs-localrent-vs-economybookings" class="text-[#B84200] font-bold hover:underline">Localrent vs EconomyBookings vs DiscoverCars</a> — total price, deposit hold, excess and cancellation.</p>
+        <p class="text-[10px] text-gray-500 italic mt-1">Prices are examples from 2026 listings, not a quote. Affiliate links — the price does not change.</p>
+      </div>
       
       <h2>Why Localrent Georgia Defeats the Airport Cartel</h2>
       <p>Using the <a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">Localrent Georgia Network</a> provides major advantages for regional road trips. Rather than booking an abstract "compact category," you lock in the exact vehicle model—with photo verification—so you know your mountain vehicle has sufficient ground clearance. Under-$150 security checks can even be paid in paper cash on arrival.</p>

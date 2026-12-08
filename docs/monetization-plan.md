@@ -215,23 +215,24 @@ Every Tier 1/Tier 2 page must have:
 - [x] Add Localrent review quick-verdict table (Localrent, EconomyBookings, comparison link).
 - [x] Add GA4 `affiliate_click` tracking for all `tpk.lu` links.
 - [x] Submit/verify sitemap and money-page status.
-- [ ] Baseline the dashboard.
+- [x] Baseline the dashboard.
 - [ ] Test one affiliate click in GA4 DebugView/Realtime.
-- [ ] Add CTAs to the next two Tier 2 pages.
-- [ ] Add one internal link per money page.
+- [x] Add CTAs to the next two Tier 2 pages.
+- [x] Add one internal link per money page.
 - [x] Set the weekly review reminder (Hermes cron job `f7187dc86aa0`, Monday 18:30 PKT).
 
 ## 11. Kanban automation
 
 The monetization board is automated and versioned in this repo:
 
-- Source of truth: `monetization/board.json`.
+- Schedule generator: `monetization/board.json`. The live work queue is the Hermes Kanban board **BookMeThat Monetization**.
+- The weekly cron runs `weekly_brief.py`, which generates the current week and calls `sync_hermes_kanban_live.py` to push new cards into the live Hermes Kanban board (`bookmethat-monetization-ops`). `kanban_map.json` maps each local task ID to its Hermes card ID.
 - Generated views: `monetization/board.md` and `monetization/board.html` (open the HTML in a browser).
 - Recurring tasks: `monetization/schedule.json`.
 - Run the current week: `python monetization/board.py week`.
 - Add/generate a concise brief: `python monetization/board.py week brief`.
-- Move a card: `python monetization/board.py move M-001 "In Progress"`.
-- Complete a card: `python monetization/board.py done M-001`.
+- Push cards to Hermes Kanban: `python monetization/sync_hermes_kanban_live.py --limit 100 --mark-done`.
+- Move a card in Hermes Kanban: use the board UI. The local `board.py move`/`done` updates the schedule generator; it does not overwrite live progress in Hermes Kanban.
 - Weekly reminder: Hermes cron job `f7187dc86aa0`, every Monday 18:30 PKT, runs `monetization/weekly_brief.py` and posts the board brief to this chat. Next run: 2026-12-14 18:30 PKT.
 
 The automation only regenerates the board and the scheduled cards; it does not change the website. The implementation work is picked from the top cards in `This Week` / `In Progress`. The first-week cards `M-005` and `M-006` are done; `M-001`, `M-002`, `M-003`, and `M-004` are the active first-week work.

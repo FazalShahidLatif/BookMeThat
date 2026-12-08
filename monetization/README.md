@@ -1,8 +1,12 @@
 # BookMeThat Monetization Kanban
 
-This is the zero-cost kanban board for the monetization plan in `../docs/monetization-plan.md`.
+This is the zero-cost schedule generator for the monetization plan in `../docs/monetization-plan.md`. The **live visual board** is the Hermes Kanban board **BookMeThat Monetization**; this folder generates the schedule and can push cards into Hermes Kanban. No paid tool or subscription is used.
 
-It is a local board with automated weekly task generation, a visual HTML view, a Markdown view, and a Hermes cron reminder. No paid tool or subscription is used.
+## Where to see the live board
+
+- **Hermes desktop app:** open the **Kanban** page (left sidebar, or press `Cmd`/`Ctrl+K` and type `Kanban`). At the top, use the **Board** switcher and choose **BookMeThat Monetization**.
+- **Web dashboard:** run `hermes dashboard`; it opens `http://127.0.0.1:9119`. Click **Kanban** in the left nav, then choose **BookMeThat Monetization**. Sign in with your Hermes account if prompted.
+- **Current state:** 17 cards — 2 Done, 15 Ready. Each card body contains the task, acceptance criteria, priority, due date, and notes.
 
 ## Files
 
@@ -11,6 +15,8 @@ It is a local board with automated weekly task generation, a visual HTML view, a
 - `board.py` — the CLI that generates the week, moves cards, and writes the board views.
 - `board.md` — generated Markdown board.
 - `board.html` — generated visual kanban board. Open it in a browser.
+- `kanban_map.json` — maps each local task ID to its Hermes Kanban card ID.
+- `sync_hermes_kanban_live.py` — pushes local cards into the live Hermes Kanban board.
 - `weekly_brief.py` — the script the cron job runs.
 - `../docs/monetization-plan.md` — the full strategy and roles.
 - `../docs/monetization-dashboard.csv` — the weekly numbers log.
@@ -58,22 +64,32 @@ The Hermes cron job runs every Monday at **18:30 PKT** and runs:
 python monetization/weekly_brief.py
 ```
 
-Cron job ID: `f7187dc86aa0`. Next run: **2026-12-14 18:30 PKT**. The job regenerates the current week and prints a short board brief (top five active cards). It does not change the website.
+Cron job ID: `f7187dc86aa0`. Next run: **2026-12-14 18:30 PKT**. The job regenerates the current week, syncs the cards to the Hermes Kanban board, and prints a short board brief plus the Kanban URL. It does not change the website.
 
-The script regenerates the current week and prints the board plus the top three active cards. It does not change the website automatically. The automation keeps the schedule and board current; the implementation work is picked from the top cards.
+The script is `monetization/weekly_brief.py`. It runs `board.py week brief`, then `sync_hermes_kanban_live.py --limit 100 --mark-done`. The sync uses the stable `key` on each card, so reruns never duplicate. The live work queue is Hermes Kanban; the local board is the generator and backup.
 
-If the machine is off, the job runs once when the machine returns if `catch_up` is enabled. The user can also run `python monetization/board.py week` manually.
+If the machine is off, the job runs once when the machine returns if `catch_up` is enabled. The user can also run `python monetization/weekly_brief.py` manually.
+
+## How to carry out a card
+
+Click a card to open its drawer. The body contains the acceptance criteria and notes. Move it to **In progress** when you start, then **Done** when finished. The two Done cards are M-005 (weekly reminder) and M-006 (sitemap/page check). The top five ready cards are M-001, M-002, M-003, M-010, and M-011.
+
+## Source of truth
+
+The Hermes Kanban board **BookMeThat Monetization** is the live work queue. This local board is the schedule generator and backup. The weekly cron generates the current week and syncs new cards into Hermes Kanban; `kanban_map.json` maps each local task to its Hermes card ID.
+
+Do not maintain a second task list in Trello, Notion, or GitHub Projects unless you explicitly choose to. Use Hermes Kanban for the work; use this folder to regenerate and inspect the schedule.
 
 ## Moving cards
 
-Use the CLI or ask me to move a card:
+In the **Hermes Kanban** UI, click a card and move it between columns. That is the live status. To make the same change on the local schedule generator, use:
 
 ```bash
 python monetization/board.py move M-001 "In Progress"
 python monetization/board.py done M-001
 ```
 
-The generated `board.html` is a view. The source of truth is `board.json`; move cards with the CLI so the view stays in sync.
+The sync script imports new cards; it does not overwrite live progress in Hermes Kanban. The local `board.html` and `board.md` are the schedule view and backup.
 
 ## Rules
 

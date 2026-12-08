@@ -1,0 +1,165 @@
+{
+  "board": "bookmethat-monetization-ops",
+  "chain": [
+    "t_02eb5bf4",
+    "t_1b9c0f1d",
+    "t_91c83caf",
+    "t_a7b003cf",
+    "t_f10b38b4",
+    "t_dd92b431",
+    "t_469eb747",
+    "t_8b7da9c5",
+    "t_ae109c66",
+    "t_fc96ecdc",
+    "t_995a72e0",
+    "t_ce19b2f4",
+    "t_a0fa5466",
+    "t_ea06860f"
+  ],
+  "tasks": {
+    "baseline:once": {
+      "local_id": "M-001",
+      "kanban_id": "t_02eb5bf4",
+      "title": "Baseline dashboard and tracking",
+      "status": "ready",
+      "sync_key": "baseline:once",
+      "done": false
+    },
+    "test-click:once": {
+      "local_id": "M-002",
+      "kanban_id": "t_1b9c0f1d",
+      "title": "Test one affiliate click in GA4 DebugView/Realtime",
+      "status": "ready",
+      "sync_key": "test-click:once",
+      "done": false
+    },
+    "tier2-ctas:once": {
+      "local_id": "M-003",
+      "kanban_id": "t_91c83caf",
+      "title": "Add CTAs to next two Tier 2 pages",
+      "status": "ready",
+      "sync_key": "tier2-ctas:once",
+      "done": false
+    },
+    "internal-links:once": {
+      "local_id": "M-004",
+      "kanban_id": "t_a7b003cf",
+      "title": "Add one internal link per money page",
+      "status": "ready",
+      "sync_key": "internal-links:once",
+      "done": false
+    },
+    "dash:2026-12-07": {
+      "local_id": "M-010",
+      "kanban_id": "t_f10b38b4",
+      "title": "Weekly: update monetization dashboard",
+      "status": "ready",
+      "sync_key": "dash:2026-12-07",
+      "done": false
+    },
+    "review:2026-12-07": {
+      "local_id": "M-011",
+      "kanban_id": "t_dd92b431",
+      "title": "Weekly: review GSC + affiliate dashboard and diagnose",
+      "status": "ready",
+      "sync_key": "review:2026-12-07",
+      "done": false
+    },
+    "one:2026-12-07": {
+      "local_id": "M-012",
+      "kanban_id": "t_469eb747",
+      "title": "Weekly: improve one money page (one CTA/offer fix)",
+      "status": "ready",
+      "sync_key": "one:2026-12-07",
+      "done": false
+    },
+    "link:2026-12-07": {
+      "local_id": "M-013",
+      "kanban_id": "t_8b7da9c5",
+      "title": "Weekly: add one internal link to a money page",
+      "status": "ready",
+      "sync_key": "link:2026-12-07",
+      "done": false
+    },
+    "log:2026-12-07": {
+      "local_id": "M-014",
+      "kanban_id": "t_ae109c66",
+      "title": "Weekly: log actions and expected effect",
+      "status": "ready",
+      "sync_key": "log:2026-12-07",
+      "done": false
+    },
+    "georgia-table:once": {
+      "local_id": "M-007",
+      "kanban_id": "t_fc96ecdc",
+      "title": "Add quick-verdict table to Localrent Georgia review",
+      "status": "ready",
+      "sync_key": "georgia-table:once",
+      "done": false
+    },
+    "esim-tier2:once": {
+      "local_id": "M-008",
+      "kanban_id": "t_803bea24",
+      "title": "Add CTAs to eSIM Europe/USA/Italy pages",
+      "status": "running",
+      "sync_key": "esim-tier2:once",
+      "done": false,
+      "in_chain": false
+    },
+    "flight-affiliates:once": {
+      "local_id": "M-009",
+      "kanban_id": "t_995a72e0",
+      "title": "Add affiliate links to flight-compensation pages",
+      "status": "todo",
+      "sync_key": "flight-affiliates:once",
+      "done": false,
+      "in_chain": true
+    },
+    "upgrade:2026-12-07": {
+      "local_id": "M-015",
+      "kanban_id": "t_ce19b2f4",
+      "title": "Biweekly: add/upgrade one money page or cluster",
+      "status": "todo",
+      "sync_key": "upgrade:2026-12-07",
+      "done": false,
+      "in_chain": true
+    },
+    "top10:2026-12-07": {
+      "local_id": "M-016",
+      "kanban_id": "t_a0fa5466",
+      "title": "Biweekly: refresh top 10 pages by impressions",
+      "status": "todo",
+      "sync_key": "top10:2026-12-07",
+      "done": false,
+      "in_chain": true
+    },
+    "tracking:2026-12-07": {
+      "local_id": "M-017",
+      "kanban_id": "t_ea06860f",
+      "title": "Biweekly: verify affiliate clicks and sitemap",
+      "status": "todo",
+      "sync_key": "tracking:2026-12-07",
+      "done": false,
+      "in_chain": true
+    },
+    "reminder:once": {
+      "local_id": "M-005",
+      "kanban_id": "t_c81d030e",
+      "title": "Set weekly review reminder",
+      "status": "done",
+      "sync_key": "reminder:once",
+      "done": true,
+      "in_chain": false
+    },
+    "verify-status:once": {
+      "local_id": "M-006",
+      "kanban_id": "t_229c959b",
+      "title": "Verify sitemap and money-page status",
+      "status": "done",
+      "sync_key": "verify-status:once",
+      "done": true,
+      "in_chain": false
+    }
+  },
+  "updated": "2026-12-08T01:40:20.841780+00:00"
+}
