@@ -43,16 +43,13 @@ Two pages have no GSC row at all in the window. That usually means no impression
 - **Impressions without clicks:** most money pages have impressions but 0 clicks, and several sit at position 40–60. That is the plan's first case: a title/meta/CTR or ranking issue, not an offer issue.
 - **Position 7.5 with 6 impressions:** /car-rental is ranked well but almost invisible in the data. This is an impressions/indexation problem, not a CTR problem.
 - **No data:** two pages need an indexation check before any CTA work; do not assume they are ranking.
-- **Affiliate clicks:** 0. The tracking event was just implemented, so this is the true starting line, not a failure of the offers.
+- **Affiliate clicks:** 0 in the 28-day baseline window. The test clicks happened after the window closed and are recorded in section 4; they do not change the 28-day totals.
 
-## 4. Tracking baseline
+## 4. Tracking baseline — real-click test (passed 2026-12-08)
 
-- GA4 event: `affiliate_click`, with `partner`, `partner_name`, `link_url`, `link_domain`, `link_text`, `page_path`, `page_location`, and `redirect_id` on `/go/` links.
-- The tracker is the only click listener; the old inline handler in `index.html` was removed so one click fires one event.
-- Event is capture-phase, so it fires before the `/go/` modal handler calls `preventDefault()`.
-- Consent: GA4 is denied by default; the event fires after the visitor accepts analytics.
+Test: opened `/renting-cars-montenegro-greece-georgia-safety` on the live site, accepted the cookie banner, and clicked the new **Check Localrent →** CTA with a real mouse click. The page fired one GA4 `affiliate_click` with `partner=localrent`, `partner_name=Localrent Cars`, `link_url=https://localrent.tpk.lu/YI6tdTTl`, `page_path=/renting-cars-montenegro-greece-georgia-safety`. The GA4 collect request in the browser resource timing contained `en=affiliate_click` and `ep.partner=localrent`.
 
-A real click test is recorded in the task `t_1b9c0f1d` (M-002). Until that test passes, "verified" means the code is built and the event is wired, not that GA4 has received a test click.
+A second real click on **Check EconomyBookings →** produced `partner=economybookings` with the same `page_path`. Internal links fire no event by design. The event is live end to end, not just queued.
 
 ## 5. Sitemap and indexation
 

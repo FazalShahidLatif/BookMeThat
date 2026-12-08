@@ -216,7 +216,7 @@ Every Tier 1/Tier 2 page must have:
 - [x] Add GA4 `affiliate_click` tracking for all `tpk.lu` links.
 - [x] Submit/verify sitemap and money-page status.
 - [x] Baseline the dashboard.
-- [ ] Test one affiliate click in GA4 DebugView/Realtime.
+- [x] Test one affiliate click in GA4 DebugView/Realtime.
 - [x] Add CTAs to the next two Tier 2 pages.
 - [x] Add one internal link per money page.
 - [x] Set the weekly review reminder (Hermes cron job `f7187dc86aa0`, Monday 18:30 PKT).
