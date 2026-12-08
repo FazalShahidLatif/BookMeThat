@@ -4,6 +4,53 @@ One entry per money-page change. Each entry records the baseline, the single
 change, what was deliberately left alone, how it was verified, and how to
 judge it. Entries are added when the change goes live, not when it is planned.
 
+## 2026-12-09 — `/localrent-cars-review-no-credit-card-deposits`: eSIM-pattern verdict block + CTAs
+
+**Page:** `/localrent-cars-review-no-credit-card-deposits` — "Localrent Cars Review: How to Lock Low-Deposit and No-Credit-Card Rental Deals"
+**Canonical (verified live):** `https://bookmethat.com/localrent-cars-review-no-credit-card-deposits`
+**Status:** live (commit `edaae20`)
+
+### Why this page
+
+28-day GSC, `sc-domain:bookmethat.com`, both hosts: 253 impressions, 0 clicks, position 21.3 (www only). Brand term "localrent" 132 impressions at 19.5 with 0 clicks — the clearest car-rental CTR problem after Japan. The page was already answer-first (a 3-option table with "Check" links), but it gave no single recommendation and no button-level CTA: a reader could see Localrent, EconomyBookings and DiscoverCars without being told which to click first. Car-rental cluster, chosen because the eSIM pages were already upgraded this cycle.
+
+### The change (one block, one purpose)
+
+Upgraded the top "Quick verdict" block to the eSIM pattern used on `/best-esim-japan`:
+
+- one-line answer: Localrent is best overall and lowest deposit to start (local suppliers, often under $200 — confirm the listing); EconomyBookings is the comparison option for broker totals; DiscoverCars is best for fleet choice;
+- the same 3-row table (Option / Best for / Deposit / Check) with the same three providers and the same affiliate URLs;
+- three CTA buttons: Check Localrent prices, Check EconomyBookings prices, Compare all three brokers (internal);
+- a short note: 2026 deposit examples, not a quote; affiliate links do not change price; the comparison page covers total price, deposit hold, excess and cancellation.
+
+The old intro sentence and the old one-line affiliate disclosure were replaced by the block; the table itself is unchanged.
+
+### What was deliberately not changed
+
+- H1, meta title and meta description. The title already leads with "Localrent" and "€0 Deposit"; the H1 carries "Low-Deposit" but not "€0" — a title/H1 pass is a separate CTR task, not part of this CTA change.
+- The rest of the article: body, FAQ, related reading, canonical.
+- Affiliate URLs: the new CTAs reuse the page's existing `localrent.tpk.lu/YI6tdTTl` and `economybookings.tpk.lu/koWZfRVI` campaign links, so the existing `affiliate_click` tracking still fires (verified: 8 tpk.lu links, 1 tracker).
+
+### Verification
+
+- `npm run build`: passes (1,700 modules, 82 static HTML pages, sitemap 74 indexable URLs).
+- Built `dist/localrent-cars-review-no-credit-card-deposits/index.html`: new header once, answer once, each CTA once, old intro and old disclosure zero, 7/7 div, 1/1 table, 19/19 anchors, canonical and single H1 intact, 8 tpk.lu links.
+- Live after deploy: HTTP 200 (28,994 bytes); same counts; canonical and single H1 intact; live sitemap contains the URL.
+
+### How to judge it
+
+Do not judge in 48 hours. Compare the next complete 28-day window from 2026-12-22 on:
+
+1. GA4 `affiliate_click` with `page_path=/localrent-cars-review-no-credit-card-deposits` (partners `localrent` and `economybookings`; the new CTAs add two click paths).
+2. Clicks and CTR on the page in GSC, 28-day window starting after the change.
+3. The page's 253-impression baseline: any click is a win; flat at 0 with impressions rising means the title/H1 (H1 lacks "€0 deposit") is the next lever, not more CTA copy.
+
+If clicks arrive but bookings do not, check that the CTAs point to the same campaigns the rest of the page uses (they do) before changing the offer.
+
+### Rollback
+
+`git revert edaae20` — the block is self-contained in the article content; no route, schema or sitemap entry depends on it.
+
 ## 2026-12-09 — `/best-esim-italy`, `/best-esim-usa`, `/best-esim-europe`: eSIM-pattern answer + CTAs
 
 **Pages:** `/best-esim-italy`, `/best-esim-usa`, `/best-esim-europe`
