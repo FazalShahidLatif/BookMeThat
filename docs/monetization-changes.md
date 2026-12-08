@@ -88,3 +88,78 @@ constraint and the head terms need a content/link push.
 
 `git revert 9337dae f4cb606` — the change is one self-contained block; no other
 page, route or schema depends on it.
+
+## 2026-12-08 — `/best-esim-japan-easy` → `/best-esim-japan`: one related link
+
+**Source (supporting page):** `/best-esim-japan-easy` — "Best ESIM Japan: 2026
+Ultimate Guide for Every Traveler"
+**Target (money page):** `/best-esim-japan` — "Best eSIM for Japan 2026: Tested
+on Bullet Trains" (Tier 1, 1,594 impressions / 1 click / position 40.1,
+2026-11-08..2026-12-05, both hosts)
+**Status:** live (committed with this change)
+
+### Why this pair
+
+`/best-esim-japan` is the site's biggest opportunity: 29% of all site impressions
+on one page, with the offer queries sitting on page 1–2 at zero clicks. The
+change log for the page itself names internal links and depth as the next lever
+if CTR moves but rankings do not.
+
+`/best-esim-japan-easy` targets the same market — its keywords include
+`best esim japan`, `esim japan guide` and `cheapest esim japan` — but its
+related block stopped at three links (`/best-esim-for-japan`,
+`/esim-for-japan-travel`, `/best-esim-italy`) and never pointed at the main
+comparison. A reader following the easy-setup guide had no route to the tested,
+priced recommendation. That is a one-link gap in an existing related block.
+
+### The change (one link, one line)
+
+Added the money page as the **first** item in the existing "Related guides:"
+paragraph at the end of `/best-esim-japan-easy`, using the page's own title as
+the anchor text. The block went from 3 links to 4. Nothing else changed: no
+title, meta or body edit beyond this link, canonical untouched, affiliate URLs
+untouched, no new schema.
+
+### What was deliberately not changed
+
+- The money page itself (`/best-esim-japan`) — its answer/CTA block from
+  2026-12-08 stays as verified.
+- The other two links on the source page, and the generated "Related guides in
+  connectivity" block (it lists the same silo, and this page is not in its
+  first four, so it is not a second placement for the same target).
+- No canonical, sitemap or redirect changes: the source and target were already
+  live and already in the sitemap.
+
+### Verification
+
+- `npm run build`: passes (1,700 modules, 82 static HTML pages, sitemap 74 URLs).
+- Prerendered `dist/best-esim-japan-easy/index.html`: new href present exactly
+  once, first in the related block; the three pre-existing links still present;
+  1/1 table closed; div tags balanced (0 imbalance); no duplicate link.
+- Live after deploy: `/best-esim-japan-easy` HTTP 200 with the new link inside
+  the "Related guides:" paragraph; `/best-esim-japan` HTTP 200 with its canonical
+  and the 2026-12-08 answer/CTA block intact.
+- `scripts/internal_link_audit.py`: all 10 money pages still have ≥1 related
+  inbound link; 0 broken internal targets.
+
+### How to judge it
+
+Do not judge in 48 hours. Compare the next complete 28-day window (from
+2026-12-22) on:
+
+1. clicks and CTR for `/best-esim-japan` (baseline: 1 click / 1,594 impressions /
+   0.06%);
+2. the two page 1–2 queries — `best esim for japan` (73 imps / 0 clicks / pos
+   19.2) and `cheapest esim japan` (15 / 0 / 19.9);
+3. GA4 `affiliate_click` with `page_path=/best-esim-japan` (the link itself is
+   not an event; this checks whether the extra path to the CTAs converts).
+
+The link is a slow lever. A ranking or CTR change should be judged over weeks,
+and only against the page's own answer block holding its position — if the
+position falls, the link is not the constraint.
+
+### Rollback
+
+Revert the one line in `src/data/articles-japan-esim.ts` (the Related guides
+paragraph on `/best-esim-japan-easy`); no other page, route or schema depends
+on it.

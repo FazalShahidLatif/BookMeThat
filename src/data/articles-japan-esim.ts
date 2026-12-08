@@ -692,7 +692,7 @@ export const ARTICLES_JAPAN_ESIM: Article[] = [
 <h2>Bottom Line</h2>
 <p>For most travelers, Saily is the best ESIM for Japan. Compare the 5 providers, match the plan to your trip, and book through partner links for the best value.</p>
 
-<p style="margin-bottom:0.5rem;"><strong>Related guides:</strong> <a href="/best-esim-for-japan" class="text-brand-orange hover:underline font-medium">Best ESIM for Japan: Full Comparison</a> · <a href="/esim-for-japan-travel" class="text-brand-orange hover:underline font-medium">ESIM for Japan Travel: How to Choose</a> · <a href="/best-esim-italy" class="text-brand-orange hover:underline font-medium">Best ESIM for Italy 2026</a></p>
+<p style="margin-bottom:0.5rem;"><strong>Related guides:</strong> <a href="/best-esim-japan" class="text-brand-orange hover:underline font-medium">Best eSIM for Japan 2026: Tested on Bullet Trains</a> · <a href="/best-esim-for-japan" class="text-brand-orange hover:underline font-medium">Best ESIM for Japan: Full Comparison</a> · <a href="/esim-for-japan-travel" class="text-brand-orange hover:underline font-medium">ESIM for Japan Travel: How to Choose</a> · <a href="/best-esim-italy" class="text-brand-orange hover:underline font-medium">Best ESIM for Italy 2026</a></p>
     `
   },
 
