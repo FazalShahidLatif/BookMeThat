@@ -4018,14 +4018,42 @@ export const ARTICLES: Article[] = [
 
       <p>We tested the top travel eSIMs over 21 days across Tokyo, Kyoto, Osaka, Hiroshima, and on the Tokaido Shinkansen bullet train at 285 km/h. Here is our field-tested breakdown.</p>
 
-      <div class="bg-[#F8F7F2] border-2 border-[#E5E5E1] p-5 my-6">
-        <h3 class="text-sm font-mono font-bold uppercase text-[#B84200] tracking-wider mb-2">⚡ Quick 2026 Verdict: Which Japan eSIM to Pick</h3>
-        <ul class="text-xs space-y-2 text-gray-800">
-          <li><strong>Best Overall & Speed:</strong> <a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Saily eSIM</a> (5GB for ~$13.50 with code <strong>TECH</strong>) — Connects seamlessly to NTT Docomo and SoftBank with lowest latency.</li>
-          <li><strong>Best for Light Trips:</strong> <a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Airalo "Moshi Moshi"</a> (3GB for ~$8.50 with code <strong>JETSET10</strong>) — Ideal for 7-day city itineraries.</li>
-          <li><strong>Best for Heavy Video/Tethering:</strong> <a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Yesim Japan Unlimited</a> — Zero throttling on daily video calls and hotspot laptop work.</li>
-        </ul>
-      </div>
+      <div style="background:#F8F7F2;border:2px solid #E5E5E1;padding:1.25rem 1.25rem 1rem;margin:1.5rem 0;border-radius:6px;">
+              <h3 style="margin:0 0 .5rem;font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B84200;">⚡ Best vs cheapest at a glance (2026)</h3>
+              <p style="margin:0 0 .75rem;font-size:13px;line-height:1.6;color:#1F2937;"><strong>Cheapest to start:</strong> Airalo Moshi Moshi at about $8.50 for 3GB. <strong>Best overall and fastest:</strong> Saily at $13.50 for 5GB — it held 38ms through the Shinkansen tunnels.</p>
+              <table style="width:100%;border-collapse:collapse;font-size:12px;margin:0 0 .85rem;">
+                <thead>
+                  <tr style="background:#FFFFFF;border-bottom:2px solid #E5E5E1;text-align:left;text-transform:uppercase;letter-spacing:.06em;font-size:10px;color:#4B5563;">
+                    <th style="padding:8px 6px;">What you want</th>
+                    <th style="padding:8px 6px;">Pick</th>
+                    <th style="padding:8px 6px;">Price and code</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr style="border-bottom:1px solid #E5E5E1;">
+                    <td style="padding:8px 6px;vertical-align:top;">The cheapest entry plan (light trip)</td>
+                    <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Airalo Moshi Moshi</a></td>
+                    <td style="padding:8px 6px;vertical-align:top;">about $8.50 for 3GB · code JETSET10 (10% off)</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid #E5E5E1;">
+                    <td style="padding:8px 6px;vertical-align:top;">Best overall and speed (most trips)</td>
+                    <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Saily</a></td>
+                    <td style="padding:8px 6px;vertical-align:top;">$13.50 for 5GB · code TECH (15% off)</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid #E5E5E1;">
+                    <td style="padding:8px 6px;vertical-align:top;">Heavy video or tethering, no throttling</td>
+                    <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Yesim Japan Unlimited</a></td>
+                    <td style="padding:8px 6px;vertical-align:top;">$18.00 for 5GB · code YESIMDEAL</td>
+                  </tr>
+                </tbody>
+              </table>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                <a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Get Saily 15% off →</a>
+                <a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#111827;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Get Airalo 10% off →</a>
+                <a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#FFFFFF;color:#111827;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;border:1.5px solid #111827;">Check Yesim Japan →</a>
+              </div>
+              <p style="margin:.75rem 0 0;font-size:11px;line-height:1.5;color:#4B5563;">Every code and the full carrier/ping data are in the comparison table below. Yesim Unlimited is the no-throttle plan; $18.00 is its 5GB tier.</p>
+            </div>
 
       <h2>Japan eSIM Comparison Table (2026 Verified Data)</h2>
       <div class="overflow-x-auto my-4 border border-[#E5E5E1]">
