@@ -4,6 +4,76 @@ One entry per money-page change. Each entry records the baseline, the single
 change, what was deliberately left alone, how it was verified, and how to
 judge it. Entries are added when the change goes live, not when it is planned.
 
+## 2026-12-09 — `/best-esim-italy`, `/best-esim-usa`, `/best-esim-europe`: eSIM-pattern answer + CTAs
+
+**Pages:** `/best-esim-italy`, `/best-esim-usa`, `/best-esim-europe`
+**Canonical (verified live):**
+`https://bookmethat.com/best-esim-italy`, `https://bookmethat.com/best-esim-usa`,
+`https://bookmethat.com/best-esim-europe`
+**Status:** live (commit `a367802`)
+
+### Why these pages
+
+`/best-esim-japan` set the pattern that converts: a one-line best/cheapest
+answer, a three-row "what you want" table with the page's own prices and
+codes, and three CTA buttons. Italy and Europe had a verdict callout but no
+CTA buttons; USA had a bullet list and no callout. All three are tier-2 money
+pages with zero clicks on 80–150 impressions, so the offer had to be visible
+at the top instead of below the fold.
+
+### The change (one block per page, same structure)
+
+- one-line answer: cheapest to start vs best overall/fastest;
+- a 3-row table: what you want → pick → price and code, using only prices and
+  codes already published on that page;
+- three CTA buttons (Saily orange, Airalo dark, Yesim outline) using the same
+  `tpk.lu` affiliate URLs already on each page;
+- a note pointing to the full comparison table below as the authority.
+
+Per page:
+
+- **Italy** — replaced the bullet verdict list; removed a duplicated intro
+  block (the same five paragraphs appeared twice); the 4-provider
+  "Quick Verdict Table" stays below.
+- **USA** — replaced the four decision bullets; the full price comparison
+  table stays below.
+- **Europe** — replaced the Quick Verdict callout (it had no buttons); the
+  "Best Europe eSIMs at a Glance" table stays below.
+
+### What was deliberately not changed
+
+- H1, meta title and meta description on all three pages.
+- The full comparison tables, FAQ and body copy.
+- Canonical URLs and affiliate URLs (the existing `affiliate_click` tracking
+  still fires; no re-test needed).
+- The Japan page — regression-checked after the build.
+
+### Verification
+
+- `npm run build`: passes (1,700 modules, 82 static HTML pages, sitemap 74
+  indexable URLs).
+- Prerendered and live: new block exactly once, old block zero, all three CTAs
+  once each, 22/22, 21/21 and 7/7 div tags balanced, all tables and links
+  balanced, canonical and title intact, HTTP 200 on all three live pages.
+- Japan regression: new block once, its three CTAs present, canonical intact.
+
+### How to judge it
+
+Do not judge in 48 hours. Compare the next complete 28-day window (from
+2026-12-22) on clicks/CTR and GA4 `affiliate_click` with the page's `page_path`.
+
+Baselines: Italy 150 impr / 0 clicks / pos 45.7 (non-www only); USA
+140 / 0 / 42.2 (both hosts); Europe 80 / 0 / 25.2 (non-www only).
+
+If clicks move but rankings do not, the block fixed the offer, not the
+ranking. If nothing moves, these are page 3+ pages and need ranking work
+(internal links, depth), not more CTA copy.
+
+### Rollback
+
+`git revert a367802` — each page's block is self-contained; no other page,
+route or schema depends on it.
+
 ## 2026-12-08 — `/localrent-georgia-tbilisi-car-rental-reviews-model`: eSIM-pattern quick verdict + CTAs
 
 **Page:** `/localrent-georgia-tbilisi-car-rental-reviews-model` — "Localrent Georgia Tbilisi Car Rental Reviews: Verified Vehicle Models Guide"
