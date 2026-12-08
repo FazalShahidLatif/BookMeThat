@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BookMeThat Monetization Board</title>
+<style>
+  :root {
+    --ink: #111827;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --bg: #f9fafb;
+    --card: #ffffff;
+    --high: #b91c1c;
+    --medium: #b45309;
+    --low: #047857;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  }
+  header {
+    background: #111827;
+    color: #fff;
+    padding: 22px 28px;
+  }
+  header h1 { margin: 0 0 4px; font-size: 22px; }
+  header p { margin: 0; color: #d1d5db; font-size: 13px; }
+  .board {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(220px, 1fr));
+    gap: 16px;
+    padding: 22px;
+    align-items: start;
+  }
+  .col {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px;
+    min-height: 180px;
+  }
+  .col h2 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--muted);
+    margin: 0 0 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .col h2 span {
+    background: #f3f4f6;
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 1px 8px;
+    font-size: 12px;
+  }
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 8px 0;
+    background: var(--card);
+  }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+  .id {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .pri {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    padding: 1px 7px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .pri.high { background: #fee2e2; color: var(--high); }
+  .pri.medium { background: #fef3c7; color: var(--medium); }
+  .pri.low { background: #d1fae5; color: var(--low); }
+  .title { font-size: 14px; font-weight: 600; line-height: 1.35; }
+  .meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  details { margin-top: 8px; }
+  summary {
+    cursor: pointer;
+    font-size: 12px;
+    color: #1d4ed8;
+  }
+  details p {
+    font-size: 12px;
+    line-height: 1.45;
+    color: #374151;
+    margin: 6px 0 0;
+  }
+  .empty {
+    font-size: 12px;
+    color: var(--muted);
+    border: 1px dashed var(--line);
+    border-radius: 10px;
+    padding: 14px;
+    text-align: center;
+  }
+  footer {
+    padding: 0 28px 28px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+  @media (max-width: 1100px) {
+    .board { grid-template-columns: repeat(2, minmax(220px, 1fr)); }
+  }
+  @media (max-width: 620px) {
+    .board { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>BookMeThat Monetization Board</h1>
+  <p>Week of 2026-12-07 &middot; Generated 2026-12-08 &middot; Move cards with <code>board.py move &lt;ID&gt; "&lt;Column&gt;"</code></p>
+</header>
+<main class="board">
+
+        <section class="col">
+          <h2>Backlog <span>6</span></h2>
+          
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-015</span>
+                <span class="pri high">high</span>
+              </div>
+              <div class="title">Biweekly: add/upgrade one money page or cluster</div>
+              <div class="meta">Due 2026-12-13</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>New/updated money page is live, canonical, in sitemap, with CTA and tracking.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-017</span>
+                <span class="pri high">high</span>
+              </div>
+              <div class="title">Biweekly: verify affiliate clicks and sitemap</div>
+              <div class="meta">Due 2026-12-13</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>GA4 affiliate_click events arriving; sitemap 75 URLs; no broken affiliate links.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-007</span>
+                <span class="pri high">high</span>
+              </div>
+              <div class="title">Add quick-verdict table to Localrent Georgia review</div>
+              <div class="meta">Due 2026-12-15</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Georgia review has a quick-verdict table with Localrent/EconomyBookings and a CTA.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-008</span>
+                <span class="pri high">high</span>
+              </div>
+              <div class="title">Add CTAs to eSIM Europe/USA/Italy pages</div>
+              <div class="meta">Due 2026-12-18</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Each page has Saily/Airalo/Yesim CTAs and a quick-verdict table; 200/canonical.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-016</span>
+                <span class="pri medium">medium</span>
+              </div>
+              <div class="title">Biweekly: refresh top 10 pages by impressions</div>
+              <div class="meta">Due 2026-12-13</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Top 10 reviewed for title/meta/CTR/update date.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-009</span>
+                <span class="pri medium">medium</span>
+              </div>
+              <div class="title">Add affiliate links to flight-compensation pages</div>
+              <div class="meta">Due 2026-12-31</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Main compensation guide has relevant AirHelp/Compensair CTAs and tracking.</p>
+              </details>
+            </div>
+        </section>
+        <section class="col">
+          <h2>This Week <span>9</span></h2>
+          
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-001</span>
+                <span class="pri high">high</span>
+              </div>
+              <div class="title">Baseline dashboard and tracking</div>
+              <div class="meta">Due 2026-12-09</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Dashboard has Tier 1/2 pages; GA4 affiliate_click verified; sitemap 75 URLs submitted.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-002</span>
+                <span class="pri high">high</span>
+              </div>
+              <div class="title">Test one affiliate click in GA4 DebugView/Realtime</div>
+              <div class="meta">Due 2026-12-09</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>affiliate_click event appears with partner and page_path after a real click.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-003</span>
+                <span class="pri high">high</span>
+              </div>
+              <div class="title">Add CTAs to next two Tier 2 pages</div>
+              <div class="meta">Due 2026-12-11</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Georgia review and Montenegro checklist have a relevant CTA/table; pages 200/canonical; links live.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-010</span>
+                <span class="pri high">high</span>
+              </div>
+              <div class="title">Weekly: update monetization dashboard</div>
+              <div class="meta">Due 2026-12-13</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Dashboard updated with GSC/GA4/affiliate clicks, bookings, commission, revenue, CTR, position.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-011</span>
+                <span class="pri high">high</span>
+              </div>
+              <div class="title">Weekly: review GSC + affiliate dashboard and diagnose</div>
+              <div class="meta">Due 2026-12-13</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Three-case diagnosis written: impressions/no clicks, clicks/no bookings, neither.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-012</span>
+                <span class="pri high">high</span>
+              </div>
+              <div class="title">Weekly: improve one money page (one CTA/offer fix)</div>
+              <div class="meta">Due 2026-12-13</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>One money page has a documented change and is live/canonical.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-004</span>
+                <span class="pri medium">medium</span>
+              </div>
+              <div class="title">Add one internal link per money page</div>
+              <div class="meta">Due 2026-12-11</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Each Tier 1 page has at least one internal link from a related page; links live.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-013</span>
+                <span class="pri medium">medium</span>
+              </div>
+              <div class="title">Weekly: add one internal link to a money page</div>
+              <div class="meta">Due 2026-12-13</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>One relevant internal link is live from a supporting page to a money page.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-014</span>
+                <span class="pri low">low</span>
+              </div>
+              <div class="title">Weekly: log actions and expected effect</div>
+              <div class="meta">Due 2026-12-13</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Dashboard action row updated with the change and expected effect.</p>
+              </details>
+            </div>
+        </section>
+        <section class="col">
+          <h2>In Progress <span>0</span></h2>
+          <div class="empty">Empty</div>
+        </section>
+        <section class="col">
+          <h2>Waiting <span>0</span></h2>
+          <div class="empty">Empty</div>
+        </section>
+        <section class="col">
+          <h2>Done <span>2</span></h2>
+          
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-005</span>
+                <span class="pri medium">medium</span>
+              </div>
+              <div class="title">Set weekly review reminder</div>
+              <div class="meta">Due 2026-12-09</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Calendar or Hermes cron reminder at 18:30 PKT weekly.</p>
+              </details>
+            </div>
+            <div class="card">
+              <div class="card-top">
+                <span class="id">M-006</span>
+                <span class="pri medium">medium</span>
+              </div>
+              <div class="title">Verify sitemap and money-page status</div>
+              <div class="meta">Due 2026-12-09</div>
+              <details>
+                <summary>Acceptance</summary>
+                <p>Sitemap 75 URLs; Tier 1 pages 200/canonical/in sitemap; no broken affiliate links.</p>
+              </details>
+            </div>
+        </section>
+</main>
+<footer>BookMeThat monetization plan: docs/monetization-plan.md &middot; Dashboard: docs/monetization-dashboard.csv</footer>
+</body>
+</html>

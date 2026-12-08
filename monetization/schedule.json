@@ -1,0 +1,115 @@
+{
+  "timezone": "Asia/Karachi",
+  "weekly": [
+    {
+      "key": "dash",
+      "title": "Weekly: update monetization dashboard",
+      "column": "This Week",
+      "priority": "high",
+      "acceptance": "Dashboard updated with GSC/GA4/affiliate clicks, bookings, commission, revenue, CTR, position.",
+      "notes": "Use docs/monetization-dashboard.csv."
+    },
+    {
+      "key": "review",
+      "title": "Weekly: review GSC + affiliate dashboard and diagnose",
+      "column": "This Week",
+      "priority": "high",
+      "acceptance": "Three-case diagnosis written: impressions/no clicks, clicks/no bookings, neither.",
+      "notes": "If no clicks, check indexation/ranking/CTR. If clicks but no bookings, check offer/CTA."
+    },
+    {
+      "key": "one",
+      "title": "Weekly: improve one money page (one CTA/offer fix)",
+      "column": "This Week",
+      "priority": "high",
+      "acceptance": "One money page has a documented change and is live/canonical.",
+      "notes": "Pick the highest-impression active page first."
+    },
+    {
+      "key": "link",
+      "title": "Weekly: add one internal link to a money page",
+      "column": "This Week",
+      "priority": "medium",
+      "acceptance": "One relevant internal link is live from a supporting page to a money page.",
+      "notes": "Use existing hub/article related blocks."
+    },
+    {
+      "key": "log",
+      "title": "Weekly: log actions and expected effect",
+      "column": "This Week",
+      "priority": "low",
+      "acceptance": "Dashboard action row updated with the change and expected effect.",
+      "notes": "Keep the next review honest."
+    }
+  ],
+  "biweekly": [
+    {
+      "key": "upgrade",
+      "title": "Biweekly: add/upgrade one money page or cluster",
+      "column": "Backlog",
+      "priority": "high",
+      "acceptance": "New/updated money page is live, canonical, in sitemap, with CTA and tracking.",
+      "notes": "Prefer the eSIM or car-rental cluster."
+    },
+    {
+      "key": "top10",
+      "title": "Biweekly: refresh top 10 pages by impressions",
+      "column": "Backlog",
+      "priority": "medium",
+      "acceptance": "Top 10 reviewed for title/meta/CTR/update date.",
+      "notes": "Impressions without clicks are the first target."
+    },
+    {
+      "key": "tracking",
+      "title": "Biweekly: verify affiliate clicks and sitemap",
+      "column": "Backlog",
+      "priority": "high",
+      "acceptance": "GA4 affiliate_click events arriving; sitemap 75 URLs; no broken affiliate links.",
+      "notes": "Test one click per offer cluster."
+    }
+  ],
+  "monthly": [
+    {
+      "key": "rev",
+      "title": "Monthly: revenue/conversion review and reallocate to top 20%",
+      "column": "Backlog",
+      "priority": "high",
+      "acceptance": "Review notes: top 20% pages, revenue/clicks, next reallocation.",
+      "notes": "Use actual affiliate numbers, not estimates."
+    },
+    {
+      "key": "offer",
+      "title": "Monthly: update offers/commissions and stale content",
+      "column": "Backlog",
+      "priority": "medium",
+      "acceptance": "Offers/commissions reviewed; stale prices/dates updated.",
+      "notes": "If commission data is missing, note the gap."
+    },
+    {
+      "key": "prune",
+      "title": "Monthly: prune/merge pages with neither impressions nor clicks",
+      "column": "Backlog",
+      "priority": "medium",
+      "acceptance": "Decision for each 60-day zero-data page: improve, merge, or retire.",
+      "notes": "Do not delete without a documented reason."
+    },
+    {
+      "key": "plan",
+      "title": "Monthly: review the monetization plan and set next 30-day focus",
+      "column": "Backlog",
+      "priority": "high",
+      "acceptance": "Updated 30-day focus and any plan changes documented.",
+      "notes": "Change control: monthly review only, or documented high-impact exception."
+    }
+  ],
+  "quarterly": [
+    {
+      "key": "reset",
+      "title": "Quarterly: strategy reset — keyword/offer audit and 90-day target",
+      "column": "Backlog",
+      "priority": "high",
+      "acceptance": "Reset note: keyword/offer audit, 90-day target, keep/adjust/stop decisions.",
+      "notes": "Rebase the revenue forecast on actual data."
+    }
+  ]
+}
