@@ -939,8 +939,10 @@ export const ARTICLES: Article[] = [
     metaDescription: "Verified Localrent review: Rent local supplier cars in Montenegro, Georgia, Greece & UAE without credit cards or €2,000 holds. Real contract and pickup breakdown.",
     content: `
       <h2>Quick verdict: which car rental option fits you?</h2>
-      <p>Use this short comparison to choose the right route. Check live prices and terms before booking; offers change.</p>
-      <div style="overflow-x:auto;margin:1.5rem 0;">
+      <div style="background:#F8F7F2;border:2px solid #E5E5E1;padding:1.25rem 1.25rem 1rem;margin:1.5rem 0;border-radius:6px;">
+        <h3 style="margin:0 0 .5rem;font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B84200;">⚡ Best and lowest-deposit at a glance (2026)</h3>
+        <p style="margin:0 0 .75rem;font-size:13px;line-height:1.6;color:#1F2937;"><strong>Best overall and lowest deposit to start:</strong> Localrent — local suppliers and low-deposit cars, often under $200 deposit, but confirm the listing. <strong>Comparing broker totals:</strong> EconomyBookings — compare total price and hold in one search. <strong>Fleet choice:</strong> DiscoverCars — compare suppliers and models. Confirm the deposit method and total price on the listing before you book.</p>
+      <div style="overflow-x:auto;margin:0 0 .85rem;border:1px solid #E5E5E1;">
         <table style="width:100%;border-collapse:collapse;font-size:13px;">
           <thead>
             <tr style="background:#F3F1EC;text-align:left;">
@@ -972,7 +974,13 @@ export const ARTICLES: Article[] = [
           </tbody>
         </table>
       </div>
-      <p>Some links are affiliate links; they do not change the price you pay.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 .85rem;">
+          <a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Check Localrent prices →</a>
+          <a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#111827;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Check EconomyBookings prices →</a>
+          <a href="/discovercars-vs-localrent-vs-economybookings" style="display:inline-block;background:#FFFFFF;color:#111827;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;border:1.5px solid #111827;">Compare all three brokers →</a>
+        </div>
+        <p style="margin:.5rem 0 0;font-size:11px;line-height:1.5;color:#4B5563;">Deposit examples from 2026 listings, not a quote. Affiliate links — the price does not change. The comparison page covers total price, deposit hold, excess and cancellation.</p>
+      </div>
 
       <h2>The Corporate Multi-Thousand Dollar Credit Lock Trap</h2>
       <p>Traditional rental corporations routinely force customers to lock $1,500 to $3,000 on their credit cards while renting standard vehicles. If your card feels restricted or you choose to avoid carrying heavy debt balances, this can completely ruin your holiday spending plans.</p>
