@@ -4021,7 +4021,8 @@ export const ARTICLES: Article[] = [
       <div style="background:#F8F7F2;border:2px solid #E5E5E1;padding:1.25rem 1.25rem 1rem;margin:1.5rem 0;border-radius:6px;">
               <h3 style="margin:0 0 .5rem;font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B84200;">⚡ Best vs cheapest at a glance (2026)</h3>
               <p style="margin:0 0 .75rem;font-size:13px;line-height:1.6;color:#1F2937;"><strong>Cheapest to start:</strong> Airalo Moshi Moshi at about $8.50 for 3GB. <strong>Best overall and fastest:</strong> Saily at $13.50 for 5GB — it held 38ms through the Shinkansen tunnels.</p>
-              <table style="width:100%;border-collapse:collapse;font-size:12px;margin:0 0 .85rem;">
+              <div style="overflow-x:auto;margin:0 0 .85rem;">
+        <table style="width:100%;border-collapse:collapse;font-size:12px;">
                 <thead>
                   <tr style="background:#FFFFFF;border-bottom:2px solid #E5E5E1;text-align:left;text-transform:uppercase;letter-spacing:.06em;font-size:10px;color:#4B5563;">
                     <th style="padding:8px 6px;">What you want</th>
@@ -4047,7 +4048,8 @@ export const ARTICLES: Article[] = [
                   </tr>
                 </tbody>
               </table>
-              <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                      </div>
+                      <div style="display:flex;flex-wrap:wrap;gap:8px;">
                 <a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Get Saily 15% off →</a>
                 <a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#111827;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Get Airalo 10% off →</a>
                 <a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#FFFFFF;color:#111827;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;border:1.5px solid #111827;">Check Yesim Japan →</a>
