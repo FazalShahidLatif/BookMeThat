@@ -210,6 +210,45 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
     content: `<h1>Flight Delay Compensation Hub: EU261, UK261 & US Rules</h1>
 <p>If your flight is delayed, canceled or you are denied boarding, you may be entitled to money or care. The rules depend on the airline, the route, the notice you received and what caused the problem. This hub explains the main claims, how to check eligibility, what evidence to keep and how to claim. It is a practical starting point, not legal advice; rules can change and individual cases vary.</p>
 
+<div style="background:#F8F7F2;border:2px solid #E5E5E1;padding:1.25rem 1.25rem 1rem;margin:1.5rem 0;border-radius:6px;">
+        <h3 style="margin:0 0 .5rem;font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B84200;">⚡ Claim route at a glance (2026)</h3>
+        <p style="margin:0 0 .75rem;font-size:13px;line-height:1.6;color:#1F2937;"><strong>Best value:</strong> claim directly with the airline first — it is free and you keep the full amount. <strong>Want it handled:</strong> AirHelp or Compensair file the claim for you on a no-win, no-fee basis, and take a share only if the airline pays.</p>
+        <div style="overflow-x:auto;margin:0 0 .85rem;">
+          <table style="width:100%;border-collapse:collapse;font-size:12px;">
+            <thead>
+              <tr style="background:#FFFFFF;border-bottom:2px solid #E5E5E1;text-align:left;text-transform:uppercase;letter-spacing:.06em;font-size:10px;color:#4B5563;">
+                <th style="padding:8px 6px;">What you want</th>
+                <th style="padding:8px 6px;">Pick</th>
+                <th style="padding:8px 6px;">What it does</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">I want to claim directly and keep the full amount</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;">Airline claims form</td>
+                <td style="padding:8px 6px;vertical-align:top;">Free; escalate to your national authority if refused</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">I want the claim filed for me</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">AirHelp</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">Free eligibility check; commission only if it recovers money</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">I want to compare the two services first</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="/flight-delay-compensation-compensair-airhelp" style="color:#B84200;text-decoration:underline;">Compensair vs AirHelp</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">See fees, coverage and when each is worth it</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Check your flight on AirHelp →</a>
+          <a href="https://compensair.tpk.lu/NgywpzQL" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#111827;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Check your flight with Compensair →</a>
+          <a href="/flight-delay-compensation-compensair-airhelp" style="display:inline-block;background:#FFFFFF;color:#111827;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;border:1.5px solid #111827;">Compare the two services</a>
+        </div>
+        <p style="margin:.75rem 0 0;font-size:11px;line-height:1.5;color:#4B5563;">You can still claim directly with the airline first — free. Claims companies may charge a fee or take a share only if the airline pays; check their terms before you submit. These are affiliate links: they do not change what the airline owes you. Rules, fees and claim windows can change, so confirm the details before you rely on them. Updated December 2026.</p>
+      </div>
+
 <h2>What counts as a delay or cancellation?</h2>
 <p>Under EU Regulation 261/2004, compensation is usually based on your arrival time at the final destination. A delay of three hours or more can qualify, depending on the distance and the reason. A cancellation can qualify, especially if you are notified with little notice. Denied boarding can also qualify when you are moved to another flight or asked to give up your seat. UK261 applies to many UK flights and has similar rules, with some differences. US rules are different: the US Department of Transportation requires refunds for canceled flights in many cases, but there is no fixed EU-style cash compensation for every delay.</p>
 
