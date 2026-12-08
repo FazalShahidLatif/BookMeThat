@@ -64,7 +64,7 @@ If clicks rise while impressions hold, the tag was the constraint. If impression
 
 ### Rollback
 
-`git revert 706132b` — six strings in one data file, no route, schema or sitemap dependency. The pre-change text is preserved in this entry and in `docs/top10-review-2026-12-09.md`.
+`git revert 706132b` — five strings in one data file, no route, schema or sitemap dependency. The pre-change text is preserved in this entry and in `docs/top10-review-2026-12-09.md`.
 
 ## 2026-12-09 — `/localrent-cars-review-no-credit-card-deposits`: eSIM-pattern verdict block + CTAs
 
