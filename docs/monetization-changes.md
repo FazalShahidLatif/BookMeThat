@@ -308,3 +308,55 @@ position falls, the link is not the constraint.
 Revert the one line in `src/data/articles-japan-esim.ts` (the Related guides
 paragraph on `/best-esim-japan-easy`); no other page, route or schema depends
 on it.
+
+## 2026-12-09 — `/flights` and `/flight-delay-cancellation-refund-chargeback-guide`: AirHelp/Compensair CTAs
+
+**Pages:** `/flights` (hub) and `/flight-delay-cancellation-refund-chargeback-guide` (main claim guide)
+**Status:** live (commit `f34e05a`)
+
+### Why these pages
+
+`/flights` is the site's main compensation entry point. Its "How we choose" section already said "Some links are affiliate links", but the page had no affiliate link at all — the disclosure described a link that did not exist. The comprehensive guide had two outbound links to the claim services buried mid-body, with no answer at the top. Both are high-value intent: a delayed or cancelled EU/UK flight can be worth €250–€600 per passenger. Both were already in the sitemap with real content; the missing piece was a visible, honest CTA near the answer.
+
+### The change (one block per page, same structure)
+
+- one-line answer: claim directly first (free, full amount); use an agent if you want it handled (no win, no fee, share only if the airline pays);
+- a 3-row table: what you want → pick → what it does, using only offers already on the page (airline claims form, AirHelp, Compensair vs AirHelp comparison);
+- three CTA buttons: AirHelp, Compensair, and the comparison page;
+- a short note: direct claim is free; agents may charge a share only if the airline pays; affiliate links do not change what the airline owes you; rules and fees can change.
+
+Per page:
+
+- `/flights`: block inserted directly after the intro paragraph, before "What counts as a delay or cancellation?". Uses the canonical AirHelp (`DhUcIRcD`) and Compensair (`NgywpzQL`) links from the site's affiliate data.
+- `/flight-delay-cancellation-refund-chargeback-guide`: block inserted after the "If all three apply..." summary and before "What To Do First (3 Steps)". Reuses the article's own existing campaign links (`O7W8mEaB` / `77zG0qTq`), so the tracking matches the rest of the page.
+
+The hub copy is mirrored in `scripts/generate-static-pages.ts` (the static page generator) and `src/data/hubs.tsx` (the SPA hub); both were updated together so the prerendered and client-rendered pages match.
+
+### What was deliberately not changed
+
+- H1, meta title/description, canonical URLs and sitemap entries.
+- The rest of both pages: full rules, tables, FAQ, "Where to go next", related reading.
+- No new prices, percentages or eligibility promises beyond what the pages already state. The hub says "commission only if it recovers money"; the article keeps its existing 30% Compensair figure where it already was. Neither page invents a fee.
+- No schema or internal-link changes.
+
+### Verification
+
+- `npm run build`: passes (1,700 modules, 82 static HTML pages, sitemap 74 URLs).
+- Prerendered `dist/flights/index.html`: block once, AirHelp CTA once, Compensair CTA once, 4/4 div tags, 1/1 table, 11/11 anchors, canonical `https://bookmethat.com/flights`, one H1, "How compensation is calculated" intact.
+- Prerendered `dist/flight-delay-cancellation-refund-chargeback-guide/index.html`: block once, CTAs once, 7/7 div tags, 2/2 tables, 19/19 anchors, canonical and one H1 intact, "What To Do First (3 Steps)" intact.
+- Live after deploy: both HTTP 200; block once on each; the three CTA labels once each on each; expected `tpk.lu` links present (hub: `DhUcIRcD` x2, `NgywpzQL` x1; article: `O7W8mEaB` x2, `77zG0qTq` x4); div/table/anchor tags balanced; canonical and single H1 intact; original sections intact.
+
+### How to judge it
+
+Do not judge in 48 hours. Compare the next complete 28-day window from 2026-12-22 on:
+
+1. GA4 `affiliate_click` with `page_path=/flights` and `page_path=/flight-delay-cancellation-refund-chargeback-guide` (partner `airhelp` and `compensair`; the new CTAs add two click paths per page).
+2. Clicks and CTR on the two pages in GSC, using a 28-day window that starts after the change.
+3. The article's existing fee disclosure is unchanged; if clicks rise, check that the direct-claim option and the fee/share note are still visible.
+
+If `affiliate_click` is zero after the page has impressions, check that the tpk.lu links render (not a redirect error) before changing the copy. If the article's overall clicks fall, the block may be competing with the existing mid-body links; the next lever is moving the block higher or making the comparison link more prominent, not adding a fourth CTA.
+
+### Rollback
+
+Revert commit `f34e05a` (three files, one self-contained block per page; no schema, sitemap or route depends on it). The hub copy is mirrored in two files, so revert `src/data/hubs.tsx` and `scripts/generate-static-pages.ts` together, or the SPA and prerendered pages will diverge.
+
