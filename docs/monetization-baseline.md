@@ -59,22 +59,34 @@ A second real click on **Check EconomyBookings →** produced `partner=economybo
 
 ## 6. Internal links
 
-All 10 money pages have inbound internal links from related pages (counts from the built HTML):
+Verified live on 2026-12-08 against https://bookmethat.com with
+`python3 scripts/internal_link_audit.py`. The script fetches every URL in the
+sitemap, records the internal links on each page, splits inbound links by
+whether they sit in a related block (`related-reading`, `bm-related`, or a
+"Related guides" line), and checks that every internal target returns 200.
 
-| Page | Inbound internal links |
-|---|---|
-| /best-esim-japan | 19 |
-| /car-rental | 20 |
-| /localrent-cars-review-no-credit-card-deposits | 14 |
-| /discovercars-vs-localrent-vs-economybookings | 9 |
-| /localrent-georgia-tbilisi-car-rental-reviews-model | 8 |
-| /renting-cars-montenegro-greece-georgia-safety | 7 |
-| /localrent-car-hire-secrets-balkans-georgia | 5 |
-| /best-esim-europe | 7 |
-| /best-esim-usa | 5 |
-| /best-esim-italy | 32 |
+| Page | Tier | Pages linking in | Of those, from a related block | Status |
+|---|---|---|---|---|
+| /best-esim-japan | T1 | 18 | 14 | 200 |
+| /car-rental | T1 | 17 | 14 | 200 |
+| /localrent-cars-review-no-credit-card-deposits | T1 | 14 | 13 | 200 |
+| /discovercars-vs-localrent-vs-economybookings | T1 | 7 | 3 | 200 |
+| /localrent-georgia-tbilisi-car-rental-reviews-model | T2 | 8 | 7 | 200 |
+| /renting-cars-montenegro-greece-georgia-safety | T2 | 6 | 5 | 200 |
+| /localrent-car-hire-secrets-balkans-georgia | T2 | 5 | 4 | 200 |
+| /best-esim-europe | T2 | 7 | 6 | 200 |
+| /best-esim-usa | T2 | 5 | 3 | 200 |
+| /best-esim-italy | T2 | 26 | 25 | 200 |
 
-The four Tier 1 pages are covered with 9–20 inbound links each. The two new Tier 2 quick-verdict blocks also add a link from each to the broker comparison page.
+All 10 money pages have at least one related inbound link. The weakest is
+`/discovercars-vs-localrent-vs-economybookings` with 3 related sources (still
+well above the one-link requirement). The audit also found 0 broken internal
+targets across the site.
+
+The `/localrent-car-hire-secrets-balkans-georgia` quick-verdict block links to
+the broker comparison (`/discovercars-vs-localrent-vs-economybookings`); the
+`/best-esim-europe` verdict block instead links to the Saily vs Airalo speed
+test, which is the correct comparison for that page.
 
 ## 7. Changes made in this baseline
 
