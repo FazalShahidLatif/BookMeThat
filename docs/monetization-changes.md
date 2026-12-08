@@ -4,6 +4,81 @@ One entry per money-page change. Each entry records the baseline, the single
 change, what was deliberately left alone, how it was verified, and how to
 judge it. Entries are added when the change goes live, not when it is planned.
 
+## 2026-12-08 — `/localrent-georgia-tbilisi-car-rental-reviews-model`: eSIM-pattern quick verdict + CTAs
+
+**Page:** `/localrent-georgia-tbilisi-car-rental-reviews-model` — "Localrent Georgia Tbilisi Car Rental Reviews: Verified Vehicle Models Guide"
+**Canonical (verified live):** `https://bookmethat.com/localrent-georgia-tbilisi-car-rental-reviews-model`
+**Status:** live (commit `e88ebcb`)
+
+### Why this page
+
+28-day GSC, 2026-11-08..2026-12-05, `sc-domain:bookmethat.com`, both hosts:
+**253 impressions, 0 clicks, position 20.6** (www 237 / 0 / 19.6; non-www 16 /
+0 / 35.5). The page is on page 1–2 for Georgia Localrent terms and the first
+answer block was a plain two-row table with two in-cell links. It had the right
+providers but no single "best or cheapest" sentence and no button-level CTA,
+so a reader could see the options but not be told which to click first.
+
+### The change (one block, one purpose)
+
+Upgraded the top "Quick 2026 Verdict: Where to Book in Tbilisi" box to the
+eSIM pattern used on `/best-esim-japan`:
+
+- one-line answer: Localrent from about $15/day is the best overall and
+  cheapest to start, with zero-deposit options on selected cars; EconomyBookings
+  from about $18/day is the comparison option, with terms varying by agency;
+- the same five-column table (Option / Best for / Typical rate / Deposit /
+  Check prices) with the same two providers and the same affiliate URLs;
+- three CTA buttons: Check Localrent prices, Check EconomyBookings prices, and
+  Compare all three brokers (internal page) — matching the three-button eSIM
+  block;
+- a short note that prices are 2026 examples, not a quote, and that the
+  comparison page covers total price, deposit hold, excess and cancellation.
+
+Every price and affiliate URL was already on the page — nothing new was
+asserted. The block is self-contained and uses the same overflow container so
+it stays usable on a narrow phone.
+
+### What was deliberately not changed
+
+- H1, meta title and meta description. The page needs a title/CTR pass, not a
+  title swap (see `monetization-diagnosis.md`).
+- The full article body, FAQ and related-reading blocks.
+- Canonical: unchanged, re-verified after deploy.
+- Affiliate URLs: unchanged (same `tpk.lu` links), so the existing
+  `affiliate_click` tracking still fires.
+
+### Verification
+
+- `npm run build`: passes (1,700 modules, 82 static HTML pages).
+- Prerendered `dist/localrent-georgia-tbilisi-car-rental-reviews-model/index.html`:
+  new answer line once, three CTA strings once, old class-based block 0, table
+  closed, canonical `https://bookmethat.com/localrent-georgia-tbilisi-car-rental-reviews-model`.
+- Live after deploy: HTTP 200, answer line and all three CTA strings present
+  exactly once, old block 0, canonical unchanged.
+- Sitemap contains the page (75 `<loc>` entries; build reports 74 indexable).
+
+### How to judge it
+
+Do not judge in 48 hours. Compare the next complete 28-day window (from
+2026-12-22) on:
+
+1. clicks and CTR for `/localrent-georgia-tbilisi-car-rental-reviews-model`
+   (baseline: 0 clicks / 253 impressions / 0.00%);
+2. GA4 `affiliate_click` with `page_path` equal to the Georgia page — this is
+   the signal that the three buttons are being used, not just the in-cell links;
+3. the title/meta query set once the next GSC pull is available (the page has
+   zero clicks at position 20.6, so the ranking/CTR work is separate).
+
+If clicks rise without a position change, the block is doing its job and the
+next lever is the title/meta pass. If nothing moves in 28 days, the block is
+not the constraint and the page needs a content/link push.
+
+### Rollback
+
+`git revert e88ebcb` — the change is one self-contained block; no other page,
+route or schema depends on it.
+
 ## 2026-12-08 — `/best-esim-japan`: best-vs-cheapest answer + CTA block
 
 **Page:** `/best-esim-japan` → https://bookmethat.com/best-esim-japan
