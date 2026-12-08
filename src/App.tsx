@@ -39,18 +39,31 @@ export default function App() {
   const [showCookieBanner, setShowCookieBanner] = useState(false);
 
   useEffect(() => {
-    try {
-      const consent = localStorage.getItem('gdpr_consent_status');
-      if (!consent) {
-        const timer = setTimeout(() => {
-          setShowCookieBanner(true);
-        }, 1500);
-        return () => clearTimeout(timer);
+      try {
+        const raw = localStorage.getItem('gdpr_consent_status');
+        if (raw) {
+          // Re-apply a saved choice on every load. The banner only appears when
+          // nothing is saved, so without this a returning visitor who already
+          // accepted would stay on GA4's default "denied" and never be measured.
+          const saved = JSON.parse(raw);
+          const analytics = saved?.analytics !== false;
+          const marketing = saved?.marketing === true;
+          (window as any).gtag?.('consent', 'update', {
+            analytics_storage: analytics ? 'granted' : 'denied',
+            ad_storage: marketing ? 'granted' : 'denied',
+            ad_user_data: marketing ? 'granted' : 'denied',
+            ad_personalization: marketing ? 'granted' : 'denied',
+          });
+        } else {
+          const timer = setTimeout(() => {
+            setShowCookieBanner(true);
+          }, 1500);
+          return () => clearTimeout(timer);
+        }
+      } catch (e) {
+        // safe fallback
       }
-    } catch (e) {
-      // safe fallback
-    }
-  }, []);
+    }, []);
 
   const handleAcceptAllCookies = () => {
     try {
