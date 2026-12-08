@@ -3321,39 +3321,44 @@ export const ARTICLES: Article[] = [
       
       <p>To secure a reliable 4WD vehicle without credit-block vulnerabilities, independent tourists utilize localized car broker channels. We audited local independent depots in Georgia to find the most cost-effective solution.</p>
 
-      <div class="bg-[#F8F7F2] border-2 border-[#E5E5E1] p-5 my-6">
-        <h3 class="text-sm font-mono font-bold uppercase text-[#B84200] tracking-wider mb-2">⚡ Quick 2026 Verdict: Where to Book in Tbilisi</h3>
-        <div class="overflow-x-auto my-2 border border-[#E5E5E1]">
-          <table class="w-full text-left border-collapse">
+      <div style="background:#F8F7F2;border:2px solid #E5E5E1;padding:1.25rem 1.25rem 1rem;margin:1.5rem 0;border-radius:6px;">
+        <h3 style="margin:0 0 .5rem;font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B84200;">⚡ Quick 2026 Verdict: Where to Book in Tbilisi</h3>
+        <p style="margin:0 0 .75rem;font-size:13px;line-height:1.6;color:#1F2937;"><strong>Best overall and cheapest to start:</strong> Localrent from about <strong>$15/day</strong>, with zero-deposit options on selected cars — best when you need the exact model and photo verification for mountain routes. <strong>Comparing many local agencies:</strong> EconomyBookings from about <strong>$18/day</strong>, but read the quote because terms vary by agency.</p>
+        <div style="overflow-x:auto;margin:0 0 .85rem;border:1px solid #E5E5E1;">
+          <table style="width:100%;border-collapse:collapse;font-size:12px;text-align:left;">
             <thead>
-              <tr class="bg-white border-b border-[#E5E5E1] text-[11px] font-mono uppercase tracking-wider text-gray-700">
-                <th class="p-3">Option</th>
-                <th class="p-3">Best for</th>
-                <th class="p-3">Typical rate</th>
-                <th class="p-3">Deposit</th>
-                <th class="p-3">Check prices</th>
+              <tr style="background:#FFFFFF;border-bottom:2px solid #E5E5E1;text-transform:uppercase;letter-spacing:.06em;font-size:10px;color:#4B5563;">
+                <th style="padding:8px 6px;">Option</th>
+                <th style="padding:8px 6px;">Best for</th>
+                <th style="padding:8px 6px;">Typical rate</th>
+                <th style="padding:8px 6px;">Deposit</th>
+                <th style="padding:8px 6px;">Check prices</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-[#E5E5E1] text-xs">
-              <tr>
-                <td class="p-3 font-bold"><a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Localrent</a></td>
-                <td class="p-3">Exact model + photo verification, best for mountain routes</td>
-                <td class="p-3">From ~$15/day</td>
-                <td class="p-3">Zero-deposit options on selected cars</td>
-                <td class="p-3"><a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check Localrent →</a></td>
+            <tbody>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Localrent</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">Exact model + photo verification, best for mountain routes</td>
+                <td style="padding:8px 6px;vertical-align:top;">From ~$15/day</td>
+                <td style="padding:8px 6px;vertical-align:top;">Zero-deposit options on selected cars</td>
+                <td style="padding:8px 6px;vertical-align:top;"><a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;font-weight:700;text-decoration:underline;">Check Localrent →</a></td>
               </tr>
-              <tr>
-                <td class="p-3 font-bold"><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">EconomyBookings</a></td>
-                <td class="p-3">Comparing many local agencies in one search</td>
-                <td class="p-3">From ~$18/day</td>
-                <td class="p-3">Depends on agency; read the quote</td>
-                <td class="p-3"><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check EconomyBookings →</a></td>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">EconomyBookings</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">Comparing many local agencies in one search</td>
+                <td style="padding:8px 6px;vertical-align:top;">From ~$18/day</td>
+                <td style="padding:8px 6px;vertical-align:top;">Depends on agency; read the quote</td>
+                <td style="padding:8px 6px;vertical-align:top;"><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;font-weight:700;text-decoration:underline;">Check EconomyBookings →</a></td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="text-[11px] text-gray-700 mt-2"><strong>Compare the brokers:</strong> <a href="/discovercars-vs-localrent-vs-economybookings" class="text-[#B84200] font-bold hover:underline">Localrent vs EconomyBookings vs DiscoverCars</a> — total price, deposit hold, excess and cancellation.</p>
-        <p class="text-[10px] text-gray-500 italic mt-1">Prices are examples from 2026 listings, not a quote. Affiliate links — the price does not change.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 .85rem;">
+          <a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Check Localrent prices →</a>
+          <a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#111827;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Check EconomyBookings prices →</a>
+          <a href="/discovercars-vs-localrent-vs-economybookings" style="display:inline-block;background:#FFFFFF;color:#111827;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;border:1.5px solid #111827;">Compare all three brokers →</a>
+        </div>
+        <p style="margin:.5rem 0 0;font-size:11px;line-height:1.5;color:#4B5563;">Prices are examples from 2026 listings, not a quote. Affiliate links — the price does not change. The comparison page covers total price, deposit hold, excess and cancellation.</p>
       </div>
       
       <h2>Why Localrent Georgia Defeats the Airport Cartel</h2>
