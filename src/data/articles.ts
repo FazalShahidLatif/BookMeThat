@@ -2424,6 +2424,56 @@ export const ARTICLES: Article[] = [
     metaTitle: "Localrent Deals: Under-$20/Day Cars, No Deposit",
     metaDescription: "How to book verified local supplier rental cars under $20/day in Montenegro, Greece, Georgia & Albania. No credit card deposit, cash accepted.",
     content: `
+      <p><strong>Who this is for:</strong> travelers renting a car in Montenegro, Greece or Georgia who want the exact car they saw, a small deposit and a local supplier instead of a corporate airport desk. The short version: compare the total price rather than the headline rate, confirm the deposit and insurance in writing, and photograph the car at pickup before you drive off.</p>
+
+      <div class="bg-[#F8F7F2] border-2 border-[#E5E5E1] p-5 my-6">
+        <h3 class="text-sm font-mono font-bold uppercase text-[#B84200] tracking-wider mb-2">⚡ Quick 2026 Verdict: Under-$20 Cars in Montenegro, Georgia &amp; Greece</h3>
+        <div class="overflow-x-auto my-2 border border-[#E5E5E1]">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-white border-b border-[#E5E5E1] text-[11px] font-mono uppercase tracking-wider text-gray-700">
+                <th class="p-3">Option</th>
+                <th class="p-3">Best for</th>
+                <th class="p-3">Typical rate</th>
+                <th class="p-3">Deposit</th>
+                <th class="p-3">Check prices</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[#E5E5E1] text-xs">
+              <tr>
+                <td class="p-3 font-bold"><a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Localrent</a></td>
+                <td class="p-3">Exact model and photo verification, best for mountain routes</td>
+                <td class="p-3">From ~$15/day</td>
+                <td class="p-3">Zero-deposit options on selected cars; many under $150</td>
+                <td class="p-3"><a href="https://localrent.tpk.lu/YI6tdTTl" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check Localrent →</a></td>
+              </tr>
+              <tr>
+                <td class="p-3 font-bold"><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">EconomyBookings</a></td>
+                <td class="p-3">Comparing many local agencies in one search</td>
+                <td class="p-3">From ~$18/day</td>
+                <td class="p-3">Depends on agency; read the quote</td>
+                <td class="p-3"><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check EconomyBookings →</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[11px] text-gray-700 mt-2"><strong>Compare the brokers:</strong> <a href="/discovercars-vs-localrent-vs-economybookings" class="text-[#B84200] font-bold hover:underline">Localrent vs EconomyBookings vs DiscoverCars</a> — total price, deposit hold, excess and cancellation.</p>
+        <p class="text-[10px] text-gray-500 italic mt-1">Prices are examples from 2026 listings, not a quote. Affiliate links — the price does not change.</p>
+      </div>
+
+      <h2>Montenegro checklist before you drive off</h2>
+      <ul>
+        <li><strong>Documents:</strong> passport valid beyond your return, licence in the driver's name, and a check of whether your route requires an international driving permit. Ask the agency before you book, not at the desk.</li>
+        <li><strong>Cross-border:</strong> confirm in writing whether the rental allows crossing into Croatia, Albania, Kosovo or Bosnia, and what permit, green-card or one-way fee applies. Rules and fees change by supplier.</li>
+        <li><strong>Deposit:</strong> find out whether it is a card pre-authorisation or cash, how much it is, and when it is released. Keep the receipt.</li>
+        <li><strong>Insurance:</strong> note what is included, the excess you would pay, and the price of any excess reduction. Read the exclusion list, not just the headline cover.</li>
+        <li><strong>Fuel and mileage:</strong> check the fuel policy (full-to-full or prepaid), the level you must return with, and whether there is a mileage limit.</li>
+        <li><strong>Pickup and return:</strong> confirm the exact location, opening hours, and the one-way fee if you are dropping the car somewhere else.</li>
+        <li><strong>Inspect and photograph:</strong> all four wheels, wheel arches, windscreen, roof, interior and existing damage while the agent is present. Keep the photos and the agent's confirmation on your phone.</li>
+        <li><strong>Equipment:</strong> confirm the car has a warning triangle, hi-vis vest and any local safety kit the rental is required to provide.</li>
+        <li><strong>Contacts:</strong> save the local supplier's phone number, the return address and the booking confirmation before you leave the office.</li>
+      </ul>
+
       <h2>The Corporate Car Rental Cartel: Exposing Hidden Penalties</h2>
       <p>Global leisure travelers frequently fall victim to predatory pricing tactics at airport terminal rental desks. High-volume multinational brands display cheap face rates, but lock $2,000 holds on credit cards and push non-optional local insurance premiums approaching $40/day. Seeking local alternatives defeats this monopoly.</p>
       
@@ -4859,7 +4909,49 @@ export const ARTICLES: Article[] = [
 
       <p>Quick answer: <strong>Saily wins</strong> for most travelers (best price + flexible plans), <strong>Airalo wins</strong> for short trips (cleanest app), and <strong>Holafly is the pick</strong> if you want unlimited data. All three are available through our partner links below — booking through them supports our travel research at no extra cost to you.</p>
 
-      <h2>Best Europe eSIMs at a Glance (2026)</h2>
+            <div class="bg-[#F8F7F2] border-2 border-[#E5E5E1] p-5 my-6">
+              <h3 class="text-sm font-mono font-bold uppercase text-[#B84200] tracking-wider mb-2">⚡ Quick 2026 Verdict: Which Europe eSIM to Pick</h3>
+              <div class="overflow-x-auto my-2 border border-[#E5E5E1]">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="bg-white border-b border-[#E5E5E1] text-[11px] font-mono uppercase tracking-wider text-gray-700">
+                      <th class="p-3">Provider</th>
+                      <th class="p-3">Best for</th>
+                      <th class="p-3">5GB / Key plan</th>
+                      <th class="p-3">Coverage</th>
+                      <th class="p-3">Check prices</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-[#E5E5E1] text-xs">
+                    <tr>
+                      <td class="p-3 font-bold"><a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Saily</a></td>
+                      <td class="p-3">Most Europe travelers</td>
+                      <td class="p-3 font-bold text-emerald-800">$14</td>
+                      <td class="p-3">30+ countries, local networks</td>
+                      <td class="p-3"><a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check Saily →</a></td>
+                    </tr>
+                    <tr>
+                      <td class="p-3 font-bold"><a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Airalo</a></td>
+                      <td class="p-3">Short trips / first eSIM user</td>
+                      <td class="p-3">$15</td>
+                      <td class="p-3">39 countries</td>
+                      <td class="p-3"><a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check Airalo →</a></td>
+                    </tr>
+                    <tr>
+                      <td class="p-3 font-bold"><a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Yesim</a></td>
+                      <td class="p-3">Unlimited / heavy video</td>
+                      <td class="p-3">$18</td>
+                      <td class="p-3">150+ countries</td>
+                      <td class="p-3"><a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check Yesim →</a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="text-[11px] text-gray-700 mt-2"><strong>Compare the plans:</strong> <a href="/saily-vs-airalo-esim-speed-performance-test" class="text-[#B84200] font-bold hover:underline">Saily vs Airalo speed test</a> — real latency and mid-travel benchmarks, not just the marketing page.</p>
+              <p class="text-[10px] text-gray-500 italic mt-1">Prices as of December 2026. Affiliate links — the price does not change.</p>
+            </div>
+
+            <h2>Best Europe eSIMs at a Glance (2026)</h2>
       <div class="overflow-x-auto my-4 border border-[#E5E5E1]">
         <table class="w-full text-left border-collapse">
           <thead>
@@ -4905,9 +4997,9 @@ export const ARTICLES: Article[] = [
       </div>
 
       <h2>Which eSIM Should You Pick?</h2>
-      <p><strong>Saily (best overall):</strong> Saily offers the best price-to-data ratio for Europe. Its 5GB plan at $14 works across 30+ countries with no roaming charges. Use code <strong>TECH</strong> for a discount. <a href="https://saily.tpk.lu/..." target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Get Saily eSIM →</a></p>
-      <p><strong>Airalo (best for short trips):</strong> Airalo's app is the cleanest and plans start at $4.50 for 1GB — perfect for weekend trips. Use code <strong>APAC15</strong>. <a href="https://airalo.tpk.lu/..." target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Get Airalo eSIM →</a></p>
-      <p><strong>Holafly (unlimited data):</strong> If you need unlimited data for 7+ days, Holafly is the only real option. Plans start at $19 for 5 days unlimited. <a href="https://holafly.tpk.lu/..." target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Get Holafly eSIM →</a></p>
+      <p><strong>Saily (best overall):</strong> Saily offers the best price-to-data ratio for Europe. Its 5GB plan at $14 works across 30+ countries with no roaming charges. Use code <strong>TECH</strong> for a discount. <a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Get Saily eSIM →</a></p>
+            <p><strong>Airalo (best for short trips):</strong> Airalo's app is the cleanest and plans start at $4.50 for 1GB — perfect for weekend trips. Use code <strong>APAC15</strong>. <a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Get Airalo eSIM →</a></p>
+            <p><strong>Holafly (unlimited data):</strong> If you need unlimited data for 7+ days, Holafly is the only real option. Plans start at $19 for 5 days unlimited. <a href="https://www.holafly.com" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Compare Holafly plans →</a></p>
 
       <h2>Europe eSIM Coverage by Country</h2>
       <p>Most Europe eSIMs cover the EU/EEA zone. Here's what to check:</p>
