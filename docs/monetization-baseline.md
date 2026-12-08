@@ -111,6 +111,29 @@ test, which is the correct comparison for that page.
 
 ## 9. Honest status
 
-- Tracking: implemented and built; real-click verification pending.
+- Tracking: implemented and built; real-click verification passed 2026-12-08, and a returning-visitor consent bug was found and fixed the same day (section 10).
 - Pages: Tier 1 and Tier 2 are built, canonical, in the sitemap, and internally linked.
 - Revenue: $0. This is a baseline, not a result.
+
+## 10. Weekly update — 2026-12-08
+
+**Window:** 2026-11-08 to 2026-12-05 (28 days, final data). GSC is unchanged from the baseline because the window has not rolled; GA4 is the new signal this week.
+
+**Site totals (GA4, 2026-11-01 to 2026-12-08):** 9 page views, 7 sessions. No `affiliate_click` events in reports yet.
+
+**Money pages:** all 10 still 0 affiliate clicks in the 28-day window. Bookings, commission and revenue are $0 because no affiliate network dashboard numbers have been supplied — these are zeros, not measured earnings.
+
+**What changed this week**
+
+1. Quick-verdict CTA blocks were added to `/localrent-georgia-tbilisi-car-rental-reviews-model` and `/renting-cars-montenegro-greece-georgia-safety` (previous run).
+2. Internal links: all 10 money pages have 3–25 related inbound links and 0 broken internal targets (audit script).
+3. **Consent fix (this run).** Returning visitors who had already accepted were still measured as "denied" by GA4: the saved choice was never re-applied on load, and the banner only appears when nothing is stored, so they never re-choose. Fixed in `src/App.tsx` (re-apply the saved choice with `gtag('consent','update')` on mount), built, committed `c2a7d82`, pushed and live-verified. A returning visitor with saved consent now sends `pscdl=noapi` (granted) instead of `pscdl=denied`.
+4. Affiliate click still fires with partner params after the fix: `en=affiliate_click`, `ep.partner=localrent`, `ep.link_url=https://localrent.tpk.lu/YI6tdTTl`, `ep.link_text=Zero-Deposit Cars →`.
+
+**Verification click (excluded from the dashboard):** one real click on the `/car-rental` ZERO-DEPOSIT CARS CTA on 2026-12-08, used to confirm the fix end to end. It is test traffic and is not counted in `Clicks_28d`.
+
+**GA4 reporting lag:** the Data API still shows no events for 2026-12-08 (only an earlier yesim page view), so the verification click and this week's sessions are not yet in reports. Re-check in 24–48 hours; if `affiliate_click` still does not appear, the problem is on the GA4 side (processing or a data filter), not the site.
+
+**This week's one decision:** `/best-esim-italy` — 150 impressions (most in the eSIM cluster) at position 45.7 with 0 clicks. Title/meta, intro answer and a price/deposit verdict table. Expected: impressions hold, CTR improves.
+
+**Next:** after the consent fix, the next 28-day window should show the first real affiliate clicks if any traffic clicks. If it stays zero, the constraint is traffic volume (9 page views in 38 days), not the offer.
