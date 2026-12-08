@@ -36,25 +36,45 @@ export const ARTICLES: Article[] = [
       <p>Below is the full breakdown of what each provider actually costs, how fast the data is in real use, and which one fits different kinds of trips — city breaks, long stays, train travel, and rural areas like Tuscany or the Amalfi coast.</p>
 
       <p>Quick answer: <strong>Saily wins</strong> for most travelers (best price + flexible plans), <strong>Airalo wins</strong> for short trips (cleanest app), and <strong>Holafly is the pick</strong> if you want unlimited data. All three are available through our partner links below — booking through them supports our travel research at no extra cost to you.</p>
-      <p><strong>What is the best eSIM for Italy in 2026?</strong> For most travelers, <strong>Saily</strong> is the best overall pick — its 5GB plan costs about $14 and works across Italy on TIM and Vodafone networks. <strong>Airalo</strong> is better for short trips (1–3 days) because its app is the simplest and plans start at $4.50 for 1GB. <strong>Holafly</strong> is the right choice if you need truly unlimited data for a longer stay (7+ days). All three activate in under 2 minutes before you land.</p>
-
-      <p>Planning an Italy trip and don't want to pay roaming fees or hunt for a SIM at the airport? An eSIM is the fastest way to get data the moment you land. You can set it up before you travel, activate it on arrival, and skip the queue at the airport shop entirely.</p>
-
-      <p><strong>The short answer:</strong> For most travelers to Italy in 2026, Saily is the best overall pick — its 5GB plan costs about $14 and works across the country. Airalo is better for short trips of a few days because its app is simple and its plans are easy to size. Holafly is the right choice if you need truly unlimited data for a longer stay.</p>
-
-      <p>Below is the full breakdown of what each provider actually costs, how fast the data is in real use, and which one fits different kinds of trips — city breaks, long stays, train travel, and rural areas like Tuscany or the Amalfi coast.</p>
-
-      <p>Quick answer: <strong>Saily wins</strong> for most travelers (best price + flexible plans), <strong>Airalo wins</strong> for short trips (cleanest app), and <strong>Holafly is the pick</strong> if you want unlimited data. All three are available through our partner links below — booking through them supports our travel research at no extra cost to you.</p>
-
       <p style="margin-bottom:0.5rem;"><strong>Related guides:</strong> <a href="/keep-home-number-active-abroad-otp-sms-guide" class="text-brand-orange hover:underline font-medium">Keep your home number active abroad (dual-SIM guide)</a> · <a href="/best-regional-esim-southeast-asia-saily-tour" class="text-brand-orange hover:underline font-medium">Cheap regional eSIMs for Southeast Asia & Europe</a> · <a href="/smart-jetsetter-booking-savings-compensation-playbook" class="text-brand-orange hover:underline font-medium">Smart Jetsetter's Booking Playbook (save 20% on stays)</a> · <a href="/best-esim-japan" class="text-brand-orange hover:underline font-medium">Best eSIM for Japan 2026</a></p>
 
-      <div class="bg-[#F8F7F2] border-2 border-[#E5E5E1] p-5 my-6">
-        <h3 class="text-sm font-mono font-bold uppercase text-[#B84200] tracking-wider mb-2">⚡ Quick 2026 Verdict: Which Italy eSIM to Pick</h3>
-        <ul class="text-xs space-y-2 text-gray-800">
-          <li><strong>Best Overall &amp; Speed:</strong> <a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Saily eSIM</a> (5GB for ~$14 with code <strong>TECH</strong>) — Connects to TIM and Vodafone nationwide, including the Amalfi Coast and train tunnels.</li>
-          <li><strong>Best for Light Trips:</strong> <a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Airalo "Moshi Moshi"</a> (3GB for ~$8.50 with code <strong>JETSET10</strong>) — The cleanest app and the easiest activation for a weekend break.</li>
-          <li><strong>Best for Heavy Video/Tethering:</strong> <a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Yesim Unlimited Italy</a> — Zero throttling on video calls, laptop hotspotting and streaming on high-speed trains.</li>
-        </ul>
+      <div style="background:#F8F7F2;border:2px solid #E5E5E1;padding:1.25rem 1.25rem 1rem;margin:1.5rem 0;border-radius:6px;">
+        <h3 style="margin:0 0 .5rem;font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B84200;">⚡ Best vs cheapest at a glance (2026)</h3>
+        <p style="margin:0 0 .75rem;font-size:13px;line-height:1.6;color:#1F2937;"><strong>Cheapest to start:</strong> Airalo "Moshi Moshi" at about $8.50 for 3GB. <strong>Best overall and fastest:</strong> Saily at about $14 for 5GB on TIM and Vodafone, including the Amalfi Coast and train tunnels.</p>
+        <div style="overflow-x:auto;margin:0 0 .85rem;">
+          <table style="width:100%;border-collapse:collapse;font-size:12px;">
+            <thead>
+              <tr style="background:#FFFFFF;border-bottom:2px solid #E5E5E1;text-align:left;text-transform:uppercase;letter-spacing:.06em;font-size:10px;color:#4B5563;">
+                <th style="padding:8px 6px;">What you want</th>
+                <th style="padding:8px 6px;">Pick</th>
+                <th style="padding:8px 6px;">Price and code</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">The cheapest entry plan (light trip)</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Airalo "Moshi Moshi"</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">about $8.50 for 3GB · code JETSET10</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">Best overall and speed (most trips)</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Saily eSIM</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">about $14 for 5GB · code TECH</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">Heavy video or tethering, no throttling</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Yesim Unlimited Italy</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">about $18 for 5GB · no code on this page</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Get Saily →</a>
+          <a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#111827;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Get Airalo 10% off →</a>
+          <a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#FFFFFF;color:#111827;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;border:1.5px solid #111827;">Check Yesim →</a>
+        </div>
+        <p style="margin:.75rem 0 0;font-size:11px;line-height:1.5;color:#4B5563;">Prices are per the full comparison table below, which is the authority. Yesim Unlimited is the no-throttle plan, and about $18.00 is its 5GB tier.</p>
       </div>
 
       <h2>Quick Verdict Table: Best Italy eSIM</h2>
@@ -4186,13 +4206,44 @@ export const ARTICLES: Article[] = [
       <h2>What Is the Best eSIM for USA Travel?</h2>
       <p><strong>The short answer:</strong> for most trips, <strong>Saily</strong> is the cheapest eSIM for USA travel because it runs on T-Mobile 5G — the network with the widest coverage across the whole country, including smaller cities and national parks where AT&T drops out. If you only need light data, <strong>Airalo</strong> has cheaper starter plans. If you want truly unlimited data with no throttling, <strong>Yesim</strong> is the one to pick.</p>
 
-      <p>Here is the decision in one line each:</p>
-      <ul>
-        <li><strong>Cheapest overall for USA travel:</strong> Saily — T-Mobile 5G, best rural and national park coverage</li>
-        <li><strong>Cheapest for small data needs (under 5GB):</strong> Airalo — lowest entry price, slower on big files</li>
-        <li><strong>Best unlimited data with no speed throttling:</strong> Yesim — unlimited on AT&T and T-Mobile</li>
-        <li><strong>Best if you are on AT&T and want to keep your home number:</strong> Saily or Yesim — both keep your number active for calls and texts</li>
-      </ul>
+      <div style="background:#F8F7F2;border:2px solid #E5E5E1;padding:1.25rem 1.25rem 1rem;margin:1.5rem 0;border-radius:6px;">
+        <h3 style="margin:0 0 .5rem;font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B84200;">⚡ Best vs cheapest at a glance (2026)</h3>
+        <p style="margin:0 0 .75rem;font-size:13px;line-height:1.6;color:#1F2937;"><strong>Cheapest for small data needs (under 5GB):</strong> Airalo — lowest entry price, slower on big files. <strong>Best overall and fastest (most trips):</strong> Saily — $22.95 for 10GB on T-Mobile 5G, 128 Mbps down.</p>
+        <div style="overflow-x:auto;margin:0 0 .85rem;">
+          <table style="width:100%;border-collapse:collapse;font-size:12px;">
+            <thead>
+              <tr style="background:#FFFFFF;border-bottom:2px solid #E5E5E1;text-align:left;text-transform:uppercase;letter-spacing:.06em;font-size:10px;color:#4B5563;">
+                <th style="padding:8px 6px;">What you want</th>
+                <th style="padding:8px 6px;">Pick</th>
+                <th style="padding:8px 6px;">Price and code</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">The cheapest entry plan (light data under 5GB)</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Airalo (Change)</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">lower entry price · code JETSET10 (10% off)</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">Best overall value and speed (most trips)</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Saily USA</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">$22.95 for 10GB · code TECH (15% off)</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">Best unlimited data, no throttling</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Yesim USA Unlimited</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">$38.00 unlimited (Unl.) · no code on this page</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Get Saily 15% off →</a>
+          <a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#111827;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Get Airalo 10% off →</a>
+          <a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#FFFFFF;color:#111827;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;border:1.5px solid #111827;">Check Yesim →</a>
+        </div>
+        <p style="margin:.75rem 0 0;font-size:11px;line-height:1.5;color:#4B5563;">Every price and code is already on this page. The full comparison table below is the authority. If you are on AT&amp;T and want to keep your home number, Saily or Yesim both keep it active for calls and texts.</p>
+      </div>
 
       <p>Jump straight to the <a href="#esim-usa-comparison">full comparison table</a>, or keep reading for the price breakdown, the coverage warnings, and the discount codes that are live right now.</p>
 
@@ -4944,47 +4995,44 @@ export const ARTICLES: Article[] = [
 
       <p>Quick answer: <strong>Saily wins</strong> for most travelers (best price + flexible plans), <strong>Airalo wins</strong> for short trips (cleanest app), and <strong>Holafly is the pick</strong> if you want unlimited data. All three are available through our partner links below — booking through them supports our travel research at no extra cost to you.</p>
 
-            <div class="bg-[#F8F7F2] border-2 border-[#E5E5E1] p-5 my-6">
-              <h3 class="text-sm font-mono font-bold uppercase text-[#B84200] tracking-wider mb-2">⚡ Quick 2026 Verdict: Which Europe eSIM to Pick</h3>
-              <div class="overflow-x-auto my-2 border border-[#E5E5E1]">
-                <table class="w-full text-left border-collapse">
-                  <thead>
-                    <tr class="bg-white border-b border-[#E5E5E1] text-[11px] font-mono uppercase tracking-wider text-gray-700">
-                      <th class="p-3">Provider</th>
-                      <th class="p-3">Best for</th>
-                      <th class="p-3">5GB / Key plan</th>
-                      <th class="p-3">Coverage</th>
-                      <th class="p-3">Check prices</th>
-                    </tr>
-                  </thead>
-                  <tbody class="divide-y divide-[#E5E5E1] text-xs">
-                    <tr>
-                      <td class="p-3 font-bold"><a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Saily</a></td>
-                      <td class="p-3">Most Europe travelers</td>
-                      <td class="p-3 font-bold text-emerald-800">$14</td>
-                      <td class="p-3">30+ countries, local networks</td>
-                      <td class="p-3"><a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check Saily →</a></td>
-                    </tr>
-                    <tr>
-                      <td class="p-3 font-bold"><a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Airalo</a></td>
-                      <td class="p-3">Short trips / first eSIM user</td>
-                      <td class="p-3">$15</td>
-                      <td class="p-3">39 countries</td>
-                      <td class="p-3"><a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check Airalo →</a></td>
-                    </tr>
-                    <tr>
-                      <td class="p-3 font-bold"><a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Yesim</a></td>
-                      <td class="p-3">Unlimited / heavy video</td>
-                      <td class="p-3">$18</td>
-                      <td class="p-3">150+ countries</td>
-                      <td class="p-3"><a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer" class="font-bold text-[#B84200] hover:underline">Check Yesim →</a></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p class="text-[11px] text-gray-700 mt-2"><strong>Compare the plans:</strong> <a href="/saily-vs-airalo-esim-speed-performance-test" class="text-[#B84200] font-bold hover:underline">Saily vs Airalo speed test</a> — real latency and mid-travel benchmarks, not just the marketing page.</p>
-              <p class="text-[10px] text-gray-500 italic mt-1">Prices as of December 2026. Affiliate links — the price does not change.</p>
-            </div>
+            <div style="background:#F8F7F2;border:2px solid #E5E5E1;padding:1.25rem 1.25rem 1rem;margin:1.5rem 0;border-radius:6px;">
+        <h3 style="margin:0 0 .5rem;font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B84200;">⚡ Best vs cheapest at a glance (2026)</h3>
+        <p style="margin:0 0 .75rem;font-size:13px;line-height:1.6;color:#1F2937;"><strong>Cheapest to start:</strong> Airalo at about $4.50 for 1GB. <strong>Best overall and fastest:</strong> Saily at about $14 for 5GB across 30+ countries.</p>
+        <div style="overflow-x:auto;margin:0 0 .85rem;">
+          <table style="width:100%;border-collapse:collapse;font-size:12px;">
+            <thead>
+              <tr style="background:#FFFFFF;border-bottom:2px solid #E5E5E1;text-align:left;text-transform:uppercase;letter-spacing:.06em;font-size:10px;color:#4B5563;">
+                <th style="padding:8px 6px;">What you want</th>
+                <th style="padding:8px 6px;">Pick</th>
+                <th style="padding:8px 6px;">Price and code</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">The cheapest entry plan (short trip)</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Airalo</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">from $4.50 for 1GB —</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">Best overall and value (most trips)</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Saily</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">about $14 for 5GB · code TECH (15% off)</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E5E1;">
+                <td style="padding:8px 6px;vertical-align:top;">Best for unlimited or heavy video</td>
+                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">Yesim</a></td>
+                <td style="padding:8px 6px;vertical-align:top;">about $18 for 5GB —</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <a href="https://saily.tpk.lu/9KzgxKRI" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Get Saily 15% off →</a>
+          <a href="https://airalo.tpk.lu/X5knsFOB" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#111827;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Get Airalo →</a>
+          <a href="https://yesim.tpk.lu/G4BRVuDa" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#FFFFFF;color:#111827;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;border:1.5px solid #111827;">Check Yesim →</a>
+        </div>
+        <p style="margin:.75rem 0 0;font-size:11px;line-height:1.5;color:#4B5563;">Prices are per the full comparison table below, which is the authority. Only Saily's TECH code is listed for Europe on this page.</p>
+      </div>
 
             <h2>Best Europe eSIMs at a Glance (2026)</h2>
       <div class="overflow-x-auto my-4 border border-[#E5E5E1]">
