@@ -115,6 +115,15 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
   <li><a href="/renting-cars-montenegro-greece-georgia-safety">Montenegro, Greece &amp; Georgia checklist</a> — what to check before you book.</li>
 </ul>
 
+<h2>Compare car rental deals</h2>
+<p>Compare the main brokers on total price, deposit hold, insurance and support. Check live availability before you book; offers change.</p>
+<ul>
+  <li><a href="https://localrent.tpk.lu/G4vT6NUE" target="_blank" rel="noopener noreferrer">Localrent</a> — local suppliers and low-deposit options.</li>
+  <li><a href="https://economybookings.tpk.lu/koWZfRVI" target="_blank" rel="noopener noreferrer">EconomyBookings</a> — broker comparison and deposit protection.</li>
+  <li><a href="/discovercars-vs-localrent-vs-economybookings">Our comparison: DiscoverCars vs Localrent vs EconomyBookings</a> — read the full breakdown before you book.</li>
+</ul>
+<p>Some links are affiliate links; they do not change the price you pay.</p>
+
 <h2>How we choose</h2>
 <p>We compare deposit terms, insurance and excess, vehicle accuracy, one-way and cross-border fees, total cost and support. We note where a "no deposit" offer still requires a cash or local guarantee. Some links are affiliate links; they do not change the price you pay. Confirm the current terms with the supplier before you book. Updated December 2026.</p>`,
   },

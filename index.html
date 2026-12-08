@@ -84,6 +84,32 @@
       });
     </script>
 
+    <!-- Affiliate click tracking: sends an affiliate_click event to GA4 -->
+    <script>
+      document.addEventListener('click', function (event) {
+        var link = event.target.closest && event.target.closest('a[href*="tpk.lu"]');
+        if (!link) return;
+        var href = link.href || '';
+        var partner = 'other';
+        if (href.indexOf('localrent') > -1) partner = 'localrent';
+        else if (href.indexOf('saily') > -1) partner = 'saily';
+        else if (href.indexOf('airalo') > -1) partner = 'airalo';
+        else if (href.indexOf('yesim') > -1) partner = 'yesim';
+        else if (href.indexOf('economybookings') > -1) partner = 'economybookings';
+        else if (href.indexOf('airhelp') > -1) partner = 'airhelp';
+        else if (href.indexOf('compensair') > -1) partner = 'compensair';
+        else if (href.indexOf('qeeq') > -1) partner = 'qeeq';
+        if (typeof gtag === 'function') {
+          gtag('event', 'affiliate_click', {
+            link_url: href,
+            partner: partner,
+            page_path: window.location.pathname,
+            page_location: window.location.href
+          });
+        }
+      });
+    </script>
+
     <!-- Deferred GA4 loader: fetch+execute the gtag library only after the window load event so it
          never competes with first paint, LCP or main-thread work (Core Web Vitals). -->
     <script>
