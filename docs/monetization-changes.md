@@ -4,6 +4,68 @@ One entry per money-page change. Each entry records the baseline, the single
 change, what was deliberately left alone, how it was verified, and how to
 judge it. Entries are added when the change goes live, not when it is planned.
 
+## 2026-12-09 — Top-10 review: title/meta refresh on 3 pages (no body change)
+
+**Pages:** `/best-esim-japan`, `/best-esim-usa`, `/localrent-cars-review-no-credit-card-deposits`
+**Baseline:** GSC `sc-domain:bookmethat.com`, 28 days 2026-11-09 → 2026-12-06, both hosts aggregated by path (97 pages, 3 clicks / 5,522 impressions / 0.054% CTR).
+**Status:** live (commit `706132b`)
+
+### Why this card
+
+This is the biweekly top-10 review card, not another single-page upgrade. The ten highest-impression pages carry **4,039 of the site's 5,522 impressions** and **1 click**; 94 of 97 pages got zero clicks. The full review (table, per-page verdicts, what was deliberately not changed, judge criteria) is `docs/top10-review-2026-12-09.md`.
+
+The review found three meta defects. The other seven top-10 pages were reviewed and deliberately left alone: their meta is correctly sized and their problem is the body or the ranking, so another tag change would be a guess.
+
+| # | Page | Impr | Clicks | Pos. | Finding | Action |
+|---:|---|---:|---:|---:|---|---|
+| 1 | `/best-esim-japan` | 1,545 | 1 | 38.9 | Title 49 (generic), description 103; page's actual angle (Pocket Wi-Fi vs eSIM on the Shinkansen) was in neither tag | Fixed: 49 → 53, 103 → 146 |
+| 2 | `/luggage-storage-radical-storage-guide` | 867 | 0 | 25.9 | Meta answer-first and 53/110; page 3, body/links are the lever | No change — flagged for next upgrade card |
+| 3 | `/localrent-cars-review-no-credit-card-deposits` | 253 | 0 | 21.0 | Description was 162 chars, truncated at ~155 | Fixed: 162 → 144 |
+| 4 | `/localrent-georgia-tbilisi-car-rental-reviews-model` | 240 | 0 | 20.9 | Meta 60/136 complete and correctly sized | No change |
+| 5 | `/world-nomads-adventure-travel-insurance-unbiased-review` | 224 | 0 | 36.8 | Meta 72/152 complete; 950 words | No change |
+| 6 | `/step-by-step-esim-installation-manual` | 218 | 0 | 66.3 | Page 7 — ranking problem, tag is fine | No change |
+| 7 | `/qeeq-car-rental-price-drop-protection-secrets` | 188 | 0 | 31.7 | Meta 71/148 complete; 958 words | No change |
+| 8 | `/best-regional-esim-southeast-asia-saily-tour` | 183 | 0 | 16.0 | Page 2 with zero clicks — the most anomalous page; meta 75/154 complete | No change — flagged for next upgrade card |
+| 9 | `/best-esim-italy` | 170 | 0 | 46.6 | Meta 73/155 at the limits and complete | No change |
+| 10 | `/best-esim-usa` | 151 | 0 | 43.1 | Title 45, description 108; both short of the T-Mobile vs AT&T testing angle | Fixed: 45 → 53, 108 → 133 |
+
+### The change (five strings, title/description only)
+
+- `/best-esim-japan` title: `Best eSIM for Japan 2026: Tested on Bullet Trains` → `Best eSIM for Japan 2026: Pocket Wi-Fi vs eSIM Tested`
+- `/best-esim-japan` description: `We tested Saily, Airalo & Ubigi on Shinkansen and Tokyo Metro. Compare 5G speeds and plans from $13.50.` → `Tested Saily, Airalo and Ubigi on the Shinkansen and Tokyo Metro. Compare 5G speeds, plan prices from $13.50, and which option beats pocket Wi-Fi.`
+- `/best-esim-usa` title: `Cheapest USA eSIM 2026: Saily, Airalo & Yesim` → `Best USA eSIM 2026: T-Mobile vs AT&T Coverage, Tested`
+- `/best-esim-usa` description: `Cheap flat-rate USA eSIM plans from $22.95, tested on T-Mobile and AT&T 5G. Compare Saily, Airalo and Yesim.` → `We tested Saily, Airalo and Yesim on T-Mobile and AT&T 5G. Compare flat rates from $22.95, coverage and unlimited plans for US trips.`
+- `/localrent-cars-review-no-credit-card-deposits` description: `Verified Localrent review: Rent local supplier cars in Montenegro, Georgia, Greece & UAE without credit cards or €2,000 holds. Real contract and pickup breakdown.` → `Verified Localrent review: rent in Montenegro, Georgia, Greece and UAE without credit cards or €2,000 holds. Real contract and pickup breakdown.`
+
+Only the Japan and USA titles were rewritten; the Localrent fix is the description only. No body, FAQ, internal link, schema, sitemap or route change. The two flagged pages (`luggage-storage`, `best-regional-esim-southeast-asia`) are deliberately out of this change so the next body upgrade can be judged on its own.
+
+### What was deliberately not changed
+
+- Any page whose meta is already correctly sized — changing a good tag to test a hypothesis destroys attribution.
+- All body content, including the verdict blocks and CTAs added on 2026-12-08/09.
+- No new prices, claims or affiliate links.
+
+### Verification
+
+- `npm run build`: passes — 1,700 modules, 82 static HTML pages, sitemap 74 URLs.
+- Built `dist/<page>/index.html` for all three: new title 3× (the `<title>`, `og:title`, `twitter:title` tags), new description 3× (meta, `og:description`, `twitter:description`), old strings 0×, canonical 1, single `<h1>`, all three URLs still in `sitemap.xml`.
+- Live after deploy: all three HTTP 200; served HTML carries the new tags and none of the old ones; canonical 1, single H1 on each. Checked with `scripts/top10_verify_live.py`.
+- Dashboard (`docs/monetization-dashboard.csv`) overlapping rows refreshed to the same window: Japan 1,594 → 1,545, Georgia 253 → 240, USA 140 → 151, Italy 150 → 170 (last-updated 2026-12-09). The `Action` column keeps the original baseline text as history.
+
+### How to judge it
+
+Do not read this as a CTR win. The top 10 is 1 click in 4,039 impressions; one click moves the rate about 0.02 points. Compare the next complete 28-day window from **2026-12-22**:
+
+1. GSC clicks and CTR on the three pages, against this window (2026-11-09 → 2026-12-06) as baseline.
+2. GSC impressions on the same pages — if impressions fall, the page lost a query and the tag is not the cause.
+3. For `luggage-storage` and `best-regional-esim-southeast-asia`, start the body-level upgrade (answer-first block + CTAs) and judge on the same window, without touching their meta at the same time.
+
+If clicks rise while impressions hold, the tag was the constraint. If impressions fall, look at query coverage. If a full window passes with impressions held and clicks still at zero, the meta was never the limit and the next lever is the body block on that page.
+
+### Rollback
+
+`git revert 706132b` — six strings in one data file, no route, schema or sitemap dependency. The pre-change text is preserved in this entry and in `docs/top10-review-2026-12-09.md`.
+
 ## 2026-12-09 — `/localrent-cars-review-no-credit-card-deposits`: eSIM-pattern verdict block + CTAs
 
 **Page:** `/localrent-cars-review-no-credit-card-deposits` — "Localrent Cars Review: How to Lock Low-Deposit and No-Credit-Card Rental Deals"
