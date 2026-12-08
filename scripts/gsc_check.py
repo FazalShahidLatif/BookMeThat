@@ -11,6 +11,7 @@ Usage:
   python3 scripts/gsc_check.py pages
 """
 import json
+import re
 import sys
 import urllib.parse
 from datetime import date, timedelta
@@ -96,15 +97,24 @@ def main():
     if command == "pages":
         end = date.today() - timedelta(days=3)
         start = end - timedelta(days=27)
+
+        # The property is sc-domain:bookmethat.com, which returns BOTH hosts.
+        # An exact page filter on the non-www URL silently drops the www rows
+        # for the same page (they carry the majority of impressions for at
+        # least one page). So match the path with an optional www host and
+        # aggregate the two rows into one, instead of filtering on one host.
         for page in MONEY_PAGES:
+            path = urllib.parse.urlparse(page).path
+            regex = r"^https://(www\.)?bookmethat\.com" + re.escape(path) + r"$"
             body = {
                 "startDate": start.isoformat(),
                 "endDate": end.isoformat(),
                 "dimensions": ["page"],
                 "dimensionFilterGroups": [
-                    {"filters": [{"dimension": "page", "operator": "equals", "expression": page}]}
+                    {"filters": [{"dimension": "page", "operator": "includingRegex",
+                                 "expression": regex}]}
                 ],
-                "rowLimit": 10,
+                "rowLimit": 50,
             }
             status, payload = api(
                 s,
@@ -119,14 +129,18 @@ def main():
             if not rows:
                 print(page, "no data")
                 continue
-            for row in rows:
-                print(
-                    page,
-                    "clicks", row.get("clicks"),
-                    "impr", row.get("impressions"),
-                    "ctr", round(row.get("ctr", 0) * 100, 2),
-                    "pos", round(row.get("position", 0), 1),
-                )
+
+            # Aggregate across hosts, weighted by impressions for position.
+            clicks = sum(r.get("clicks", 0) for r in rows)
+            impr = sum(r.get("impressions", 0) for r in rows)
+            wpos = sum(r.get("position", 0) * r.get("impressions", 0) for r in rows)
+            pos = round(wpos / impr, 1) if impr else 0.0
+            hosts = ", ".join(sorted({r["keys"][0] for r in rows}))
+            print(f"{path} clicks {clicks} impr {impr} ctr "
+                  f"{round(clicks / impr * 100, 2) if impr else 0.0} pos {pos} | {hosts}")
+            for r in rows:
+                print(f"    {r['keys'][0]} clicks {r.get('clicks', 0)} "
+                      f"impr {r.get('impressions', 0)} pos {round(r.get('position', 0), 1)}")
 
 
 if __name__ == "__main__":
