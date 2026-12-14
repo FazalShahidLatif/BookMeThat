@@ -73,7 +73,42 @@ Report-level confirmation needs one recheck after GA4 processing catches up
 `analytics_storage: denied`; the event only reaches GA4 after a visitor accepts
 analytics, so organic clicks are the real test.
 
-## 4. What is not claimed
+## 4. Recheck after processing lag (2026-12-15, ~40 min after the test click)
+
+Queried GA4 property `514028007` with the service account
+(`bookmethat@bookmethat-513700.iam.gserviceaccount.com`, Analytics Data API,
+`runReport` + `runRealtimeReport`), 2026-12-15..2026-12-16, `eventName=
+affiliate_click`, broken down by `pagePath`:
+
+- **affiliate_click rows: 0** in the task window.
+- Control — **all events** in the same window: **0 rows** (no `page_view`
+  either). The whole 2026-12-15/16 range is not processed yet, so the 0 is
+  recency lag, not a missing affiliate event.
+- 90-day control (2026-11-15..2026-12-16): **0 affiliate_click** across every
+  date. The property does receive data (187 `page_view`, 135 `session_start`,
+  127 `first_visit`, 99 `scroll`, 63 `user_engagement`, 28 `click` in 90 days);
+  the only days with events in the last 20 are 2026-12-01, 2026-12-08 and
+  2026-12-12, so volume is roughly 1 session/day at best.
+- Live re-test on the deployed `/airalo-esim-review`: clicking the `/go/airalo`
+  tunnel produced the gtag queue entry
+  `['event','affiliate_click',{partner:'airalo', partner_name:'Airalo eSIM',
+  link_url:'https://airalo.tpk.lu/X5knsFOB', link_domain:'airalo.tpk.lu',
+  link_text:'Get Airalo eSIM (Code APAC15) →', page_path:'/airalo-esim-review',
+  page_location:'https://bookmethat.com/airalo-esim-review'}]`. Tracker is
+  firing with correct parameters; no code defect found.
+- Measurement ID: `G-W3YTBFV1LS` present in `index.html` and the built pages.
+- Data filters: could not be read through the Admin API with the available
+  credentials (`dataFilters` returned 404 to the read-only token; the
+  admin-scope token mint returned no access token). Not treated as the cause —
+  the property reports other events normally, and a filter excluding only
+  `affiliate_click` is not supported by any change made to this site.
+
+Conclusion: the click event fires and leaves the browser with correct
+parameters; GA4 standard reports have not caught up with 2026-12-15 yet. The
+acceptance is "tracker verified, report pending" — recheck on 2026-12-17 when
+the day's data is expected to be processed. No tracker code was changed.
+
+## 5. What is not claimed
 
 - No GA4 report line showing `affiliate_click` yet — that is the one open item,
   tracked in the follow-up recheck task.
