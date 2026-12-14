@@ -29,7 +29,7 @@ The page does give an answer — the At a Glance card names Saily as the top pic
 - `npm run build`: passes — 82 static HTML pages, sitemap 74 indexable URLs (75 `<loc>` entries).
 - Built `dist/best-esim-japan/index.html`: exact label "Get Saily 15% off — $13.50 for 5GB" ×1, note ×1, Saily `tpk.lu` links ×6, quiz link ×0, canonical `https://bookmethat.com/best-esim-japan`, 1 H1, meta title unchanged.
 - `/best-esim-usa` rebuilt: quiz link still present, no new CTA (fallback intact).
-- Live after deploy: HTTP 200; the exact CTA label and note appear once each; quiz link ×0; canonical 1; single H1.
+- Live: deployed to project `book-me-that` (deployment `8j19d91fm`) so `https://bookmethat.com` serves the change; HTTP 200, CTA label ×1, quiz link ×0, canonical 1, single H1.
 
 ### How to judge it
 
