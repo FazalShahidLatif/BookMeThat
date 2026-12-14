@@ -5322,7 +5322,7 @@ export const ARTICLES: Article[] = [
       <p><strong>Yes, if:</strong> You're traveling for 1-5 days, want the simplest setup, and don't mind paying slightly more per GB. Airalo is the most beginner-friendly eSIM provider.</p>
       <p><strong>No, if:</strong> You're traveling for 7+ days, want the cheapest per-GB price, or need unlimited data. In those cases, Saily or Holafly are better.</p>
 
-      <p>👉 <a href="https://airalo.tpk.lu/..." target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Get Airalo eSIM (Code APAC15) →</a></p>
+      <p>👉 <a href="/go/airalo" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Get Airalo eSIM (Code APAC15) →</a></p>
 
       <p><strong>Related guides:</strong> <a href="/best-esim-europe" class="text-brand-orange hover:underline font-medium">Best eSIM for Europe 2026</a> · <a href="/best-esim-usa" class="text-brand-orange hover:underline font-medium">Best eSIM for USA 2026</a> · <a href="/best-esim-japan" class="text-brand-orange hover:underline font-medium">Best eSIM for Japan 2026</a></p>
     
@@ -5507,7 +5507,7 @@ export const ARTICLES: Article[] = [
       <p><strong>Yes, if:</strong> You're a digital nomad or long-term traveler who needs data across multiple countries. Nomad's multi-country plans and competitive pricing make it ideal for extended travel.</p>
       <p><strong>No, if:</strong> You're taking a short 1-3 day trip (Airalo is simpler) or need unlimited data (Holafly is better).</p>
 
-      <p>👉 <a href="https://nomad.tpk.lu/..." target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Get Nomad eSIM →</a></p>
+      <p>👉 <a href="https://nomad.com" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Get Nomad eSIM →</a></p>
 
       <p><strong>Related guides:</strong> <a href="/best-esim-europe" class="text-brand-orange hover:underline font-medium">Best eSIM for Europe 2026</a> · <a href="/airalo-esim-review" class="text-brand-orange hover:underline font-medium">Airalo eSIM Review 2026</a> · <a href="/best-regional-esim-southeast-asia-saily-tour" class="text-brand-orange hover:underline font-medium">Regional eSIMs for Southeast Asia</a></p>
     
