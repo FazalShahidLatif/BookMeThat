@@ -1,3 +1,48 @@
+## 2026-12-15 — /best-esim-japan: page-specific primary CTA on the At a Glance card
+
+**Page:** `/best-esim-japan` — "Best eSIM for Japan 2026: Pocket Wi-Fi vs. eSIM Tested on Shinkansen & Tokyo Metro"
+**Canonical (verified live):** `https://bookmethat.com/best-esim-japan`
+**Status:** live (commit `7a7114f`)
+
+### Why this page
+
+28-day GSC (`sc-domain:bookmethat.com`, both hosts): **1,209 impressions, 1 click, position 30.2** — the highest-impression money page and the only money page with a click. The single click came from `esim japan` at position 24.8, a page-3 position. Title and meta are already specific and numbers-led (fixed 2026-12-09: 53/146), so this is not a snippet problem.
+
+The page does give an answer — the At a Glance card names Saily as the top pick and prices it ($13.50 for 5GB, code TECH) — but its only button was the generic "Find your match in 60s" quiz. A reader who already got the answer had no next step that matches the page. This is the one money page where a button-level offer, not a title, was the missing piece.
+
+### The change (one CTA, one purpose)
+
+- Added `primaryCta` to the `best-esim-japan` article: label "Get Saily 15% off — $13.50 for 5GB", href `https://saily.tpk.lu/9KzgxKRI`, note "Top pick on this page. Code TECH. Compare Airalo for the cheapest 3GB trip."
+- `src/types.ts`: new optional `primaryCta` field on `Article`.
+- `scripts/generate-static-pages.ts`: the At a Glance card renders `primaryCta` when present, otherwise the existing quiz button. Fallback unchanged, so no other page moves.
+- `src/components/SiloGuides.tsx`: SPA card uses the same rule (affiliate link with `nofollow sponsored` when present, else quiz button).
+- The offer is the one already on the page — the body's best-vs-cheapest block and the comparison table already link Saily with code TECH — so this adds a button to an existing offer, not a new promise, price or campaign.
+
+### What was deliberately not changed
+
+- Title, meta description, H1, canonical, sitemap, schema, body copy, FAQ and all other CTAs.
+- Any other page: the fallback still shows the quiz button, so `/best-esim-usa` and the rest are unchanged (verified: `/best-esim-usa` still carries the quiz link; only `/best-esim-japan` gained a CTA).
+- No new prices, percentages or affiliate campaigns.
+
+### Verification
+
+- `npm run build`: passes — 82 static HTML pages, sitemap 74 indexable URLs (75 `<loc>` entries).
+- Built `dist/best-esim-japan/index.html`: exact label "Get Saily 15% off — $13.50 for 5GB" ×1, note ×1, Saily `tpk.lu` links ×6, quiz link ×0, canonical `https://bookmethat.com/best-esim-japan`, 1 H1, meta title unchanged.
+- `/best-esim-usa` rebuilt: quiz link still present, no new CTA (fallback intact).
+- Live after deploy: HTTP 200; the exact CTA label and note appear once each; quiz link ×0; canonical 1; single H1.
+
+### How to judge it
+
+Do not judge in 48 hours. Compare the next complete 28-day window from **2026-12-22** on:
+
+1. GA4 `affiliate_click` with `page_path=/best-esim-japan` (partner `saily`). The body already had 6 Saily links, so this measures the card's share, not whether Saily converts.
+2. GSC clicks/CTR/position on `/best-esim-japan` against this baseline (1,209 / 1 / 30.2, window 2026-11-15 → 2026-12-12).
+3. If clicks stay 0 while impressions hold, the CTA is not the constraint — the next lever is the page-3 head terms (`esim japan`, `japan esim`), i.e. ranking content, not another button.
+
+### Rollback
+
+`git revert 7a7114f` — one optional data field plus two template branches. No route, schema, sitemap or other page depends on it; the pre-change behaviour is the quiz button, which is what both templates render as fallback.
+
 # Monetisation change log — one entry per change
 
 One entry per money-page change. Each entry records the baseline, the single
