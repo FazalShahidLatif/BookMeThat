@@ -137,3 +137,99 @@ test, which is the correct comparison for that page.
 **This week's one decision:** `/best-esim-italy` — 150 impressions (most in the eSIM cluster) at position 45.7 with 0 clicks. Title/meta, intro answer and a price/deposit verdict table. Expected: impressions hold, CTR improves.
 
 **Next:** after the consent fix, the next 28-day window should show the first real affiliate clicks if any traffic clicks. If it stays zero, the constraint is traffic volume (9 page views in 38 days), not the offer.
+
+---
+
+## 11. Weekly update — 2026-12-15
+
+**Window:** 2026-11-15 to 2026-12-12 (28 days, final data; GSC lags 2–3 days).
+All 12 dashboard rows now carry a read — the two `/flights` pages were "not pulled"
+before this run.
+
+**Site totals across the 12 money pages** (GSC `sc-domain:bookmethat.com`, both
+hosts aggregated by path):
+
+| Measure | Value |
+|---|---|
+| Impressions | 2,629 |
+| Clicks | 1 |
+| CTR | 0.038% |
+| Weighted position | 32.5 |
+| Pages with zero clicks | 11 of 12 |
+
+Not comparable with the 2026-12-09 note (top-10 pages, 4,039 impressions,
+different page set and a different window). This row set is the 12 dashboard
+pages only.
+
+**Per page (GSC impressions / clicks / position):**
+
+| Page | Impr | Clicks | Pos |
+|---|---:|---:|---:|
+| `/best-esim-japan` | 1,209 | 1 | 30.2 |
+| `/localrent-cars-review-no-credit-card-deposits` | 276 | 0 | 19.2 |
+| `/best-esim-italy` | 224 | 0 | 45.1 |
+| `/best-esim-usa` | 209 | 0 | 44.4 |
+| `/flight-delay-cancellation-refund-chargeback-guide` | 191 | 0 | 43.6 |
+| `/best-esim-europe` | 148 | 0 | 42.7 |
+| `/localrent-georgia-tbilisi-car-rental-reviews-model` | 173 | 0 | 26.2 |
+| `/discovercars-vs-localrent-vs-economybookings` | 72 | 0 | 13.4 |
+| `/localrent-car-hire-secrets-balkans-georgia` | 56 | 0 | 39.9 |
+| `/car-rental` | 24 | 0 | 15.2 |
+| `/flights` | 34 | 0 | 28.8 |
+| `/renting-cars-montenegro-greece-georgia-safety` | 13 | 0 | 34.7 |
+
+Direction vs the previous read: `/best-esim-japan` 1,545→1,209 impressions but
+position 40.1→30.2 (the one click held). The eSIM cluster gained impressions
+(europe 80→148, italy 170→224, usa 151→209) while positions slipped 25.2→42.7,
+45.7→45.1, 42.2→44.4. `/localrent-georgia...` fell 253→173 impressions.
+
+**GA4 (property 514028007, host filter `bookmethat.com`):**
+
+- 2026-11-17 → 2026-12-14: 6 sessions, 5 users, 7 page views.
+- 2026-11-01 → 2026-12-14: 8 sessions, 7 users, 10 page views.
+- `affiliate_click` events: **0**, on every `page_path` and every `partner`, in
+  both windows.
+
+**Bookings / commission / revenue:** 0 in the dashboard. No affiliate network
+dashboard numbers have been supplied (Travelpayouts, Localrent, Airalo, AirHelp
+etc. merchant dashboards). These are zeros, not measured earnings; they move
+only when network numbers are pasted in.
+
+**What the read says — data only.** The three-case diagnosis is on the review
+card; this is the evidence it starts from:
+
+- *Impressions, no clicks:* 11 of 12 pages. The cluster sits at position 13–45
+  with a single click on 2,629 impressions. That is the plan's first case
+  (title/meta/CTR or ranking), not an offer problem.
+- *Clicks, no bookings:* 1 click sitewide, on `/best-esim-japan`. There is no
+  bookings data to compare it with, so this case cannot be judged yet.
+- *Neither:* does not apply to any row — every page has impressions except the
+  two `/flights` pages at 34 and 191, which are visible and simply low-volume.
+
+**Tracking integrity — two things to settle before the next read**
+
+1. `affiliate_click` is 0, yet the 2026-12-08 verification click was confirmed
+   at the network level (`en=affiliate_click`, `ep.partner=localrent`). Either
+   the event is not reaching GA4 reports, or the visitor had analytics denied.
+   The site starts with `analytics_storage: 'denied'` (`index.html:75`,
+   `src/App.tsx:3110`) and grants only after the banner is accepted, so a zero
+   can mean "not measured" as easily as "no clicks". `Clicks_28d = 0` must be
+   read as *not recorded*, not *proven zero*, until a consent-accepting test
+   click shows up in a report.
+2. The OAuth token at `C:/Users/accts/AppData/Local/hermes/google_token.json`
+   now fails refresh with `invalid_grant`, so `scripts/google_report.py` and
+   `scripts/ga4_affiliate_check.py` cannot run. This read used the BookMeThat
+   service account (`scripts/bmt_ga4_dashboard.py`, works). Re-authorizing the
+   OAuth token would restore the two older scripts; the service-account path is
+   the reliable one and is what the dashboard update uses.
+
+**Also noted:** GSC's sitemap report still shows 75 submitted / 0 indexed. The
+pages are ranking at positions 13–45, so that figure is the sitemap-report
+count, not the real index state. Flagged, not acted on.
+
+**Decision this week:** none. One click on 2,629 impressions does not justify a
+page change. The next action belongs to the review card (diagnosis) and the
+one-money-page card (single CTA/offer fix).
+
+**Next:** re-pull on the 2026-12-22 window, which is the first full window
+after the 2026-12-09 `/flights` and eSIM/CTA changes.

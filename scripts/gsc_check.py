@@ -35,6 +35,8 @@ MONEY_PAGES = [
     "https://bookmethat.com/best-esim-europe",
     "https://bookmethat.com/best-esim-usa",
     "https://bookmethat.com/best-esim-italy",
+    "https://bookmethat.com/flights",
+    "https://bookmethat.com/flight-delay-cancellation-refund-chargeback-guide",
 ]
 
 
