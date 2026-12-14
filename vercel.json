@@ -366,6 +366,66 @@
       "source": "/vendor/blue-ocean-hub/",
       "destination": "/",
       "statusCode": 410
+    },
+    {
+      "source": "/abroad-in-japan-esim",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/airalo-esim-for-japan",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/airalo-japan-esim",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-esim-for-japan",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-esim-for-japan-reddit",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-esim-japan-easy",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/esim-for-japan-travel",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/esims-for-japan",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/holafly-esim-japan",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/klook-esim-for-japan",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/saily-esim-japan",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/saily-esim-for-japan-easy",
+      "destination": "/best-esim-japan",
+      "statusCode": 301
     }
   ],
   "rewrites": [

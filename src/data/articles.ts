@@ -533,7 +533,7 @@ export const ARTICLES: Article[] = [
       <p>Speed tests measure the connection at a moment in time. They do not capture video buffering, latency for calls, or how the network behaves when busy. Treat the results as a snapshot, not a promise. For most travelers, what matters is reliable data for maps, messaging, and browsing, which a well-configured travel eSIM provides even when peak speed varies by location and time of day.</p><div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
-<li><a href="/drimsim-vs-airalo-saily-esim-roaming">The Universal Travel SIM: Why Drimsim Pay-As-You-Go Changes the Connectivity Game</a></li><li><a href="/airalo-esim-for-japan">Airalo ESIM for Japan: Price, Speed &amp; Coverage Review (2026)</a></li><li><a href="/best-esim-europe">Best eSIM for Europe 2026: Compare Saily, Airalo &amp; Holafly (From $4.50)</a></li>
+<li><a href="/drimsim-vs-airalo-saily-esim-roaming">The Universal Travel SIM: Why Drimsim Pay-As-You-Go Changes the Connectivity Game</a></li><li><a href="/best-esim-japan">Best eSIM for Japan 2026</a></li><li><a href="/best-esim-europe">Best eSIM for Europe 2026: Compare Saily, Airalo &amp; Holafly (From $4.50)</a></li>
 </ul>
 </div>
 `
@@ -734,7 +734,7 @@ export const ARTICLES: Article[] = [
 <div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
-<li><a href="/abroad-in-japan-esim">ESIM for Abroad in Japan: Traveler\</a></li><li><a href="/airalo-esim-for-japan">Airalo ESIM for Japan: Price, Speed &amp; Coverage Review (2026)</a></li><li><a href="/airalo-esim-review">Airalo eSIM Review 2026: Is It Worth It? (Honest Test)</a></li>
+<li><a href="/best-esim-japan">Best eSIM for Japan 2026</a></li><li><a href="/best-esim-japan">Best eSIM for Japan 2026</a></li><li><a href="/airalo-esim-review">Airalo eSIM Review 2026: Is It Worth It? (Honest Test)</a></li>
 </ul>
 </div>
 `
@@ -831,7 +831,7 @@ export const ARTICLES: Article[] = [
       <p>Before you travel, confirm your phone is unlocked and eSIM-compatible, install the travel eSIM on Wi-Fi, set it as the data line, and turn off data on your home line. Keep your home number active for calls and messages. Test that the travel line works if possible, and store the provider's support details in case you need help.</p><div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
-<li><a href="/abroad-in-japan-esim">ESIM for Abroad in Japan: Traveler\</a></li><li><a href="/airalo-esim-for-japan">Airalo ESIM for Japan: Price, Speed &amp; Coverage Review (2026)</a></li><li><a href="/airalo-esim-review">Airalo eSIM Review 2026: Is It Worth It? (Honest Test)</a></li>
+<li><a href="/best-esim-japan">Best eSIM for Japan 2026</a></li><li><a href="/best-esim-japan">Best eSIM for Japan 2026</a></li><li><a href="/airalo-esim-review">Airalo eSIM Review 2026: Is It Worth It? (Honest Test)</a></li>
 </ul>
 </div>
 `
@@ -2427,7 +2427,7 @@ export const ARTICLES: Article[] = [
       <p>If you are visiting two or more countries, a regional plan that lists every stop is usually the simplest good-value choice. If you are in one country, compare a local or single-country plan. Either way, check the country list, size the data to your use, install before you fly, and confirm connectivity after each border.</p><div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
-<li><a href="/best-regional-esim-southeast-asia-saily-tour">How to Find the Best Regional eSIM for Southeast Asia Roaming (Tested in Singapore, Thailand, Bali)</a></li><li><a href="/best-esim-europe">Best eSIM for Europe 2026: Compare Saily, Airalo &amp; Holafly (From $4.50)</a></li><li><a href="/abroad-in-japan-esim">ESIM for Abroad in Japan: Traveler\</a></li>
+<li><a href="/best-regional-esim-southeast-asia-saily-tour">How to Find the Best Regional eSIM for Southeast Asia Roaming (Tested in Singapore, Thailand, Bali)</a></li><li><a href="/best-esim-europe">Best eSIM for Europe 2026: Compare Saily, Airalo &amp; Holafly (From $4.50)</a></li><li><a href="/best-esim-japan">Best eSIM for Japan 2026</a></li>
 </ul>
 </div>
 `
@@ -4181,11 +4181,46 @@ export const ARTICLES: Article[] = [
       <p>Japan is well covered by mobile networks, so the main choice is how much data you need and how long you stay. For a short city trip, a modest data plan is often enough if you use Wi-Fi for larger tasks. For longer stays or heavy use, choose a larger plan or a longer validity. Check that the plan covers Japan and matches your trip length.</p>
       <h2>Practical Tips for the Trip</h2>
       <p>Install the eSIM before you travel and set it as your data line, keeping your home line available for calls and messages where needed. Use Wi-Fi for large downloads, and keep an offline map ready. If you cross between islands or regions, coverage is generally good, but check your plan for any roaming details.</p>
+      <h2>Provider Details, Plan Sizes, and Setup Notes (2026)</h2>
+      <p>The tested pick above is still the main recommendation. The table below folds in the other major providers, the plan sizes you may see, and the setup details that differ by app and phone. Prices are 2026 list prices unless a code is shown; confirm the current price, plan validity, and fair-use terms before you buy.</p>
+      <div class="overflow-x-auto my-4 border border-[#E5E5E1]">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-[#F8F7F2] border-b border-[#E5E5E1] text-[11px] font-mono uppercase tracking-wider text-gray-700">
+              <th class="p-3">Provider</th>
+              <th class="p-3">Best for</th>
+              <th class="p-3">Plan sizes / price</th>
+              <th class="p-3">Network / setup</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[#E5E5E1] text-xs">
+            <tr><td class="p-3 font-bold">Saily</td><td class="p-3">Most travelers; flexible per-GB plans</td><td class="p-3">1GB $7.99, 3GB $12.99, 5GB $17.99 list ($13.50 with TECH), 10GB $29.99; no unlimited plans</td><td class="p-3">4G/5G in major cities; about 2 minutes</td></tr>
+            <tr><td class="p-3 font-bold">Airalo</td><td class="p-3">Short trips; simple app</td><td class="p-3">1GB $4.50, 3GB about $8.50, 5GB $16.00, 10GB/20GB available; 200+ countries</td><td class="p-3">4G/5G (Docomo/KDDI/SoftBank); about 2 minutes</td></tr>
+            <tr><td class="p-3 font-bold">Ubigi</td><td class="p-3">Long stays and multi-country trips</td><td class="p-3">5GB about $16.49; 200+ countries; good long-stay pricing</td><td class="p-3">5G in major cities; about 3 minutes</td></tr>
+            <tr><td class="p-3 font-bold">Holafly</td><td class="p-3">Truly unlimited data</td><td class="p-3">Unlimited from about $19; no data cap; 4G/LTE only</td><td class="p-3">4G/LTE (Docomo/KDDI/SoftBank); about 3 minutes</td></tr>
+            <tr><td class="p-3 font-bold">Klook</td><td class="p-3">Klook users / bundled bookings</td><td class="p-3">From about $3.99; bundles with other Klook bookings; standalone per-GB is higher</td><td class="p-3">4G/5G on major Japanese carriers; about 5 minutes</td></tr>
+            <tr><td class="p-3 font-bold">Yesim</td><td class="p-3">Heavy video or tethering, no throttling</td><td class="p-3">5GB $18.00; hotspot allowed</td><td class="p-3">NTT Docomo/SoftBank 4G/5G; about 2 minutes</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Short Stays, Layovers, and Multi-Country Trips</h2>
+      <p>For a 1–3 day stop, a 1GB plan is usually enough for maps, messaging, and translation. Airalo 1GB is about $4.50; Saily 1GB is $7.99. If you are continuing to another country, a Japan-only eSIM will not work there. Use a multi-country plan such as Ubigi (Japan, Korea, China, and Southeast Asia under one plan) or buy a separate eSIM for the next country. Check that the plan covers every country on your route and every date, including the layover.</p>
+      <h2>What Reddit Users Recommend</h2>
+      <p>Reddit users commonly recommend Saily for general travel, Airalo for short trips, Holafly for unlimited data, and Ubigi for multi-country trips. Use Reddit for real-world setup tips and coverage reports, then check the provider's current pricing and plan details. Recommendations can be old or incentivized, so read several recent threads and verify before you buy.</p>
+      <h2>Provider-Specific Setup and Troubleshooting</h2>
+      <ul>
+        <li><strong>Airalo / Saily:</strong> APN settings are usually automatic. If data does not connect, turn on airplane mode, turn it off, confirm the eSIM line is on and set as the data line, then check the APN. Label the line so you can find it, and keep your home SIM active for SMS.</li>
+        <li><strong>Holafly:</strong> activation takes about 3 minutes. Confirm the plan's fair-use, hotspot, and coverage terms; unlimited data does not always mean unrestricted hotspot use.</li>
+        <li><strong>Klook:</strong> activation details come through your Klook account or email. Setup takes about 5 minutes. If the eSIM does not connect, restart the phone, confirm the data line, and check the bundle/activation window.</li>
+        <li><strong>Ubigi:</strong> activation takes about 3 minutes. For multi-country trips, check that the plan covers every country on your itinerary before you buy.</li>
+        <li><strong>All phones:</strong> install the eSIM before you fly if possible. On arrival, set the eSIM as the data line, turn on data roaming for that line, and test with a map. If you see signal but no data, the APN or data-line setting is the first thing to check.</li>
+      </ul>
       <h2>Bottom Line</h2>
-      <p>For Japan, pick an eSIM that matches your data needs and trip length, install it before you fly, and manage your data with Wi-Fi and offline maps. Keep your home line for calls and messages, and test data on arrival.</p><div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
+      <p>For Japan, pick an eSIM that matches your data needs and trip length, install it before you fly, and manage your data with Wi-Fi and offline maps. Keep your home line for calls and messages, and test data on arrival.</p>
+<div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
-<li><a href="/abroad-in-japan-esim">ESIM for Abroad in Japan: Traveler\</a></li><li><a href="/airalo-esim-for-japan">Airalo ESIM for Japan: Price, Speed &amp; Coverage Review (2026)</a></li><li><a href="/airalo-japan-esim">Airalo Japan ESIM: Complete Setup Guide &amp; Tips (2026)</a></li>
+<li><a href="/best-esim-usa">Best eSIM for USA 2026</a></li><li><a href="/best-esim-europe">Best eSIM for Europe 2026</a></li><li><a href="/japan-tokyo-kyoto-complete-travel-guide">The Complete Trip to Japan: Tokyo to Kyoto in 7 Days</a></li>
 </ul>
 </div>
 `
@@ -4655,7 +4690,7 @@ export const ARTICLES: Article[] = [
 <div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
-<li><a href="/japan-tokyo-kyoto-complete-travel-guide">The Complete Trip to Japan: Tokyo to Kyoto in 7 Days (2026)</a></li><li><a href="/esim-for-japan-travel">ESIM for Japan Travel: How to Choose the Best Plan (2026)</a></li><li><a href="/save-sightseeing-klook-gocity-passes">The Smart Sightseeing Strategy: Save Up To 50% with Go City and Klook Passes (2026)</a></li>
+<li><a href="/japan-tokyo-kyoto-complete-travel-guide">The Complete Trip to Japan: Tokyo to Kyoto in 7 Days (2026)</a></li><li><a href="/best-esim-japan">Best eSIM for Japan 2026</a></li><li><a href="/save-sightseeing-klook-gocity-passes">The Smart Sightseeing Strategy: Save Up To 50% with Go City and Klook Passes (2026)</a></li>
 </ul>
 </div>
 `

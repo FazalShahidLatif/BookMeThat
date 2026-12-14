@@ -26,125 +26,125 @@
       "local_id": "M-001",
       "kanban_id": "t_02eb5bf4",
       "title": "Baseline dashboard and tracking",
-      "status": "ready",
+      "status": "done",
       "sync_key": "baseline:once",
-      "done": false
+      "done": true
     },
     "test-click:once": {
       "local_id": "M-002",
       "kanban_id": "t_1b9c0f1d",
       "title": "Test one affiliate click in GA4 DebugView/Realtime",
-      "status": "ready",
+      "status": "done",
       "sync_key": "test-click:once",
-      "done": false
+      "done": true
     },
     "tier2-ctas:once": {
       "local_id": "M-003",
       "kanban_id": "t_91c83caf",
       "title": "Add CTAs to next two Tier 2 pages",
-      "status": "ready",
+      "status": "done",
       "sync_key": "tier2-ctas:once",
-      "done": false
+      "done": true
     },
     "internal-links:once": {
       "local_id": "M-004",
       "kanban_id": "t_a7b003cf",
       "title": "Add one internal link per money page",
-      "status": "ready",
+      "status": "done",
       "sync_key": "internal-links:once",
-      "done": false
+      "done": true
     },
     "dash:2026-12-07": {
       "local_id": "M-010",
       "kanban_id": "t_f10b38b4",
       "title": "Weekly: update monetization dashboard",
-      "status": "ready",
+      "status": "done",
       "sync_key": "dash:2026-12-07",
-      "done": false
+      "done": true
     },
     "review:2026-12-07": {
       "local_id": "M-011",
       "kanban_id": "t_dd92b431",
       "title": "Weekly: review GSC + affiliate dashboard and diagnose",
-      "status": "ready",
+      "status": "done",
       "sync_key": "review:2026-12-07",
-      "done": false
+      "done": true
     },
     "one:2026-12-07": {
       "local_id": "M-012",
       "kanban_id": "t_469eb747",
       "title": "Weekly: improve one money page (one CTA/offer fix)",
-      "status": "ready",
+      "status": "done",
       "sync_key": "one:2026-12-07",
-      "done": false
+      "done": true
     },
     "link:2026-12-07": {
       "local_id": "M-013",
       "kanban_id": "t_8b7da9c5",
       "title": "Weekly: add one internal link to a money page",
-      "status": "ready",
+      "status": "done",
       "sync_key": "link:2026-12-07",
-      "done": false
+      "done": true
     },
     "log:2026-12-07": {
       "local_id": "M-014",
       "kanban_id": "t_ae109c66",
       "title": "Weekly: log actions and expected effect",
-      "status": "ready",
+      "status": "done",
       "sync_key": "log:2026-12-07",
-      "done": false
+      "done": true
     },
     "georgia-table:once": {
       "local_id": "M-007",
       "kanban_id": "t_fc96ecdc",
       "title": "Add quick-verdict table to Localrent Georgia review",
-      "status": "ready",
+      "status": "done",
       "sync_key": "georgia-table:once",
-      "done": false
+      "done": true
     },
     "esim-tier2:once": {
       "local_id": "M-008",
       "kanban_id": "t_803bea24",
       "title": "Add CTAs to eSIM Europe/USA/Italy pages",
-      "status": "running",
+      "status": "done",
       "sync_key": "esim-tier2:once",
-      "done": false,
+      "done": true,
       "in_chain": false
     },
     "flight-affiliates:once": {
       "local_id": "M-009",
       "kanban_id": "t_995a72e0",
       "title": "Add affiliate links to flight-compensation pages",
-      "status": "todo",
+      "status": "done",
       "sync_key": "flight-affiliates:once",
-      "done": false,
+      "done": true,
       "in_chain": true
     },
     "upgrade:2026-12-07": {
       "local_id": "M-015",
       "kanban_id": "t_ce19b2f4",
       "title": "Biweekly: add/upgrade one money page or cluster",
-      "status": "todo",
+      "status": "done",
       "sync_key": "upgrade:2026-12-07",
-      "done": false,
+      "done": true,
       "in_chain": true
     },
     "top10:2026-12-07": {
       "local_id": "M-016",
       "kanban_id": "t_a0fa5466",
       "title": "Biweekly: refresh top 10 pages by impressions",
-      "status": "todo",
+      "status": "done",
       "sync_key": "top10:2026-12-07",
-      "done": false,
+      "done": true,
       "in_chain": true
     },
     "tracking:2026-12-07": {
       "local_id": "M-017",
       "kanban_id": "t_ea06860f",
       "title": "Biweekly: verify affiliate clicks and sitemap",
-      "status": "todo",
+      "status": "done",
       "sync_key": "tracking:2026-12-07",
-      "done": false,
+      "done": true,
       "in_chain": true
     },
     "reminder:once": {
@@ -169,25 +169,25 @@
       "local_id": "M-018",
       "kanban_id": "t_472a5673",
       "title": "Weekly: update monetization dashboard",
-      "status": "todo",
+      "status": "done",
       "sync_key": "dash:2026-12-14",
-      "done": false,
+      "done": true,
       "in_chain": true
     },
     "review:2026-12-14": {
       "local_id": "M-019",
       "kanban_id": "t_fe37afe9",
       "title": "Weekly: review GSC + affiliate dashboard and diagnose",
-      "status": "todo",
+      "status": "done",
       "sync_key": "review:2026-12-14",
-      "done": false,
+      "done": true,
       "in_chain": true
     },
     "one:2026-12-14": {
       "local_id": "M-020",
       "kanban_id": "t_61dd17ea",
       "title": "Weekly: improve one money page (one CTA/offer fix)",
-      "status": "todo",
+      "status": "running",
       "sync_key": "one:2026-12-14",
       "done": false,
       "in_chain": true
@@ -214,25 +214,25 @@
       "local_id": "M-023",
       "kanban_id": "t_37384835",
       "title": "UX: GA4 engagement baseline and diagnosis",
-      "status": "ready",
+      "status": "done",
       "sync_key": "ux-baseline:2026-12-14",
-      "done": false,
+      "done": true,
       "in_chain": true
     },
     "ux-audit:2026-12-14": {
       "local_id": "M-024",
       "kanban_id": "t_7b04f8d4",
       "title": "UX: speed and usability audit of top money pages",
-      "status": "todo",
+      "status": "done",
       "sync_key": "ux-audit:2026-12-14",
-      "done": false,
+      "done": true,
       "in_chain": true
     },
     "ux-fixes:2026-12-14": {
       "local_id": "M-025",
       "kanban_id": "t_ce5a57b4",
       "title": "UX: implement 2-3 page fixes and measure before/after",
-      "status": "todo",
+      "status": "running",
       "sync_key": "ux-fixes:2026-12-14",
       "done": false,
       "in_chain": true
@@ -241,11 +241,20 @@
       "local_id": "M-026",
       "kanban_id": "t_d774796a",
       "title": "Consolidate the Japan eSIM duplicate cluster (12 URLs to one home)",
-      "status": "running",
+      "status": "done",
       "sync_key": "japan-esim:2026-12-14",
-      "done": false,
+      "done": true,
       "in_chain": true
+    },
+    "japan-review:2026-12-14": {
+      "local_id": "M-027",
+      "kanban_id": "t_acc4df81",
+      "title": "Review Japan eSIM consolidation results (2026-12-22)",
+      "status": "scheduled",
+      "sync_key": "japan-review:2026-12-14",
+      "done": false,
+      "in_chain": false
     }
   },
-  "updated": "2026-12-14T20:29:06.230140+00:00"
+  "updated": "2026-12-14T21:22:03.227973+00:00"
 }

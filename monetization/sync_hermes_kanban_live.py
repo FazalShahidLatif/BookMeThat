@@ -82,7 +82,7 @@ def create_task(task, parent=None):
         "--workspace", WORKSPACE,
         "--tenant", TENANT,
         "--max-runtime", "2h",
-        "--model", "upstage/solar-mini4:free",
+        "--model", "meituan/longcat-2.5-preview:free",
         "--provider", "nous",
         "--idempotency-key", sync_key(task),
         "--created-by", "automation",
