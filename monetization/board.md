@@ -30,6 +30,8 @@ Week: 2026-12-14
   - Acceptance: Three-case diagnosis written: impressions/no clicks, clicks/no bookings, neither.
 - **[M-012]** Weekly: improve one money page (one CTA/offer fix) (high, due 2026-12-13)
   - Acceptance: One money page has a documented change and is live/canonical.
+- **[M-023]** UX: GA4 engagement baseline and diagnosis (high, due 2026-12-18)
+  - Acceptance: GA4 engagement baseline/diagnosis written for the top 10 pages: bounce rate, average engagement time, pages per session, scroll depth, and mobile vs desktop; high-traffic/low-engagement pages listed; top 3 UX hypotheses tied to specific pages.
 - **[M-017]** Biweekly: verify affiliate clicks and sitemap (high, due 2026-12-20)
   - Acceptance: GA4 affiliate_click events arriving; sitemap 75 URLs; no broken affiliate links.
 - **[M-018]** Weekly: update monetization dashboard (high, due 2026-12-20)
@@ -38,10 +40,16 @@ Week: 2026-12-14
   - Acceptance: Three-case diagnosis written: impressions/no clicks, clicks/no bookings, neither.
 - **[M-020]** Weekly: improve one money page (one CTA/offer fix) (high, due 2026-12-20)
   - Acceptance: One money page has a documented change and is live/canonical.
+- **[M-025]** UX: implement 2-3 page fixes and measure before/after (high, due 2026-12-22)
+  - Acceptance: 2-3 page-specific fixes implemented and live with before/after measurement; target is affiliate clicks/bookings, not just engagement; before/after values recorded; no broad redesign.
+- **[M-026]** Consolidate the Japan eSIM duplicate cluster (12 URLs to one home) (high, due 2026-12-22)
+  - Acceptance: All 12 duplicate Japan eSIM URLs return a single 301 to /best-esim-japan; home page remains 200/self-canonical; sitemap no longer lists the 12 as separate indexable URLs; build passes; 2026-12-22 window shows /best-esim-japan impressions hold or rise and the 12 URLs no longer appear separately.
 - **[M-004]** Add one internal link per money page (medium, due 2026-12-11)
   - Acceptance: Each Tier 1 page has at least one internal link from a related page; links live.
 - **[M-013]** Weekly: add one internal link to a money page (medium, due 2026-12-13)
   - Acceptance: One relevant internal link is live from a supporting page to a money page.
+- **[M-024]** UX: speed and usability audit of top money pages (medium, due 2026-12-19)
+  - Acceptance: UX/speed audit completed for the top money pages identified in the baseline: mobile layout, load speed/layout shift, clear headline/answer above the fold, obvious next step/CTA, and internal links; findings prioritized by expected impact and effort; no code changes.
 - **[M-021]** Weekly: add one internal link to a money page (medium, due 2026-12-20)
   - Acceptance: One relevant internal link is live from a supporting page to a money page.
 - **[M-014]** Weekly: log actions and expected effect (low, due 2026-12-13)

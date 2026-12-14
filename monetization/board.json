@@ -285,6 +285,58 @@
       "created": "2026-12-14",
       "due": "2026-12-20",
       "week": "2026-12-14"
+    },
+    {
+      "id": "M-023",
+      "title": "UX: GA4 engagement baseline and diagnosis",
+      "column": "This Week",
+      "priority": "high",
+      "key": "ux-baseline",
+      "cadence": "one-time",
+      "acceptance": "GA4 engagement baseline/diagnosis written for the top 10 pages: bounce rate, average engagement time, pages per session, scroll depth, and mobile vs desktop; high-traffic/low-engagement pages listed; top 3 UX hypotheses tied to specific pages.",
+      "notes": "Use existing GA4 property 514028007 / stream G-W3YTBFV1LS. Bounce rate is a diagnostic, not a direct ranking score; a quick answer can be a good bounce. Measure affiliate clicks/bookings, not just time on page.",
+      "created": "2026-12-15",
+      "due": "2026-12-18",
+      "week": "2026-12-14"
+    },
+    {
+      "id": "M-024",
+      "title": "UX: speed and usability audit of top money pages",
+      "column": "This Week",
+      "priority": "medium",
+      "key": "ux-audit",
+      "cadence": "one-time",
+      "acceptance": "UX/speed audit completed for the top money pages identified in the baseline: mobile layout, load speed/layout shift, clear headline/answer above the fold, obvious next step/CTA, and internal links; findings prioritized by expected impact and effort; no code changes.",
+      "notes": "Use free PageSpeed/GA4 reports; no paid tools. Focus on pages with traffic but low affiliate clicks/bookings. Stop at findings and recommendations unless the baseline says a fix is already approved.",
+      "created": "2026-12-15",
+      "due": "2026-12-19",
+      "week": "2026-12-14"
+    },
+    {
+      "id": "M-025",
+      "title": "UX: implement 2-3 page fixes and measure before/after",
+      "column": "This Week",
+      "priority": "high",
+      "key": "ux-fixes",
+      "cadence": "one-time",
+      "acceptance": "2-3 page-specific fixes implemented and live with before/after measurement; target is affiliate clicks/bookings, not just engagement; before/after values recorded; no broad redesign.",
+      "notes": "Use the baseline/audit findings; fix the highest-impact issues first. Keep changes small and reversible. Commit one batch. Check live pages and GA4 after the 2026-12-22 window. Do not mark done without before/after values.",
+      "created": "2026-12-15",
+      "due": "2026-12-22",
+      "week": "2026-12-14"
+    },
+    {
+      "id": "M-026",
+      "title": "Consolidate the Japan eSIM duplicate cluster (12 URLs to one home)",
+      "column": "This Week",
+      "priority": "high",
+      "key": "japan-esim",
+      "cadence": "one-time",
+      "acceptance": "All 12 duplicate Japan eSIM URLs return a single 301 to /best-esim-japan; home page remains 200/self-canonical; sitemap no longer lists the 12 as separate indexable URLs; build passes; 2026-12-22 window shows /best-esim-japan impressions hold or rise and the 12 URLs no longer appear separately.",
+      "notes": "Fold unique brand-specific details into /best-esim-japan, then 301 the other 11. Do not touch the five legal pages or /thailand-bangkok-phuket-complete-travel-guide. Judge on the 2026-12-22 window; if the home loses impressions, report it rather than defending the merge.",
+      "created": "2026-12-15",
+      "due": "2026-12-22",
+      "week": "2026-12-14"
     }
   ]
 }
