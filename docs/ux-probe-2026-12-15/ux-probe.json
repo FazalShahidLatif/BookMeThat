@@ -1,0 +1,2160 @@
+[
+  {
+    "url": "https://bookmethat.com/",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 10456,
+    "h1": "Direct Travel Deals & Promo Code Vault.",
+    "h1_top_px": 157,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 157,
+    "words_before_first_heading": 108,
+    "links_total": 282,
+    "links_internal": 251,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T",
+        "href": "/best-esim-usa",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Georgia)",
+        "href": "/georgia-tbilisi-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Japan)",
+        "href": "/japan-tokyo-kyoto-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Claim up to €600 for a delayed flight",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "Compare car rentals with zero deposit",
+        "href": "/discovercars-vs-localrent-vs-economybookings",
+        "tag": "a"
+      },
+      {
+        "text": "Localrent Georgia review (192 impressions)",
+        "href": "/localrent-georgia-tbilisi-car-rental-reviews-model",
+        "tag": "a"
+      },
+      {
+        "text": "PLAY 60S CHALLENGE →",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ACCEPT OPTIMAL COOKIES",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 55,
+    "body_text_chars": 38956,
+    "cls": 0,
+    "shift_sources": [],
+    "screenshot": "docs\\ux-probe-2026-12-15\\mobile-bookmethat_com_.png"
+  },
+  {
+    "url": "https://bookmethat.com/",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 4499,
+    "h1": "Direct Travel Deals & Promo Code Vault.",
+    "h1_top_px": 201,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 201,
+    "words_before_first_heading": 281,
+    "links_total": 282,
+    "links_internal": 251,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS DIRECT TRAVEL DEALS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Promo Coupon Vault",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Holiday Packs",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Deal Cards Grid",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Nomad Planner",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Compliance Desk",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T",
+        "href": "/best-esim-usa",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Georgia)",
+        "href": "/georgia-tbilisi-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Japan)",
+        "href": "/japan-tokyo-kyoto-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Claim up to €600 for a delayed flight",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "Compare car rentals with zero deposit",
+        "href": "/discovercars-vs-localrent-vs-economybookings",
+        "tag": "a"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 55,
+    "body_text_chars": 39129,
+    "cls": 0,
+    "shift_sources": [],
+    "screenshot": "docs\\ux-probe-2026-12-15\\desktop-bookmethat_com_.png"
+  },
+  {
+    "url": "https://bookmethat.com/best-esim-usa",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4440,
+    "h1": "Best Travel eSIM for USA 2026: T-Mobile vs AT&T Network Coverage & Unlimited Plans",
+    "h1_top_px": 772,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 9931,
+    "words_before_first_heading": 10869,
+    "links_total": 146,
+    "links_internal": 115,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "← BACK TO ALL GUIDES",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Home",
+        "href": "/",
+        "tag": "a"
+      },
+      {
+        "text": "Cellular Tech & eSIM",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 27000,
+    "cls": 0.00465707801784983,
+    "shift_sources": [
+      {
+        "value": 0.00466,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\mobile-bookmethat_com_best-esim-usa.png"
+  },
+  {
+    "url": "https://bookmethat.com/best-esim-usa",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 4618,
+    "h1": "Best Travel eSIM for USA 2026: T-Mobile vs AT&T Network Coverage & Unlimited Plans",
+    "h1_top_px": 613,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 4474,
+    "words_before_first_heading": 11042,
+    "links_total": 146,
+    "links_internal": 115,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "AI ROUTES & STAYS (EXPEDIA)",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "INTERACTIVE NOMAD PLANNER",
+        "href": "/planner",
+        "tag": "a"
+      },
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "FAQ INTELLIGENCE",
+        "href": "/faq",
+        "tag": "a"
+      },
+      {
+        "text": "NOMAD IQ CHALLENGE (60S)",
+        "href": "/challenge",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 27173,
+    "cls": 0.006223887334962277,
+    "shift_sources": [
+      {
+        "value": 0.00622,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\desktop-bookmethat_com_best-esim-usa.png"
+  },
+  {
+    "url": "https://bookmethat.com/best-esim-japan",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4704,
+    "h1": "Best eSIM for Japan 2026: Pocket Wi-Fi vs. eSIM Tested on Shinkansen & Tokyo Metro",
+    "h1_top_px": 772,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 9931,
+    "words_before_first_heading": 10883,
+    "links_total": 145,
+    "links_internal": 114,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "← BACK TO ALL GUIDES",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Home",
+        "href": "/",
+        "tag": "a"
+      },
+      {
+        "text": "Cellular Tech & eSIM",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 30839,
+    "cls": 0.00465707801784983,
+    "shift_sources": [
+      {
+        "value": 0.00466,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\mobile-bookmethat_com_best-esim-japan.png"
+  },
+  {
+    "url": "https://bookmethat.com/best-esim-japan",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 5211,
+    "h1": "Best eSIM for Japan 2026: Pocket Wi-Fi vs. eSIM Tested on Shinkansen & Tokyo Metro",
+    "h1_top_px": 613,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 4474,
+    "words_before_first_heading": 11056,
+    "links_total": 145,
+    "links_internal": 114,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "AI ROUTES & STAYS (EXPEDIA)",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "INTERACTIVE NOMAD PLANNER",
+        "href": "/planner",
+        "tag": "a"
+      },
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "FAQ INTELLIGENCE",
+        "href": "/faq",
+        "tag": "a"
+      },
+      {
+        "text": "NOMAD IQ CHALLENGE (60S)",
+        "href": "/challenge",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 31012,
+    "cls": 0.006223887334962277,
+    "shift_sources": [
+      {
+        "value": 0.00622,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\desktop-bookmethat_com_best-esim-japan.png"
+  },
+  {
+    "url": "https://bookmethat.com/luggage-storage-radical-storage-guide",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4994,
+    "h1": "Baggage-Free Travel: The Ultimate Radical Storage Guide for Urban Sightseeing (2026)",
+    "h1_top_px": 772,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 9927,
+    "words_before_first_heading": 10873,
+    "links_total": 132,
+    "links_internal": 101,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "← BACK TO ALL GUIDES",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Home",
+        "href": "/",
+        "tag": "a"
+      },
+      {
+        "text": "Security & Nomad Banking",
+        "href": "/about",
+        "tag": "a"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 27641,
+    "cls": 0.00465707801784983,
+    "shift_sources": [
+      {
+        "value": 0.00466,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\mobile-bookmethat_com_luggage-storage-radical-storage-guide.png"
+  },
+  {
+    "url": "https://bookmethat.com/luggage-storage-radical-storage-guide",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 4575,
+    "h1": "Baggage-Free Travel: The Ultimate Radical Storage Guide for Urban Sightseeing (2026)",
+    "h1_top_px": 613,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 4474,
+    "words_before_first_heading": 11046,
+    "links_total": 132,
+    "links_internal": 101,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "AI ROUTES & STAYS (EXPEDIA)",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "INTERACTIVE NOMAD PLANNER",
+        "href": "/planner",
+        "tag": "a"
+      },
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "FAQ INTELLIGENCE",
+        "href": "/faq",
+        "tag": "a"
+      },
+      {
+        "text": "NOMAD IQ CHALLENGE (60S)",
+        "href": "/challenge",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 27814,
+    "cls": 0.006223887334962277,
+    "shift_sources": [
+      {
+        "value": 0.00622,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\desktop-bookmethat_com_luggage-storage-radical-storage-guide.png"
+  },
+  {
+    "url": "https://bookmethat.com/viator-vs-getyourguide-vs-klook",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4613,
+    "h1": "Viator vs GetYourGuide vs Klook 2026: Tour Pricing, Cancellation & Skip-the-Line Access",
+    "h1_top_px": 772,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 9949,
+    "words_before_first_heading": 10920,
+    "links_total": 134,
+    "links_internal": 103,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "← BACK TO ALL GUIDES",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Home",
+        "href": "/",
+        "tag": "a"
+      },
+      {
+        "text": "Smart Flight Bookings",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 29265,
+    "cls": 0.00465707801784983,
+    "shift_sources": [
+      {
+        "value": 0.00466,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\mobile-bookmethat_com_viator-vs-getyourguide-vs-klook.png"
+  },
+  {
+    "url": "https://bookmethat.com/viator-vs-getyourguide-vs-klook",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 5103,
+    "h1": "Viator vs GetYourGuide vs Klook 2026: Tour Pricing, Cancellation & Skip-the-Line Access",
+    "h1_top_px": 613,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 4474,
+    "words_before_first_heading": 11093,
+    "links_total": 134,
+    "links_internal": 103,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "AI ROUTES & STAYS (EXPEDIA)",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "INTERACTIVE NOMAD PLANNER",
+        "href": "/planner",
+        "tag": "a"
+      },
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "FAQ INTELLIGENCE",
+        "href": "/faq",
+        "tag": "a"
+      },
+      {
+        "text": "NOMAD IQ CHALLENGE (60S)",
+        "href": "/challenge",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 29438,
+    "cls": 0.006223887334962277,
+    "shift_sources": [
+      {
+        "value": 0.00622,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\desktop-bookmethat_com_viator-vs-getyourguide-vs-klook.png"
+  },
+  {
+    "url": "https://bookmethat.com/discovercars-vs-localrent-vs-economybookings",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4754,
+    "h1": "DiscoverCars vs Localrent vs EconomyBookings: Which Car Broker Is Safest in 2026?",
+    "h1_top_px": 772,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 9931,
+    "words_before_first_heading": 10935,
+    "links_total": 135,
+    "links_internal": 104,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "← BACK TO ALL GUIDES",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Home",
+        "href": "/",
+        "tag": "a"
+      },
+      {
+        "text": "Ground Transport",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 29861,
+    "cls": 0.00465707801784983,
+    "shift_sources": [
+      {
+        "value": 0.00466,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\mobile-bookmethat_com_discovercars-vs-localrent-vs-economybookings.png"
+  },
+  {
+    "url": "https://bookmethat.com/discovercars-vs-localrent-vs-economybookings",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 5368,
+    "h1": "DiscoverCars vs Localrent vs EconomyBookings: Which Car Broker Is Safest in 2026?",
+    "h1_top_px": 613,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 4474,
+    "words_before_first_heading": 11108,
+    "links_total": 135,
+    "links_internal": 104,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "AI ROUTES & STAYS (EXPEDIA)",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "INTERACTIVE NOMAD PLANNER",
+        "href": "/planner",
+        "tag": "a"
+      },
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "FAQ INTELLIGENCE",
+        "href": "/faq",
+        "tag": "a"
+      },
+      {
+        "text": "NOMAD IQ CHALLENGE (60S)",
+        "href": "/challenge",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 30034,
+    "cls": 0.006223887334962277,
+    "shift_sources": [
+      {
+        "value": 0.00622,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\desktop-bookmethat_com_discovercars-vs-localrent-vs-economybookings.png"
+  },
+  {
+    "url": "https://bookmethat.com/localrent-car-hire-secrets-balkans-georgia",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4738,
+    "h1": "Localrent Secret Deals: Renting Under-$20 Cars in Montenegro, Greece & Georgia",
+    "h1_top_px": 772,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 9931,
+    "words_before_first_heading": 10886,
+    "links_total": 136,
+    "links_internal": 105,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "← BACK TO ALL GUIDES",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Home",
+        "href": "/",
+        "tag": "a"
+      },
+      {
+        "text": "Ground Transport",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 31534,
+    "cls": 0.018364697412673017,
+    "shift_sources": [
+      {
+        "value": 0.00466,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      },
+      {
+        "value": 0.01371,
+        "sources": [
+          {
+            "node": "DIV.text-emerald-400 font-bold flex items-center gap-1",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\mobile-bookmethat_com_localrent-car-hire-secrets-balkans-georgia.png"
+  },
+  {
+    "url": "https://bookmethat.com/localrent-car-hire-secrets-balkans-georgia",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 4501,
+    "h1": "Localrent Secret Deals: Renting Under-$20 Cars in Montenegro, Greece & Georgia",
+    "h1_top_px": 613,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 4474,
+    "words_before_first_heading": 11059,
+    "links_total": 136,
+    "links_internal": 105,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "AI ROUTES & STAYS (EXPEDIA)",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "INTERACTIVE NOMAD PLANNER",
+        "href": "/planner",
+        "tag": "a"
+      },
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "FAQ INTELLIGENCE",
+        "href": "/faq",
+        "tag": "a"
+      },
+      {
+        "text": "NOMAD IQ CHALLENGE (60S)",
+        "href": "/challenge",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 31707,
+    "cls": 0.009668331779406722,
+    "shift_sources": [
+      {
+        "value": 0.00622,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      },
+      {
+        "value": 0.00344,
+        "sources": [
+          {
+            "node": "DIV.text-emerald-400 font-bold flex items-center gap-1",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\desktop-bookmethat_com_localrent-car-hire-secrets-balkans-georgia.png"
+  },
+  {
+    "url": "https://bookmethat.com/localrent-cars-review-no-credit-card-deposits",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4812,
+    "h1": "Localrent Cars Review: How to Lock Low-Deposit and No-Credit-Card Rental Deals",
+    "h1_top_px": 772,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 9931,
+    "words_before_first_heading": 10924,
+    "links_total": 139,
+    "links_internal": 108,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "← BACK TO ALL GUIDES",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Home",
+        "href": "/",
+        "tag": "a"
+      },
+      {
+        "text": "Ground Transport",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 30217,
+    "cls": 0.00465707801784983,
+    "shift_sources": [
+      {
+        "value": 0.00466,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\mobile-bookmethat_com_localrent-cars-review-no-credit-card-deposits.png"
+  },
+  {
+    "url": "https://bookmethat.com/localrent-cars-review-no-credit-card-deposits",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 5340,
+    "h1": "Localrent Cars Review: How to Lock Low-Deposit and No-Credit-Card Rental Deals",
+    "h1_top_px": 613,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 4474,
+    "words_before_first_heading": 11097,
+    "links_total": 139,
+    "links_internal": 108,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "AI ROUTES & STAYS (EXPEDIA)",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "INTERACTIVE NOMAD PLANNER",
+        "href": "/planner",
+        "tag": "a"
+      },
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "FAQ INTELLIGENCE",
+        "href": "/faq",
+        "tag": "a"
+      },
+      {
+        "text": "NOMAD IQ CHALLENGE (60S)",
+        "href": "/challenge",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 30390,
+    "cls": 0.006223887334962277,
+    "shift_sources": [
+      {
+        "value": 0.00622,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\desktop-bookmethat_com_localrent-cars-review-no-credit-card-deposits.png"
+  },
+  {
+    "url": "https://bookmethat.com/best-esim-italy",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4849,
+    "h1": "Best eSIM for Italy 2026: Honest Comparison (Tested with Real Data)",
+    "h1_top_px": 772,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 9931,
+    "words_before_first_heading": 10912,
+    "links_total": 152,
+    "links_internal": 120,
+    "links_external": 32,
+    "ctas_first_viewport": [
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "← BACK TO ALL GUIDES",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Home",
+        "href": "/",
+        "tag": "a"
+      },
+      {
+        "text": "Cellular Tech & eSIM",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 30692,
+    "cls": 0.00465707801784983,
+    "shift_sources": [
+      {
+        "value": 0.00466,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\mobile-bookmethat_com_best-esim-italy.png"
+  },
+  {
+    "url": "https://bookmethat.com/best-esim-italy",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 4592,
+    "h1": "Best eSIM for Italy 2026: Honest Comparison (Tested with Real Data)",
+    "h1_top_px": 613,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 4474,
+    "words_before_first_heading": 11085,
+    "links_total": 152,
+    "links_internal": 120,
+    "links_external": 32,
+    "ctas_first_viewport": [
+      {
+        "text": "AI ROUTES & STAYS (EXPEDIA)",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "INTERACTIVE NOMAD PLANNER",
+        "href": "/planner",
+        "tag": "a"
+      },
+      {
+        "text": "CAR & ESIM COST ESTIMATOR",
+        "href": "/car-rental",
+        "tag": "a"
+      },
+      {
+        "text": "TOPICAL SEO SILOS",
+        "href": "/esim",
+        "tag": "a"
+      },
+      {
+        "text": "AI KEYWORD POTENTIAL HEATMAP",
+        "href": "/heatmap",
+        "tag": "a"
+      },
+      {
+        "text": "FAQ INTELLIGENCE",
+        "href": "/faq",
+        "tag": "a"
+      },
+      {
+        "text": "NOMAD IQ CHALLENGE (60S)",
+        "href": "/challenge",
+        "tag": "a"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 30865,
+    "cls": 0.006223887334962277,
+    "shift_sources": [
+      {
+        "value": 0.00622,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\desktop-bookmethat_com_best-esim-italy.png"
+  },
+  {
+    "url": "https://bookmethat.com/flights",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4362,
+    "h1": "Flight Delay Compensation Hub: EU261, UK261 & US Rules",
+    "h1_top_px": 157,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 157,
+    "words_before_first_heading": 108,
+    "links_total": 97,
+    "links_internal": 89,
+    "links_external": 8,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T",
+        "href": "/best-esim-usa",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Georgia)",
+        "href": "/georgia-tbilisi-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Japan)",
+        "href": "/japan-tokyo-kyoto-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Claim up to €600 for a delayed flight",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "Compare car rentals with zero deposit",
+        "href": "/discovercars-vs-localrent-vs-economybookings",
+        "tag": "a"
+      },
+      {
+        "text": "Localrent Georgia review (192 impressions)",
+        "href": "/localrent-georgia-tbilisi-car-rental-reviews-model",
+        "tag": "a"
+      },
+      {
+        "text": "PLAY 60S CHALLENGE →",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ACCEPT OPTIMAL COOKIES",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 0,
+    "body_text_chars": 26323,
+    "cls": 0.6527722152438578,
+    "shift_sources": [
+      {
+        "value": 0.02052,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      },
+      {
+        "value": 0.63225,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\mobile-bookmethat_com_flights.png"
+  },
+  {
+    "url": "https://bookmethat.com/flights",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 4328,
+    "h1": "Flight Delay Compensation Hub: EU261, UK261 & US Rules",
+    "h1_top_px": 201,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 201,
+    "words_before_first_heading": 281,
+    "links_total": 97,
+    "links_internal": 89,
+    "links_external": 8,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS DIRECT TRAVEL DEALS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Promo Coupon Vault",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Holiday Packs",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Deal Cards Grid",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Nomad Planner",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Compliance Desk",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T",
+        "href": "/best-esim-usa",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Georgia)",
+        "href": "/georgia-tbilisi-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Japan)",
+        "href": "/japan-tokyo-kyoto-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Claim up to €600 for a delayed flight",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "Compare car rentals with zero deposit",
+        "href": "/discovercars-vs-localrent-vs-economybookings",
+        "tag": "a"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 0,
+    "body_text_chars": 26496,
+    "cls": 0.4501014806676794,
+    "shift_sources": [
+      {
+        "value": 0.01832,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      },
+      {
+        "value": 0.43178,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\desktop-bookmethat_com_flights.png"
+  }
+]

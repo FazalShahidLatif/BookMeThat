@@ -1,0 +1,11 @@
+page,psi_mobile_score,psi_desktop_score,lcp_mobile_s,lcp_desktop_s,cls_mobile,cls_desktop,tbt_mobile_ms,tbt_desktop_ms,fcp_mobile_s,fcp_desktop_s,transfer_size_kb_mobile,transfer_size_kb_desktop,scroll_y_on_load_mobile,h1_top_mobile_px,h1_top_desktop_px,links_internal,links_external,images_total,images_without_dimensions,first_viewport_ctas_seen,note
+/,0.96,0.92,0.90,0.20,0,0,220,220,0.90,0.20,621,623,,157,201,251,31,55,,12,
+/best-esim-usa,0.97,0.96,0.90,0.20,0,0.007,190,160,0.90,0.20,651,651,,772,613,115,31,1,,12,Lands scrolled: H1 starts below the fold on mobile and desktop.
+/best-esim-japan,1,1,0.90,0.20,0,0.007,40,70,0.90,0.20,304,883,,772,613,114,31,1,,12,Lands scrolled: H1 starts below the fold on mobile and desktop.
+/luggage-storage-radical-storage-guide,0.99,0.96,0.90,0.50,0,0.007,60,160,0.90,0.20,703,703,,772,613,101,31,1,,12,Lands scrolled: H1 starts below the fold on mobile and desktop.
+/viator-vs-getyourguide-vs-klook,0.99,0.99,0.90,0.20,0.005,0.007,40,100,0.90,0.20,705,705,,772,613,103,31,1,,12,Lands scrolled: H1 starts below the fold on mobile and desktop.
+/discovercars-vs-localrent-vs-economybookings,0.99,0.99,0.90,0.60,0.005,0.007,50,80,0.90,0.20,774,773,,772,613,104,31,1,,12,Lands scrolled: H1 starts below the fold on mobile and desktop.
+/localrent-car-hire-secrets-balkans-georgia,0.99,0.98,0.90,0.20,0.02,0.011,100,110,0.90,0.20,754,754,,772,613,105,31,1,,12,Lands scrolled: H1 starts below the fold on mobile and desktop.
+/localrent-cars-review-no-credit-card-deposits,0.98,0.92,0.90,0.50,0,0.007,130,210,0.90,0.30,777,780,,772,613,108,31,1,,12,Lands scrolled: H1 starts below the fold on mobile and desktop.
+/best-esim-italy,0.99,0.97,0.90,0.60,0,0.007,90,120,0.90,0.20,871,872,,772,613,120,32,1,,12,Lands scrolled: H1 starts below the fold on mobile and desktop.
+/flights,0.7,0.73,0.90,0.70,0.671,0.502,330,200,0.90,0.20,628,629,,157,201,89,8,,,12,Only page with severe layout shift (CLS 0.50-0.67) and sub-80 performance.
