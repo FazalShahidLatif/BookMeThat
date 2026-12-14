@@ -372,6 +372,20 @@
       "created": "2026-12-15",
       "due": "2026-12-22",
       "week": "2026-12-14"
+    },
+    {
+      "id": "M-028",
+      "title": "Launch interactive EU261/eSIM/car-cost calculators and hub",
+      "column": "Done",
+      "priority": "high",
+      "key": "calculators-launch",
+      "cadence": "one-time",
+      "acceptance": "Hub plus three calculator routes exist; all four pages return 200 with correct titles, self-canonicals and JSON-LD; sitemap lists all four; live checks: EU261 3h long route -> €300 with 50% reduction, eSIM hotspot on -> 19.4 GB / 20 GB tier; internal links from /esim, /flights, /car-rental, /planner, /best-esim-japan, flight/claim guides, hub and nav/footer.",
+      "notes": "Build 74 routes / 66 indexable; commit af7e9f0; deployed to https://bookmethat.com. Monitor GSC indexing/impressions after the 2026-12-22 window; compare with /best-esim-japan; pursue only natural external links/citations. Do not promise DA/traffic in 30 days.",
+      "created": "2026-12-15",
+      "due": "2026-12-22",
+      "week": "2026-12-14",
+      "completed": "2026-12-15"
     }
   ]
 }
