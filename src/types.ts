@@ -32,6 +32,9 @@ export interface Article {
   metaTitle?: string; // SEO optimization
   metaDescription?: string; // SEO optimization
   atAGlance?: AtAGlance;
+  /** Optional primary action for the At a Glance card. When present it replaces the
+   * generic "Find your match in 60s" quiz link so the top of the page offers the page's own recommendation. */
+  primaryCta?: { label: string; href: string; note?: string };
 }
 
 export interface SiloCategory {

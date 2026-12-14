@@ -278,9 +278,15 @@ export default function SiloGuides({
               </p>
             )}
             <div className="flex flex-wrap gap-2 mt-3">
-              <button type="button" onClick={() => window.dispatchEvent(new CustomEvent("bookmethatNav", { detail: { tab: "quiz" } }))} className="inline-flex items-center gap-1.5 bg-[#E55B13] hover:bg-[#cf4f10] text-white text-xs font-bold px-3 py-2 rounded-none">
-                Find your match in 60s →
-              </button>
+              {viewedArticle.primaryCta ? (
+                <a href={cleanAffiliateContentLinks(viewedArticle.primaryCta.href)} target="_blank" rel="noopener noreferrer nofollow sponsored" className="inline-flex items-center gap-1.5 bg-[#E55B13] hover:bg-[#cf4f10] text-white text-xs font-bold px-3 py-2 rounded-none">
+                  {viewedArticle.primaryCta.label} →
+                </a>
+              ) : (
+                <button type="button" onClick={() => window.dispatchEvent(new CustomEvent("bookmethatNav", { detail: { tab: "quiz" } }))} className="inline-flex items-center gap-1.5 bg-[#E55B13] hover:bg-[#cf4f10] text-white text-xs font-bold px-3 py-2 rounded-none">
+                  Find your match in 60s →
+                </button>
+              )}
               <button type="button" onClick={() => window.dispatchEvent(new CustomEvent("bookmethatNav", { detail: { tab: "calculators" } }))} className="inline-flex items-center gap-1.5 border border-[#E5E5E1] hover:border-[#E55B13] text-gray-800 text-xs font-semibold px-3 py-2 rounded-none">
                 Run a calculator
               </button>

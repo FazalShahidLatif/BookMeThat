@@ -4028,6 +4028,7 @@ export const ARTICLES: Article[] = [
   {
     id: 'best-esim-japan',
     atAGlance: { topPick: "Saily eSIM", bestFor: "Best overall & speed — NTT Docomo/SoftBank, lowest latency (5GB ~$13.50)", runnerUp: "Airalo Moshi Moshi", note: "Best for light trips (3GB ~$8.50). Yesim for heavy video/tethering." },
+    primaryCta: { label: "Get Saily 15% off — $13.50 for 5GB", href: "https://saily.tpk.lu/9KzgxKRI", note: "Top pick on this page. Code TECH. Compare Airalo for the cheapest 3GB trip." },
     title: 'Best eSIM for Japan 2026: Pocket Wi-Fi vs. eSIM Tested on Shinkansen & Tokyo Metro',
     slug: 'best-esim-japan',
     silo: 'connectivity',

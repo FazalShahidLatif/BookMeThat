@@ -14,7 +14,12 @@
     "t_995a72e0",
     "t_ce19b2f4",
     "t_a0fa5466",
-    "t_ea06860f"
+    "t_ea06860f",
+    "t_472a5673",
+    "t_fe37afe9",
+    "t_61dd17ea",
+    "t_c2988efa",
+    "t_b55a444b"
   ],
   "tasks": {
     "baseline:once": {
@@ -159,7 +164,88 @@
       "sync_key": "verify-status:once",
       "done": true,
       "in_chain": false
+    },
+    "dash:2026-12-14": {
+      "local_id": "M-018",
+      "kanban_id": "t_472a5673",
+      "title": "Weekly: update monetization dashboard",
+      "status": "todo",
+      "sync_key": "dash:2026-12-14",
+      "done": false,
+      "in_chain": true
+    },
+    "review:2026-12-14": {
+      "local_id": "M-019",
+      "kanban_id": "t_fe37afe9",
+      "title": "Weekly: review GSC + affiliate dashboard and diagnose",
+      "status": "todo",
+      "sync_key": "review:2026-12-14",
+      "done": false,
+      "in_chain": true
+    },
+    "one:2026-12-14": {
+      "local_id": "M-020",
+      "kanban_id": "t_61dd17ea",
+      "title": "Weekly: improve one money page (one CTA/offer fix)",
+      "status": "todo",
+      "sync_key": "one:2026-12-14",
+      "done": false,
+      "in_chain": true
+    },
+    "link:2026-12-14": {
+      "local_id": "M-021",
+      "kanban_id": "t_c2988efa",
+      "title": "Weekly: add one internal link to a money page",
+      "status": "todo",
+      "sync_key": "link:2026-12-14",
+      "done": false,
+      "in_chain": true
+    },
+    "log:2026-12-14": {
+      "local_id": "M-022",
+      "kanban_id": "t_b55a444b",
+      "title": "Weekly: log actions and expected effect",
+      "status": "todo",
+      "sync_key": "log:2026-12-14",
+      "done": false,
+      "in_chain": true
+    },
+    "ux-baseline:2026-12-14": {
+      "local_id": "M-023",
+      "kanban_id": "t_37384835",
+      "title": "UX: GA4 engagement baseline and diagnosis",
+      "status": "ready",
+      "sync_key": "ux-baseline:2026-12-14",
+      "done": false,
+      "in_chain": true
+    },
+    "ux-audit:2026-12-14": {
+      "local_id": "M-024",
+      "kanban_id": "t_7b04f8d4",
+      "title": "UX: speed and usability audit of top money pages",
+      "status": "todo",
+      "sync_key": "ux-audit:2026-12-14",
+      "done": false,
+      "in_chain": true
+    },
+    "ux-fixes:2026-12-14": {
+      "local_id": "M-025",
+      "kanban_id": "t_ce5a57b4",
+      "title": "UX: implement 2-3 page fixes and measure before/after",
+      "status": "todo",
+      "sync_key": "ux-fixes:2026-12-14",
+      "done": false,
+      "in_chain": true
+    },
+    "japan-esim:2026-12-14": {
+      "local_id": "M-026",
+      "kanban_id": "t_d774796a",
+      "title": "Consolidate the Japan eSIM duplicate cluster (12 URLs to one home)",
+      "status": "running",
+      "sync_key": "japan-esim:2026-12-14",
+      "done": false,
+      "in_chain": true
     }
   },
-  "updated": "2026-12-08T01:40:20.841780+00:00"
+  "updated": "2026-12-14T20:29:06.230140+00:00"
 }

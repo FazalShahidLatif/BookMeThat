@@ -497,6 +497,17 @@ function relatedGuidesHtml(art) {
     + '</div>';
 }
 
+function atAGlanceCtaHtml(art: any): string {
+  if (art && art.primaryCta) {
+    var c = art.primaryCta;
+    return '<div style="margin-top:.6rem;">'
+      + '<a href="' + c.href + '" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#ffffff;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">' + c.label + ' &rarr;</a>'
+      + (c.note ? '<div style="margin-top:.4rem;font-size:11px;color:#4b5563;">' + c.note + '</div>' : '')
+      + '</div>';
+  }
+  return '<div style="margin-top:.6rem;"><a href="/?tab=quiz" style="color:#E55B13;font-weight:600;">Find your match in 60s &rarr;</a></div>';
+}
+
 function atAGlanceHtml(art: any) {
   var a = art.atAGlance;
   var style = 'margin:1rem 0 0;padding:1rem;border:1px solid #E5E5E1;background:#FAF9F6;';
@@ -508,7 +519,7 @@ function atAGlanceHtml(art: any) {
       + (a.runnerUp ? '<div style="border:1px solid #E5E5E1;background:#fff;padding:.5rem;"><div style="color:#6b6b66;font-size:10px;text-transform:uppercase;letter-spacing:.05em;">Runner-up</div><div style="font-weight:700;font-size:.9rem;">' + a.runnerUp + '</div></div>' : '')
       + '<div style="border:1px solid #E5E5E1;background:#fff;padding:.5rem;"><div style="color:#6b6b66;font-size:10px;text-transform:uppercase;letter-spacing:.05em;">Compare before booking</div><div>' + (a.note || 'Check price, coverage and deposit terms.') + '</div></div>'
       + '</div>'
-      + '<div style="margin-top:.6rem;"><a href="/?tab=quiz" style="color:#E55B13;font-weight:600;">Find your match in 60s &rarr;</a></div>'
+      + atAGlanceCtaHtml(art)
       + '</div>';
   }
   return '<div style="' + style + 'font-size:.85rem;color:#333;"><strong style="color:#111;">At a glance:</strong> this guide compares the top options in the ' + art.silo + ' space on real price, coverage and terms — start with the quickest answer, then compare before you book. <a href="/?tab=quiz" style="color:#E55B13;font-weight:600;">Find your match in 60s &rarr;</a></div>';
