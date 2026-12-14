@@ -35,7 +35,13 @@ export interface Article {
   /** Optional primary action for the At a Glance card. When present it replaces the
    * generic "Find your match in 60s" quiz link so the top of the page offers the page's own recommendation. */
   primaryCta?: { label: string; href: string; note?: string };
-}
+    /** Optional 3-line answer shown directly under the H1. Only set on pages
+     * where the comparison has a clear first answer, so the box stays page-specific. */
+    shortAnswer?: {
+      lead: string;
+      options: Array<{ name: string; best: string; note: string }>;
+    };
+  }
 
 export interface SiloCategory {
   id: 'connectivity' | 'transport' | 'booking' | 'utility';

@@ -230,6 +230,41 @@ export default function SiloGuides({
               {viewedArticle.summary}
             </p>
 
+            {/* Page-specific short answer. Only pages that define one render it,
+                so this stays a per-page answer instead of a generic box. */}
+            {viewedArticle.shortAnswer && (
+              <div className="bg-[#FAF9F6] border-l-4 border-[#E55B13] border-y border-r border-[#E5E5E1] p-4 space-y-2">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-mono font-bold text-[#E55B13] uppercase tracking-wider">
+                    Short answer
+                  </span>
+                  <span className="text-[9px] font-mono bg-[#E55B13]/10 text-[#E55B13] px-2 py-0.5 font-bold uppercase">
+                    Read this first
+                  </span>
+                </div>
+                <p className="text-xs text-gray-800 leading-relaxed font-sans">
+                  {viewedArticle.shortAnswer.lead}
+                </p>
+                <ul className="space-y-1.5 text-xs text-gray-700 font-sans">
+                  {viewedArticle.shortAnswer.options.map((o) => (
+                    <li key={o.name}>
+                      <strong className="text-gray-900">{o.name}</strong> — {o.best}. {o.note}
+                    </li>
+                  ))}
+                </ul>
+                {viewedArticle.primaryCta ? (
+                  <a
+                    href={cleanAffiliateContentLinks(viewedArticle.primaryCta.href)}
+                    target="_blank"
+                    rel="noopener noreferrer nofollow sponsored"
+                    className="inline-flex items-center gap-1.5 bg-[#E55B13] hover:bg-[#cf4f10] text-white text-xs font-bold px-3 py-2 rounded-none"
+                  >
+                    {viewedArticle.primaryCta.label} →
+                  </a>
+                ) : null}
+              </div>
+            )}
+
             {/* GEO (AI Engine Citation) Key Takeaways & Answer Box */}
             <div className="bg-[#FAF9F6] border-l-4 border-[#E55B13] border-y border-r border-[#E5E5E1] p-4.5 space-y-2.5">
               <div className="flex items-center justify-between">

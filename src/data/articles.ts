@@ -4824,6 +4824,27 @@ export const ARTICLES: Article[] = [
     },
     metaTitle: "Viator vs GetYourGuide vs Klook 2026: Best Tour Deals & Skip-the-Line Access",
     metaDescription: "Compare top activity booking apps: Viator vs GetYourGuide vs Klook. Tour prices, cancellation terms, mobile vouchers, and exclusive promo codes.",
+    shortAnswer: {
+      lead: 'Short answer: pick by where you are, not by brand size — Klook for Asia, Go City for multi-city passes, Viator or GetYourGuide for English-guided small-group tours.',
+      options: [
+        {
+          name: 'Klook',
+          best: 'Asia-Pacific activities, rail and bundles (Japan, Thailand, Singapore, Bali)',
+          note: 'Strong local partnerships and often the lowest price on regional experiences; check the activation window.'
+        },
+        {
+          name: 'Go City',
+          best: 'Multi-attraction passes in London, Paris, Rome, NYC and other mega-cities',
+          note: 'Bundled savings versus individual tickets; the maths only works if you will do enough included sights.'
+        },
+        {
+          name: 'Viator / GetYourGuide',
+          best: 'English-guided small-group tours and operator reviews',
+          note: 'Better for guided walks and operator-specific experiences; compare cancellation terms, not just price.'
+        }
+      ]
+    },
+    primaryCta: { label: 'Compare tours on Klook', href: '/go/klook' },
     content: `
       <p>Booking sightseeing attractions and day excursions online saves hours of waiting in ticket lines, but platform markups vary significantly. We benchmarked <a href="/go/klook" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Klook</a>, Viator, and <a href="/go/gocity" target="_blank" rel="noopener noreferrer" class="text-[#B84200] font-bold hover:underline">Go City Passes</a> across major global tourist destinations.</p>
 

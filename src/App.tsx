@@ -2008,7 +2008,15 @@ body {
       {/* 3. CORE INTERACTIVE LAB WORKSPACE */}
       <main id="main-content" className="flex-grow">
         
-        {/* HERO INTRO */}
+              {activeArticle ? (
+                /* Article mode: the guide itself opens in the first viewport.
+                   The hero, promo vault, SEO desk and toolbox cabinet are reader
+                   chrome for hub/overview pages; on a guide they push the H1 down
+                   ~9,900px and land the visitor in the middle of the toolbox. */
+                <SiloGuides onViewArticle={setActiveArticle} initialArticle={activeArticle} />
+              ) : (
+              <>
+              {/* HERO INTRO */}
         <section id="hero" className="relative overflow-hidden py-10 sm:py-14 lg:py-20 border-b border-[#E5E5E1]">
           <div className="absolute inset-0 bg-[linear-gradient(to_right,#E5E5E1_1px,transparent_1px),linear-gradient(to_bottom,#E5E5E1_1px,transparent_1px)] bg-[size:3.5rem_3.5rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-35" />
           
@@ -2864,6 +2872,8 @@ body {
           </div>
         </section>
 
+        </>
+        )}
       </main>
 
       {/* Ad: site-wide footer leaderboard. Every page gets one, but it sits
