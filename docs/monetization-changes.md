@@ -4,6 +4,29 @@ One entry per money-page change. Each entry records the baseline, the single
 change, what was deliberately left alone, how it was verified, and how to
 judge it. Entries are added when the change goes live, not when it is planned.
 
+## 2026-12-15 — Tracking verification: sitemap 75, no dead affiliate links, GA4 click test
+
+**Pages:** site-wide (sitemap + affiliate links); two CTAs fixed: `/airalo-esim-review`, `/nomad-esim-review`
+**Baseline:** card acceptance — GA4 `affiliate_click` arriving, sitemap 75 URLs, no broken affiliate links.
+**Status:** live (commit `73f341e`); GA4 report-level recheck open (follow-up task)
+
+### Why this card
+
+Biweekly tracking check. The link/sitemap fix from 2026-12-15 was re-verified
+against a fresh build and the live deployment, and the GA4 click path was test-
+clicked on a live page.
+
+| Check | Result |
+|---|---|
+| Sitemap live vs built | 75 = 75, identical sets, all 200/3xx (log's "74" excludes the homepage) |
+| External affiliate links | 14 checked, 0 hard failures, 3 partner bot challenges (403) |
+| `/go/` tunnels | 11 checked, 0 hard failures, 3 partner challenges (429/403), nordvpn 301 |
+| Broken `...` CTAs | 2 found (`/airalo-esim-review`, `/nomad-esim-review`), both replaced and live |
+| GA4 live click | 1 `affiliate_click` fired with correct params and a collect request (`en=affiliate_click`) |
+| GA4 report 27d | 0 `affiliate_click` — no organic clicks yet; test event not visible yet (processing lag) |
+
+Full detail: `docs/tracking-verification-2026-12-15.md`.
+
 ## 2026-12-09 — Top-10 review: title/meta refresh on 3 pages (no body change)
 
 **Pages:** `/best-esim-japan`, `/best-esim-usa`, `/localrent-cars-review-no-credit-card-deposits`
