@@ -9,10 +9,7 @@ _None._
 
 ## This Week
 
-- **[M-021]** Weekly: add one internal link to a money page (medium, due 2026-12-20)
-  - Acceptance: One relevant internal link is live from a supporting page to a money page.
-- **[M-022]** Weekly: log actions and expected effect (low, due 2026-12-20)
-  - Acceptance: Dashboard action row updated with the change and expected effect.
+_None._
 
 ## In Progress
 
@@ -68,7 +65,11 @@ _None._
   - Acceptance: Top 10 reviewed for title/meta/CTR/update date.
 - **[M-024]** UX: speed and usability audit of top money pages (medium, due 2026-12-19)
   - Acceptance: UX/speed audit completed for the top money pages identified in the baseline: mobile layout, load speed/layout shift, clear headline/answer above the fold, obvious next step/CTA, and internal links; findings prioritized by expected impact and effort; no code changes.
+- **[M-021]** Weekly: add one internal link to a money page (medium, due 2026-12-20)
+  - Acceptance: One relevant internal link is live from a supporting page to a money page.
 - **[M-009]** Add affiliate links to flight-compensation pages (medium, due 2026-12-31)
   - Acceptance: Main compensation guide has relevant AirHelp/Compensair CTAs and tracking.
 - **[M-014]** Weekly: log actions and expected effect (low, due 2026-12-13)
+  - Acceptance: Dashboard action row updated with the change and expected effect.
+- **[M-022]** Weekly: log actions and expected effect (low, due 2026-12-20)
   - Acceptance: Dashboard action row updated with the change and expected effect.

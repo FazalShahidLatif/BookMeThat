@@ -579,3 +579,24 @@ Revert commit `f34e05a` (three files, one self-contained block per page; no sche
 
 **Rollback:** revert commit 2050c82 (one `<li>` removed from a static block).
 
+---
+
+## 2026-12-15 — Japan eSIM cluster consolidated: 12 duplicate URLs into /best-esim-japan
+
+**Card:** M-026 (t_d774796a) — Consolidate the Japan eSIM duplicate cluster (12 URLs to one home).
+**Home:** `/best-esim-japan` — "Best eSIM for Japan 2026: Pocket Wi-Fi vs. eSIM Tested on Shinkansen & Tokyo Metro" (Tier 1).
+**Change (commit 2a23615):** 12 single-hop 301 redirects added in `vercel.json`, each to `/best-esim-japan`: `/abroad-in-japan-esim`, `/airalo-esim-for-japan`, `/airalo-japan-esim`, `/best-esim-for-japan`, `/best-esim-for-japan-reddit`, `/best-esim-japan-easy`, `/esim-for-japan-travel`, `/esims-for-japan`, `/holafly-esim-japan`, `/klook-esim-for-japan`, `/saily-esim-japan`, `/saily-esim-for-japan-easy`. The duplicate article bodies were removed from `src/data/articles-japan-esim.ts` / `src/data/articles.ts`, the canonical guide was expanded with provider and setup guidance, and the sitemap was regenerated (the 12 entries are gone). Build: 70 routes / 62 indexable URLs. Deploy: `dpl_EFYvmTjLEuhd54FDJuH55LNc2VWW`.
+
+**Why:** the cluster split one search topic across 12 URLs, so impressions and internal equity were spread thin. `/best-esim-japan` carried 1,209 impressions / 1 click / position 30.2 in the 28 days 2026-11-15 to 2026-12-12; the old URLs were near zero. Consolidation puts one page in front of the whole cluster. This is Case 3 of `docs/monetization-diagnosis-2026-12-15.md` — the one structural fix worth making at this traffic level.
+
+**Live verification (2026-12-15):**
+- All 12 old URLs return a single 301 to `/best-esim-japan` (checked one by one with curl; every response was 301 with `Location: /best-esim-japan`).
+- `/best-esim-japan`: HTTP 200, canonical `https://bookmethat.com/best-esim-japan` (self), one H1.
+- Sitemap: 63 `<loc>` entries, exactly one `/best-esim-japan`, and none of the 12 old URLs (checked in `dist/sitemap.xml` after build).
+- Build passes: 70 routes, 62 indexable URLs.
+- The deployment is live — the redirects and the self-canonical were confirmed on https://bookmethat.com.
+
+**Judge on 2026-12-22 (M-027):** `/best-esim-japan` impressions hold or rise; the 12 old URLs do not appear as separate impressions; canonical stays 200/self and old URLs still 301. If the home lost impressions, report the merge as wrong and propose a correction — do not count this as a win by default.
+
+**Rollback — honest limit:** removing the 12 redirect entries in `vercel.json` is a one-block revert, but it only restores the old URLs as 404s. The merged content lives on `/best-esim-japan`; undoing the merge means deliberately re-splitting content back onto separate pages, which is a separate editorial decision, not a `git revert`. There is no clean single-commit rollback for the content half.
+

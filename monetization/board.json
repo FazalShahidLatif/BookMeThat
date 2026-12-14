@@ -280,7 +280,7 @@
     {
       "id": "M-021",
       "title": "Weekly: add one internal link to a money page",
-      "column": "This Week",
+      "column": "Done",
       "priority": "medium",
       "key": "link",
       "cadence": "weekly",
@@ -288,12 +288,13 @@
       "notes": "Use existing hub/article related blocks.",
       "created": "2026-12-14",
       "due": "2026-12-20",
-      "week": "2026-12-14"
+      "week": "2026-12-14",
+      "completed": "2026-12-15"
     },
     {
       "id": "M-022",
       "title": "Weekly: log actions and expected effect",
-      "column": "This Week",
+      "column": "Done",
       "priority": "low",
       "key": "log",
       "cadence": "weekly",
@@ -301,7 +302,8 @@
       "notes": "Keep the next review honest.",
       "created": "2026-12-14",
       "due": "2026-12-20",
-      "week": "2026-12-14"
+      "week": "2026-12-14",
+      "completed": "2026-12-15"
     },
     {
       "id": "M-023",
