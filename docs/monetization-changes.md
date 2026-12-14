@@ -537,3 +537,23 @@ If `affiliate_click` is zero after the page has impressions, check that the tpk.
 
 Revert commit `f34e05a` (three files, one self-contained block per page; no schema, sitemap or route depends on it). The hub copy is mirrored in two files, so revert `src/data/hubs.tsx` and `scripts/generate-static-pages.ts` together, or the SPA and prerendered pages will diverge.
 
+---
+
+## 2026-12-15 — M-020 closeout: /best-esim-japan CTA live and canonical
+
+**Card:** M-020 (t_61dd17ea) — Weekly: improve one money page (one CTA/offer fix).
+**Page:** /best-esim-japan — "Best eSIM for Japan 2026: Pocket Wi-Fi vs eSIM Tested on Shinkansen & Tokyo Metro".
+**Change (commit 7a7114f):** page-specific primary CTA in the At a Glance card — "Get Saily 15% off — $13.50 for 5GB" to https://saily.tpk.lu/9KzgxKRI, with the note "Top pick on this page. Code TECH. Compare Airalo for the cheapest 3GB trip." The generic quiz link is replaced on this page only.
+
+**Live verification (2026-12-15):**
+- HTTP 200; canonical is https://bookmethat.com/best-esim-japan; one H1.
+- CTA label appears twice — once in the At a Glance card with the note, once in the comparison table. The quiz link is gone from this page (0 matches), and there are six saily.tpk.lu links.
+- Build: 70 routes and 62 indexable URLs. The sitemap has 0 of the 12 Japan duplicate URLs and 1 /best-esim-japan entry.
+- Old URL /airalo-esim-for-japan returns a single 301 to /best-esim-japan (consolidation commit 2a23615).
+
+**Why this page:** 1,209 impressions and 1 click at position 30.2 over the 28 days 2026-11-15 to 2026-12-12 — the highest-impression money page. The click came from the query "esim japan" at position 24.8. Titles and meta are already specific and numbers-led, so the missing piece was a next-step button, not a snippet rewrite.
+
+**Judge on 2026-12-22:** GA4 affiliate_click with page_path=/best-esim-japan and partner saily, then clicks/CTR/position in GSC against the baseline. If clicks stay 0 while impressions hold, the CTA is not the constraint; the next lever is the page-3 head terms ("esim japan", "japan esim"), i.e. ranking content.
+
+**Rollback:** revert commit 7a7114f (one optional field plus two template branches).
+
