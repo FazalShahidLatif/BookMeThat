@@ -211,15 +211,80 @@
     {
       "id": "M-017",
       "title": "Biweekly: verify affiliate clicks and sitemap",
-      "column": "Backlog",
+      "column": "This Week",
       "priority": "high",
       "key": "tracking",
       "cadence": "biweekly",
       "acceptance": "GA4 affiliate_click events arriving; sitemap 75 URLs; no broken affiliate links.",
-      "notes": "Test one click per offer cluster.",
+      "notes": "Test one click per offer cluster. Link/sitemap fix completed 2026-12-15: 10+ dead affiliate links replaced with /go tunnels; static build sanitizer added; live/build sitemap 75; /go/ektatraveling now 200 to World Nomads. GA4 service-account query 2026-12-01..15 returned 0 affiliate_click events; rescheduled to 2026-12-20 and decoupled from the weekly dashboard so the GSC/affiliate diagnosis can run.",
       "created": "2026-12-08",
-      "due": "2026-12-13",
+      "due": "2026-12-20",
       "week": "2026-12-07"
+    },
+    {
+      "id": "M-018",
+      "title": "Weekly: update monetization dashboard",
+      "column": "This Week",
+      "priority": "high",
+      "key": "dash",
+      "cadence": "weekly",
+      "acceptance": "Dashboard updated with GSC/GA4/affiliate clicks, bookings, commission, revenue, CTR, position.",
+      "notes": "Use docs/monetization-dashboard.csv.",
+      "created": "2026-12-14",
+      "due": "2026-12-20",
+      "week": "2026-12-14"
+    },
+    {
+      "id": "M-019",
+      "title": "Weekly: review GSC + affiliate dashboard and diagnose",
+      "column": "This Week",
+      "priority": "high",
+      "key": "review",
+      "cadence": "weekly",
+      "acceptance": "Three-case diagnosis written: impressions/no clicks, clicks/no bookings, neither.",
+      "notes": "If no clicks, check indexation/ranking/CTR. If clicks but no bookings, check offer/CTA.",
+      "created": "2026-12-14",
+      "due": "2026-12-20",
+      "week": "2026-12-14"
+    },
+    {
+      "id": "M-020",
+      "title": "Weekly: improve one money page (one CTA/offer fix)",
+      "column": "This Week",
+      "priority": "high",
+      "key": "one",
+      "cadence": "weekly",
+      "acceptance": "One money page has a documented change and is live/canonical.",
+      "notes": "Pick the highest-impression active page first.",
+      "created": "2026-12-14",
+      "due": "2026-12-20",
+      "week": "2026-12-14"
+    },
+    {
+      "id": "M-021",
+      "title": "Weekly: add one internal link to a money page",
+      "column": "This Week",
+      "priority": "medium",
+      "key": "link",
+      "cadence": "weekly",
+      "acceptance": "One relevant internal link is live from a supporting page to a money page.",
+      "notes": "Use existing hub/article related blocks.",
+      "created": "2026-12-14",
+      "due": "2026-12-20",
+      "week": "2026-12-14"
+    },
+    {
+      "id": "M-022",
+      "title": "Weekly: log actions and expected effect",
+      "column": "This Week",
+      "priority": "low",
+      "key": "log",
+      "cadence": "weekly",
+      "acceptance": "Dashboard action row updated with the change and expected effect.",
+      "notes": "Keep the next review honest.",
+      "created": "2026-12-14",
+      "due": "2026-12-20",
+      "week": "2026-12-14"
     }
   ]
 }

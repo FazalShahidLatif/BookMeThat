@@ -1,14 +1,12 @@
 # BookMeThat Monetization Board
 
-Generated: 2026-12-08  
-Week: 2026-12-07  
+Generated: 2026-12-15  
+Week: 2026-12-14  
 
 ## Backlog
 
 - **[M-015]** Biweekly: add/upgrade one money page or cluster (high, due 2026-12-13)
   - Acceptance: New/updated money page is live, canonical, in sitemap, with CTA and tracking.
-- **[M-017]** Biweekly: verify affiliate clicks and sitemap (high, due 2026-12-13)
-  - Acceptance: GA4 affiliate_click events arriving; sitemap 75 URLs; no broken affiliate links.
 - **[M-007]** Add quick-verdict table to Localrent Georgia review (high, due 2026-12-15)
   - Acceptance: Georgia review has a quick-verdict table with Localrent/EconomyBookings and a CTA.
 - **[M-008]** Add CTAs to eSIM Europe/USA/Italy pages (high, due 2026-12-18)
@@ -32,11 +30,23 @@ Week: 2026-12-07
   - Acceptance: Three-case diagnosis written: impressions/no clicks, clicks/no bookings, neither.
 - **[M-012]** Weekly: improve one money page (one CTA/offer fix) (high, due 2026-12-13)
   - Acceptance: One money page has a documented change and is live/canonical.
+- **[M-017]** Biweekly: verify affiliate clicks and sitemap (high, due 2026-12-20)
+  - Acceptance: GA4 affiliate_click events arriving; sitemap 75 URLs; no broken affiliate links.
+- **[M-018]** Weekly: update monetization dashboard (high, due 2026-12-20)
+  - Acceptance: Dashboard updated with GSC/GA4/affiliate clicks, bookings, commission, revenue, CTR, position.
+- **[M-019]** Weekly: review GSC + affiliate dashboard and diagnose (high, due 2026-12-20)
+  - Acceptance: Three-case diagnosis written: impressions/no clicks, clicks/no bookings, neither.
+- **[M-020]** Weekly: improve one money page (one CTA/offer fix) (high, due 2026-12-20)
+  - Acceptance: One money page has a documented change and is live/canonical.
 - **[M-004]** Add one internal link per money page (medium, due 2026-12-11)
   - Acceptance: Each Tier 1 page has at least one internal link from a related page; links live.
 - **[M-013]** Weekly: add one internal link to a money page (medium, due 2026-12-13)
   - Acceptance: One relevant internal link is live from a supporting page to a money page.
+- **[M-021]** Weekly: add one internal link to a money page (medium, due 2026-12-20)
+  - Acceptance: One relevant internal link is live from a supporting page to a money page.
 - **[M-014]** Weekly: log actions and expected effect (low, due 2026-12-13)
+  - Acceptance: Dashboard action row updated with the change and expected effect.
+- **[M-022]** Weekly: log actions and expected effect (low, due 2026-12-20)
   - Acceptance: Dashboard action row updated with the change and expected effect.
 
 ## In Progress
