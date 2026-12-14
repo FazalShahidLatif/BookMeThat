@@ -1,0 +1,3635 @@
+{
+  "property": "514028007",
+  "stream_measurement_id": "G-W3YTBFV1LS",
+  "host_filter": "bookmethat.com",
+  "end_date": "2026-12-14",
+  "windows": {
+    "7d": {
+      "sessions": "2",
+      "totalUsers": "1",
+      "screenPageViews": "2",
+      "bounceRate": "0",
+      "averageSessionDuration": "440.642275",
+      "engagementRate": "1",
+      "eventsPerSession": "4",
+      "_views_per_session": 1.0
+    },
+    "28d": {
+      "sessions": "6",
+      "totalUsers": "5",
+      "screenPageViews": "7",
+      "bounceRate": "0",
+      "averageSessionDuration": "181.4899865",
+      "engagementRate": "1",
+      "eventsPerSession": "5.166666666666667",
+      "_views_per_session": 1.167
+    },
+    "90d": {
+      "sessions": "135",
+      "totalUsers": "129",
+      "screenPageViews": "187",
+      "bounceRate": "0.71851851851851856",
+      "averageSessionDuration": "21.077908777777775",
+      "engagementRate": "0.2814814814814815",
+      "eventsPerSession": "4.7333333333333334",
+      "_views_per_session": 1.385
+    }
+  },
+  "pages_90d": [
+    {
+      "dims": [
+        "/"
+      ],
+      "metrics": {
+        "sessions": "50",
+        "totalUsers": "46",
+        "screenPageViews": "57",
+        "bounceRate": "0.48",
+        "averageSessionDuration": "24.043620119999996",
+        "engagementRate": "0.52",
+        "eventsPerSession": "3.54"
+      }
+    },
+    {
+      "dims": [
+        "/best-esim-usa"
+      ],
+      "metrics": {
+        "sessions": "13",
+        "totalUsers": "13",
+        "screenPageViews": "23",
+        "bounceRate": "0.23076923076923078",
+        "averageSessionDuration": "11.327591076923078",
+        "engagementRate": "0.76923076923076927",
+        "eventsPerSession": "4.3076923076923075"
+      }
+    },
+    {
+      "dims": [
+        "/luggage-storage-radical-storage-guide"
+      ],
+      "metrics": {
+        "sessions": "7",
+        "totalUsers": "7",
+        "screenPageViews": "10",
+        "bounceRate": "0.42857142857142855",
+        "averageSessionDuration": "9.537724714285714",
+        "engagementRate": "0.5714285714285714",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/viator-vs-getyourguide-vs-klook"
+      ],
+      "metrics": {
+        "sessions": "6",
+        "totalUsers": "6",
+        "screenPageViews": "6",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.9253483333333334",
+        "engagementRate": "0",
+        "eventsPerSession": "3.5"
+      }
+    },
+    {
+      "dims": [
+        "/car-rental"
+      ],
+      "metrics": {
+        "sessions": "5",
+        "totalUsers": "5",
+        "screenPageViews": "4",
+        "bounceRate": "0.4",
+        "averageSessionDuration": "20.555314799999998",
+        "engagementRate": "0.6",
+        "eventsPerSession": "2.8"
+      }
+    },
+    {
+      "dims": [
+        "/esim"
+      ],
+      "metrics": {
+        "sessions": "5",
+        "totalUsers": "5",
+        "screenPageViews": "5",
+        "bounceRate": "0.2",
+        "averageSessionDuration": "7.3939104",
+        "engagementRate": "0.8",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/discovercars-vs-localrent-vs-economybookings"
+      ],
+      "metrics": {
+        "sessions": "4",
+        "totalUsers": "4",
+        "screenPageViews": "3",
+        "bounceRate": "0.75",
+        "averageSessionDuration": "6.2627085000000005",
+        "engagementRate": "0.25",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/localrent-car-hire-secrets-balkans-georgia"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "3",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.0388226666666664",
+        "engagementRate": "0",
+        "eventsPerSession": "4.333333333333333"
+      }
+    },
+    {
+      "dims": [
+        "/localrent-cars-review-no-credit-card-deposits"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "3",
+        "bounceRate": "0.33333333333333331",
+        "averageSessionDuration": "5.378913",
+        "engagementRate": "0.66666666666666663",
+        "eventsPerSession": "6"
+      }
+    },
+    {
+      "dims": [
+        "/localrent-georgia-tbilisi-car-rental-reviews-model"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "3",
+        "bounceRate": "0.33333333333333331",
+        "averageSessionDuration": "2.9624686666666666",
+        "engagementRate": "0.66666666666666663",
+        "eventsPerSession": "3.6666666666666665"
+      }
+    },
+    {
+      "dims": [
+        "/planner"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "3",
+        "bounceRate": "0.66666666666666663",
+        "averageSessionDuration": "7.1638386666666669",
+        "engagementRate": "0.33333333333333331",
+        "eventsPerSession": "3.6666666666666665"
+      }
+    },
+    {
+      "dims": [
+        "/safetywing-vs-world-nomads-heymondo"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "3",
+        "bounceRate": "0.33333333333333331",
+        "averageSessionDuration": "4.1110833333333332",
+        "engagementRate": "0.66666666666666663",
+        "eventsPerSession": "4.333333333333333"
+      }
+    },
+    {
+      "dims": [
+        "/ultimate-global-travel-connectivity-blueprint"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "3",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.9700450000000003",
+        "engagementRate": "0",
+        "eventsPerSession": "3.3333333333333335"
+      }
+    },
+    {
+      "dims": [
+        "/yesim-mobile-deep-dive-review-unlimited-data"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "5",
+        "bounceRate": "0.33333333333333331",
+        "averageSessionDuration": "24.094652333333332",
+        "engagementRate": "0.66666666666666663",
+        "eventsPerSession": "6"
+      }
+    },
+    {
+      "dims": [
+        "/cheap-regional-esim-southeat-asia-europe"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.2487285",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/faq"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.861464",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/gettransfer-airport-chauffeurs-bidding-guide"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.6944435",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/international-ground-logistics-car-rental-transfers"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.7721385",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/qeeq-car-rental-price-drop-protection-secrets"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "1",
+        "screenPageViews": "3",
+        "bounceRate": "0.5",
+        "averageSessionDuration": "0.962235",
+        "engagementRate": "0.5",
+        "eventsPerSession": "2"
+      }
+    },
+    {
+      "dims": [
+        "/road-trip-budget-car-scooter-rental-comparison"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.6753375",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/smart-jetsetter-booking-savings-compensation-playbook"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "0.5",
+        "averageSessionDuration": "24.938029500000003",
+        "engagementRate": "0.5",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "/terms"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "0.5",
+        "averageSessionDuration": "417.0152985",
+        "engagementRate": "0.5",
+        "eventsPerSession": "3.5"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-operational-blueprint"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.0127715",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/utm"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.5656195",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/about"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "3.6e-05",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/ai-seo"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.302783",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/best-regional-esim-southeast-asia-saily-tour"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.45892",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/car-rental-insurance-excess-counter-hacks"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "/challenge"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.226219",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/claiming-flight-reimbursement-us-dot-vs-eu261"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.900719",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/contact"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.552294",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/digital-nomad-armor-banking-vpn-insurance-blueprint"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.94605",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/drimsim-vs-airalo-saily-esim-roaming"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.977606",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/flight-canceled-terminal-emergency-action-plan"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.295207",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/flight-delay-cancellation-refund-chargeback-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.427552",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/flight-delay-compensation-compensair-airhelp"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.869648",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/flights"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "6.826845",
+        "engagementRate": "1",
+        "eventsPerSession": "2"
+      }
+    },
+    {
+      "dims": [
+        "/freelance-business-global-banking-while-traveling"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.128168",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/go/bikesbooking"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "4.746636",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/go/economybookings"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "3.607675",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/go/localrent"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "2.180595",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/go/searadar"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "0.000547",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/go/yesim"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "6.646272",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/heatmap"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.860941",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/how-to-withdraw-foreign-currency-cash-with-zero-fees"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.199864",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/japan-rail-pass-2026-worth-it-calculator"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.031243",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/keep-home-number-active-abroad-otp-sms-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.847997",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/nordvpn-travel-security-airport-wifi-geo-arbitrage"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.103145",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/privacy"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "/renting-cars-montenegro-greece-georgia-safety"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.503746",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/saily-vs-airalo-esim-speed-performance-test"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "2.974822",
+        "engagementRate": "1",
+        "eventsPerSession": "1"
+      }
+    },
+    {
+      "dims": [
+        "/step-by-step-esim-installation-manual"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.880334",
+        "engagementRate": "0",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "/travel-medical-insurance-comparison-ekta-nomads"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "3.897358",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-destination-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.662233",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-esim-growth-loop"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.883614",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-rpm-masterclass"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "9.154161",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-tech-automation"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.626031",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/wise-vs-revolut-multi-currency-travel-card-fees"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.594008",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/world-nomads-adventure-travel-insurance-unbiased-review"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "3"
+      }
+    }
+  ],
+  "pages_28d": [
+    {
+      "dims": [
+        "/"
+      ],
+      "metrics": {
+        "sessions": "4",
+        "totalUsers": "4",
+        "screenPageViews": "4",
+        "bounceRate": "0",
+        "averageSessionDuration": "49.87200425",
+        "engagementRate": "1",
+        "eventsPerSession": "4.75"
+      }
+    },
+    {
+      "dims": [
+        "/luggage-storage-radical-storage-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "8.167352",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/terms"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "828.704852",
+        "engagementRate": "1",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "/yesim-mobile-deep-dive-review-unlimited-data"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "52.579698",
+        "engagementRate": "1",
+        "eventsPerSession": "5"
+      }
+    }
+  ],
+  "devices_90d": [
+    {
+      "dims": [
+        "desktop",
+        "/"
+      ],
+      "metrics": {
+        "sessions": "37",
+        "totalUsers": "33",
+        "screenPageViews": "42",
+        "bounceRate": "0.59459459459459463",
+        "averageSessionDuration": "27.9601785945946",
+        "engagementRate": "0.40540540540540543",
+        "eventsPerSession": "3.9729729729729728"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/best-esim-usa"
+      ],
+      "metrics": {
+        "sessions": "9",
+        "totalUsers": "9",
+        "screenPageViews": "14",
+        "bounceRate": "0.22222222222222221",
+        "averageSessionDuration": "12.022279555555556",
+        "engagementRate": "0.77777777777777779",
+        "eventsPerSession": "4.4444444444444446"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/"
+      ],
+      "metrics": {
+        "sessions": "8",
+        "totalUsers": "8",
+        "screenPageViews": "8",
+        "bounceRate": "0.25",
+        "averageSessionDuration": "1.658073125",
+        "engagementRate": "0.75",
+        "eventsPerSession": "1.75"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/"
+      ],
+      "metrics": {
+        "sessions": "5",
+        "totalUsers": "5",
+        "screenPageViews": "7",
+        "bounceRate": "0",
+        "averageSessionDuration": "30.8779626",
+        "engagementRate": "1",
+        "eventsPerSession": "3.2"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/best-esim-usa"
+      ],
+      "metrics": {
+        "sessions": "5",
+        "totalUsers": "5",
+        "screenPageViews": "8",
+        "bounceRate": "0",
+        "averageSessionDuration": "7.0977599999999992",
+        "engagementRate": "1",
+        "eventsPerSession": "2.4"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/luggage-storage-radical-storage-guide"
+      ],
+      "metrics": {
+        "sessions": "4",
+        "totalUsers": "4",
+        "screenPageViews": "7",
+        "bounceRate": "0.25",
+        "averageSessionDuration": "12.036061499999999",
+        "engagementRate": "0.75",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/viator-vs-getyourguide-vs-klook"
+      ],
+      "metrics": {
+        "sessions": "4",
+        "totalUsers": "4",
+        "screenPageViews": "4",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.129964",
+        "engagementRate": "0",
+        "eventsPerSession": "3.5"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/car-rental"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "2",
+        "bounceRate": "0.33333333333333331",
+        "averageSessionDuration": "32.234257",
+        "engagementRate": "0.66666666666666663",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/discovercars-vs-localrent-vs-economybookings"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "2",
+        "bounceRate": "0.66666666666666663",
+        "averageSessionDuration": "6.4377953333333338",
+        "engagementRate": "0.33333333333333331",
+        "eventsPerSession": "4.666666666666667"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/localrent-car-hire-secrets-balkans-georgia"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.2925895",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/yesim-mobile-deep-dive-review-unlimited-data"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "4",
+        "bounceRate": "0",
+        "averageSessionDuration": "33.9366115",
+        "engagementRate": "1",
+        "eventsPerSession": "7"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/esim"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "0",
+        "averageSessionDuration": "7.147373",
+        "engagementRate": "1",
+        "eventsPerSession": "6.5"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/luggage-storage-radical-storage-guide"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "0.5",
+        "averageSessionDuration": "6.6170015",
+        "engagementRate": "0.5",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/qeeq-car-rental-price-drop-protection-secrets"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "1",
+        "screenPageViews": "3",
+        "bounceRate": "0.5",
+        "averageSessionDuration": "0.962235",
+        "engagementRate": "0.5",
+        "eventsPerSession": "2"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/esim"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "0.5",
+        "averageSessionDuration": "1.5708564999999999",
+        "engagementRate": "0.5",
+        "eventsPerSession": "2.5"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/faq"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.861464",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/planner"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.437235",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/cheap-regional-esim-southeat-asia-europe"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.377604",
+        "engagementRate": "0",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/digital-nomad-armor-banking-vpn-insurance-blueprint"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.94605",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/esim"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "19.533093",
+        "engagementRate": "1",
+        "eventsPerSession": "2"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/flights"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "6.826845",
+        "engagementRate": "1",
+        "eventsPerSession": "2"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/gettransfer-airport-chauffeurs-bidding-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.013207",
+        "engagementRate": "0",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/international-ground-logistics-car-rental-transfers"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.919038",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/localrent-cars-review-no-credit-card-deposits"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "4.046698",
+        "engagementRate": "1",
+        "eventsPerSession": "13"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/localrent-georgia-tbilisi-car-rental-reviews-model"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "4.75825",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/planner"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "6.617046",
+        "engagementRate": "1",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/road-trip-budget-car-scooter-rental-comparison"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "1.764761",
+        "engagementRate": "0",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/safetywing-vs-world-nomads-heymondo"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "4.581238",
+        "engagementRate": "1",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/smart-jetsetter-booking-savings-compensation-playbook"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "43.583111",
+        "engagementRate": "1",
+        "eventsPerSession": "2"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/step-by-step-esim-installation-manual"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.880334",
+        "engagementRate": "0",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/terms"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "828.704852",
+        "engagementRate": "1",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/travelpayouts-operational-blueprint"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.750682",
+        "engagementRate": "0",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/ultimate-global-travel-connectivity-blueprint"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.89343",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/utm"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.228562",
+        "engagementRate": "0",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/viator-vs-getyourguide-vs-klook"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "desktop",
+        "/world-nomads-adventure-travel-insurance-unbiased-review"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/car-rental"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.939821",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/localrent-cars-review-no-credit-card-deposits"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "9.33558",
+        "engagementRate": "1",
+        "eventsPerSession": "1"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/localrent-georgia-tbilisi-car-rental-reviews-model"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "0",
+        "engagementRate": "1",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/safetywing-vs-world-nomads-heymondo"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "0.28322",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/ultimate-global-travel-connectivity-blueprint"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "2"
+      }
+    },
+    {
+      "dims": [
+        "mobile",
+        "/viator-vs-getyourguide-vs-klook"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.032234",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/about"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "3.6e-05",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/ai-seo"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.302783",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/best-esim-usa"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.569368",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/best-regional-esim-southeast-asia-saily-tour"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.45892",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/car-rental"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "2.133982",
+        "engagementRate": "1",
+        "eventsPerSession": "1"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/car-rental-insurance-excess-counter-hacks"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/challenge"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.226219",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/cheap-regional-esim-southeat-asia-europe"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.119853",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/claiming-flight-reimbursement-us-dot-vs-eu261"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.900719",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/contact"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.552294",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/discovercars-vs-localrent-vs-economybookings"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.737448",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/drimsim-vs-airalo-saily-esim-roaming"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.977606",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/flight-canceled-terminal-emergency-action-plan"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.295207",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/flight-delay-cancellation-refund-chargeback-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.427552",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/flight-delay-compensation-compensair-airhelp"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.869648",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/freelance-business-global-banking-while-traveling"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.128168",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/gettransfer-airport-chauffeurs-bidding-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "6.37568",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/go/bikesbooking"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "4.746636",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/go/economybookings"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "3.607675",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/go/localrent"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "2.180595",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/go/searadar"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "0.000547",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/go/yesim"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "6.646272",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/heatmap"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.860941",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/how-to-withdraw-foreign-currency-cash-with-zero-fees"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.199864",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/international-ground-logistics-car-rental-transfers"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.625239",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/japan-rail-pass-2026-worth-it-calculator"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.031243",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/keep-home-number-active-abroad-otp-sms-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.847997",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/localrent-car-hire-secrets-balkans-georgia"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.531289",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/localrent-cars-review-no-credit-card-deposits"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.754461",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/localrent-georgia-tbilisi-car-rental-reviews-model"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.129156",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/luggage-storage-radical-storage-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.385824",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/nordvpn-travel-security-airport-wifi-geo-arbitrage"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.103145",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/privacy"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/renting-cars-montenegro-greece-georgia-safety"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.503746",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/road-trip-budget-car-scooter-rental-comparison"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.585914",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/safetywing-vs-world-nomads-heymondo"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.468792",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/saily-vs-airalo-esim-speed-performance-test"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "2.974822",
+        "engagementRate": "1",
+        "eventsPerSession": "1"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/smart-jetsetter-booking-savings-compensation-playbook"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "6.292948",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/terms"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.325745",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/travel-medical-insurance-comparison-ekta-nomads"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "0",
+        "averageSessionDuration": "3.897358",
+        "engagementRate": "1",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/travelpayouts-destination-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.662233",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/travelpayouts-esim-growth-loop"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.883614",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/travelpayouts-operational-blueprint"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.274861",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/travelpayouts-rpm-masterclass"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "9.154161",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/travelpayouts-tech-automation"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.626031",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/ultimate-global-travel-connectivity-blueprint"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.016705",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/utm"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.902677",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/wise-vs-revolut-multi-currency-travel-card-fees"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.594008",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "smart tv",
+        "/yesim-mobile-deep-dive-review-unlimited-data"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.410734",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    }
+  ],
+  "scroll_90d": [
+    {
+      "dims": [
+        "/"
+      ],
+      "metrics": {
+        "eventCount": "18"
+      }
+    },
+    {
+      "dims": [
+        "/best-esim-usa"
+      ],
+      "metrics": {
+        "eventCount": "7"
+      }
+    },
+    {
+      "dims": [
+        "/luggage-storage-radical-storage-guide"
+      ],
+      "metrics": {
+        "eventCount": "6"
+      }
+    },
+    {
+      "dims": [
+        "/planner"
+      ],
+      "metrics": {
+        "eventCount": "3"
+      }
+    },
+    {
+      "dims": [
+        "/viator-vs-getyourguide-vs-klook"
+      ],
+      "metrics": {
+        "eventCount": "3"
+      }
+    },
+    {
+      "dims": [
+        "/yesim-mobile-deep-dive-review-unlimited-data"
+      ],
+      "metrics": {
+        "eventCount": "3"
+      }
+    },
+    {
+      "dims": [
+        "/cheap-regional-esim-southeat-asia-europe"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/discovercars-vs-localrent-vs-economybookings"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/faq"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/gettransfer-airport-chauffeurs-bidding-guide"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/international-ground-logistics-car-rental-transfers"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/localrent-car-hire-secrets-balkans-georgia"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/localrent-georgia-tbilisi-car-rental-reviews-model"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/road-trip-budget-car-scooter-rental-comparison"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/smart-jetsetter-booking-savings-compensation-playbook"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-operational-blueprint"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/ultimate-global-travel-connectivity-blueprint"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/utm"
+      ],
+      "metrics": {
+        "eventCount": "2"
+      }
+    },
+    {
+      "dims": [
+        "/about"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/ai-seo"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/best-regional-esim-southeast-asia-saily-tour"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/car-rental"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/challenge"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/claiming-flight-reimbursement-us-dot-vs-eu261"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/contact"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/digital-nomad-armor-banking-vpn-insurance-blueprint"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/drimsim-vs-airalo-saily-esim-roaming"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/esim"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/flight-canceled-terminal-emergency-action-plan"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/flight-delay-cancellation-refund-chargeback-guide"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/flight-delay-compensation-compensair-airhelp"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/freelance-business-global-banking-while-traveling"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/go/bikesbooking"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/go/economybookings"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/go/localrent"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/go/searadar"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/go/yesim"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/heatmap"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/how-to-withdraw-foreign-currency-cash-with-zero-fees"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/japan-rail-pass-2026-worth-it-calculator"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/keep-home-number-active-abroad-otp-sms-guide"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/localrent-cars-review-no-credit-card-deposits"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/nordvpn-travel-security-airport-wifi-geo-arbitrage"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/renting-cars-montenegro-greece-georgia-safety"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/safetywing-vs-world-nomads-heymondo"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/step-by-step-esim-installation-manual"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/terms"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/travel-medical-insurance-comparison-ekta-nomads"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-destination-guide"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-esim-growth-loop"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-rpm-masterclass"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-tech-automation"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    },
+    {
+      "dims": [
+        "/wise-vs-revolut-multi-currency-travel-card-fees"
+      ],
+      "metrics": {
+        "eventCount": "1"
+      }
+    }
+  ],
+  "scroll_28d": [
+    {
+      "dims": [
+        "/"
+      ],
+      "metrics": {
+        "eventCount": "3"
+      }
+    }
+  ],
+  "affiliate_90d": [],
+  "affiliate_28d": [],
+  "click_90d": [
+    {
+      "dims": [
+        "/localrent-cars-review-no-credit-card-deposits"
+      ],
+      "metrics": {
+        "eventCount": "12"
+      }
+    },
+    {
+      "dims": [
+        "/safetywing-vs-world-nomads-heymondo"
+      ],
+      "metrics": {
+        "eventCount": "6"
+      }
+    },
+    {
+      "dims": [
+        "/discovercars-vs-localrent-vs-economybookings"
+      ],
+      "metrics": {
+        "eventCount": "5"
+      }
+    },
+    {
+      "dims": [
+        "/esim"
+      ],
+      "metrics": {
+        "eventCount": "5"
+      }
+    }
+  ],
+  "click_28d": [],
+  "landing_90d": [
+    {
+      "dims": [
+        "/"
+      ],
+      "metrics": {
+        "sessions": "41",
+        "totalUsers": "38",
+        "screenPageViews": "71",
+        "bounceRate": "0.53658536585365857",
+        "averageSessionDuration": "19.372441317073172",
+        "engagementRate": "0.46341463414634149",
+        "eventsPerSession": "5.024390243902439"
+      }
+    },
+    {
+      "dims": [
+        "/best-esim-usa"
+      ],
+      "metrics": {
+        "sessions": "8",
+        "totalUsers": "8",
+        "screenPageViews": "15",
+        "bounceRate": "0.375",
+        "averageSessionDuration": "13.65806425",
+        "engagementRate": "0.625",
+        "eventsPerSession": "5.5"
+      }
+    },
+    {
+      "dims": [
+        "/viator-vs-getyourguide-vs-klook"
+      ],
+      "metrics": {
+        "sessions": "6",
+        "totalUsers": "6",
+        "screenPageViews": "6",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.9253483333333334",
+        "engagementRate": "0",
+        "eventsPerSession": "3.5"
+      }
+    },
+    {
+      "dims": [
+        "/luggage-storage-radical-storage-guide"
+      ],
+      "metrics": {
+        "sessions": "4",
+        "totalUsers": "4",
+        "screenPageViews": "5",
+        "bounceRate": "0.75",
+        "averageSessionDuration": "34.50399975",
+        "engagementRate": "0.25",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/discovercars-vs-localrent-vs-economybookings"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "3",
+        "bounceRate": "1",
+        "averageSessionDuration": "6.393511",
+        "engagementRate": "0",
+        "eventsPerSession": "4.333333333333333"
+      }
+    },
+    {
+      "dims": [
+        "/localrent-car-hire-secrets-balkans-georgia"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "3",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.0388226666666664",
+        "engagementRate": "0",
+        "eventsPerSession": "4.333333333333333"
+      }
+    },
+    {
+      "dims": [
+        "/localrent-georgia-tbilisi-car-rental-reviews-model"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "7",
+        "bounceRate": "0.33333333333333331",
+        "averageSessionDuration": "12.880772333333333",
+        "engagementRate": "0.66666666666666663",
+        "eventsPerSession": "14.666666666666666"
+      }
+    },
+    {
+      "dims": [
+        "/ultimate-global-travel-connectivity-blueprint"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "3",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.9700450000000003",
+        "engagementRate": "0",
+        "eventsPerSession": "3.3333333333333335"
+      }
+    },
+    {
+      "dims": [
+        "/yesim-mobile-deep-dive-review-unlimited-data"
+      ],
+      "metrics": {
+        "sessions": "3",
+        "totalUsers": "3",
+        "screenPageViews": "7",
+        "bounceRate": "0.33333333333333331",
+        "averageSessionDuration": "201.894122",
+        "engagementRate": "0.66666666666666663",
+        "eventsPerSession": "6.666666666666667"
+      }
+    },
+    {
+      "dims": [
+        "(not set)"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "0",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "1.5"
+      }
+    },
+    {
+      "dims": [
+        "/car-rental"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.0460705",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/cheap-regional-esim-southeat-asia-europe"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.2487285",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/esim"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "3",
+        "bounceRate": "0.5",
+        "averageSessionDuration": "5.899096",
+        "engagementRate": "0.5",
+        "eventsPerSession": "6"
+      }
+    },
+    {
+      "dims": [
+        "/faq"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.861464",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/gettransfer-airport-chauffeurs-bidding-guide"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.6944435",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/international-ground-logistics-car-rental-transfers"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.7721385",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/planner"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.437235",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/road-trip-budget-car-scooter-rental-comparison"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.6753375",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/terms"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "0.5",
+        "averageSessionDuration": "417.0152985",
+        "engagementRate": "0.5",
+        "eventsPerSession": "3.5"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-operational-blueprint"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.0127715",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/utm"
+      ],
+      "metrics": {
+        "sessions": "2",
+        "totalUsers": "2",
+        "screenPageViews": "2",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.5656195",
+        "engagementRate": "0",
+        "eventsPerSession": "4.5"
+      }
+    },
+    {
+      "dims": [
+        "/about"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "2",
+        "bounceRate": "0",
+        "averageSessionDuration": "6.909094",
+        "engagementRate": "1",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "/ai-seo"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.302783",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/best-regional-esim-southeast-asia-saily-tour"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.45892",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/car-rental-insurance-excess-counter-hacks"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "/challenge"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.226219",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/claiming-flight-reimbursement-us-dot-vs-eu261"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.900719",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/contact"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.552294",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/digital-nomad-armor-banking-vpn-insurance-blueprint"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.94605",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/drimsim-vs-airalo-saily-esim-roaming"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.977606",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/flight-canceled-terminal-emergency-action-plan"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.295207",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/flight-delay-cancellation-refund-chargeback-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.427552",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/flight-delay-compensation-compensair-airhelp"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.869648",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/freelance-business-global-banking-while-traveling"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.128168",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/go/bikesbooking"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "2",
+        "bounceRate": "0",
+        "averageSessionDuration": "6.05682",
+        "engagementRate": "1",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "/go/economybookings"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "2",
+        "bounceRate": "0",
+        "averageSessionDuration": "3.820833",
+        "engagementRate": "1",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "/go/localrent"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "2",
+        "bounceRate": "0",
+        "averageSessionDuration": "4.314577",
+        "engagementRate": "1",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "/go/searadar"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "2",
+        "bounceRate": "0",
+        "averageSessionDuration": "4.616142",
+        "engagementRate": "1",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "/go/yesim"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "2",
+        "bounceRate": "0",
+        "averageSessionDuration": "6.646665",
+        "engagementRate": "1",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "/heatmap"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.860941",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/how-to-withdraw-foreign-currency-cash-with-zero-fees"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.199864",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/japan-rail-pass-2026-worth-it-calculator"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.031243",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/keep-home-number-active-abroad-otp-sms-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.847997",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/localrent-cars-review-no-credit-card-deposits"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.754461",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/nordvpn-travel-security-airport-wifi-geo-arbitrage"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "4.103145",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/privacy"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "3"
+      }
+    },
+    {
+      "dims": [
+        "/qeeq-car-rental-price-drop-protection-secrets"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "2"
+      }
+    },
+    {
+      "dims": [
+        "/renting-cars-montenegro-greece-georgia-safety"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.503746",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/safetywing-vs-world-nomads-heymondo"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "7.468792",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/smart-jetsetter-booking-savings-compensation-playbook"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "6.292948",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/step-by-step-esim-installation-manual"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "3.880334",
+        "engagementRate": "0",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "/travel-medical-insurance-comparison-ekta-nomads"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "2",
+        "bounceRate": "0",
+        "averageSessionDuration": "4.113948",
+        "engagementRate": "1",
+        "eventsPerSession": "5"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-destination-guide"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.662233",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-esim-growth-loop"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.883614",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-rpm-masterclass"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "9.154161",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/travelpayouts-tech-automation"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "2.626031",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/wise-vs-revolut-multi-currency-travel-card-fees"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "5.594008",
+        "engagementRate": "0",
+        "eventsPerSession": "4"
+      }
+    },
+    {
+      "dims": [
+        "/world-nomads-adventure-travel-insurance-unbiased-review"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "screenPageViews": "1",
+        "bounceRate": "1",
+        "averageSessionDuration": "0",
+        "engagementRate": "0",
+        "eventsPerSession": "3"
+      }
+    }
+  ],
+  "source_90d": [
+    {
+      "dims": [
+        "Direct"
+      ],
+      "metrics": {
+        "sessions": "117",
+        "totalUsers": "116",
+        "engagementRate": "0.25641025641025639",
+        "averageSessionDuration": "16.683500512820512"
+      }
+    },
+    {
+      "dims": [
+        "Organic Search"
+      ],
+      "metrics": {
+        "sessions": "15",
+        "totalUsers": "10",
+        "engagementRate": "0.46666666666666667",
+        "averageSessionDuration": "58.473354666666665"
+      }
+    },
+    {
+      "dims": [
+        "Organic Social"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "engagementRate": "1",
+        "averageSessionDuration": "16.447805"
+      }
+    },
+    {
+      "dims": [
+        "Referral"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "engagementRate": "0",
+        "averageSessionDuration": "0"
+      }
+    },
+    {
+      "dims": [
+        "Unassigned"
+      ],
+      "metrics": {
+        "sessions": "1",
+        "totalUsers": "1",
+        "engagementRate": "0",
+        "averageSessionDuration": "0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+page,sessions,users,pageviews,views_per_session,bounce_rate_pct,avg_session_duration_s,engagement_rate_pct,events_per_session,scroll_events_90d,scroll_events_per_session,desktop_sessions,mobile_sessions,smart_tv_sessions,desktop_bounce_pct,mobile_bounce_pct,desktop_avg_s,mobile_avg_s
+/,50,46,57,1.14,48.0,24.0,52.0,3.54,18,0.36,37,5,8,59.5,0.0,28.0,30.9
+/best-esim-usa,13,13,23,1.77,23.1,11.3,76.9,4.31,7,0.54,9,5,1,22.2,0.0,12.0,7.1
+/luggage-storage-radical-storage-guide,7,7,10,1.43,42.9,9.5,57.1,4.0,6,0.86,4,2,1,25.0,50.0,12.0,6.6
+/viator-vs-getyourguide-vs-klook,6,6,6,1.0,100.0,2.9,0.0,3.5,3,0.5,1,1,4,100.0,100.0,0.0,5.0
+/esim,5,5,5,1.0,20.0,7.4,80.0,4.0,1,0.2,1,2,2,0.0,0.0,19.5,7.1
+/car-rental,5,5,4,0.8,40.0,20.6,60.0,2.8,1,0.2,3,1,1,33.3,100.0,32.2,3.9
+/discovercars-vs-localrent-vs-economybookings,4,4,3,0.75,75.0,6.3,25.0,4.5,2,0.5,3,0,1,66.7,0.0,6.4,0.0
+/yesim-mobile-deep-dive-review-unlimited-data,3,3,5,1.67,33.3,24.1,66.7,6.0,3,1.0,2,0,1,0.0,0.0,33.9,0.0
+/localrent-car-hire-secrets-balkans-georgia,3,3,3,1.0,100.0,4.0,0.0,4.33,2,0.67,2,0,1,100.0,0.0,3.3,0.0
+/localrent-cars-review-no-credit-card-deposits,3,3,3,1.0,33.3,5.4,66.7,6.0,1,0.33,1,1,1,0.0,0.0,4.0,9.3
