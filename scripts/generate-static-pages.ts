@@ -24,6 +24,22 @@ if (!fs.existsSync(templatePath)) {
 
 const template = fs.readFileSync(templatePath, 'utf-8');
 
+function sanitizeStaticAffiliateContent(html: string): string {
+  return html
+    .replace(/https?:\/\/(?:www\.)?localrent\.tpk\.lu\/[a-zA-Z0-9_-]+/gi, '/go/localrent')
+    .replace(/https?:\/\/(?:www\.)?qeeq\.tpk\.lu\/[a-zA-Z0-9_-]+/gi, '/go/qeeq')
+    .replace(/https?:\/\/(?:www\.)?airhelp\.tpk\.lu\/[a-zA-Z0-9_-]+/gi, '/go/airhelp')
+    .replace(/https?:\/\/(?:www\.)?compensair\.tpk\.lu\/[a-zA-Z0-9_-]+/gi, '/go/compensair')
+    .replace(/https?:\/\/(?:www\.)?ektatraveling\.tpk\.lu\/[a-zA-Z0-9_-]+/gi, '/go/worldnomads')
+    .replace(/https?:\/\/tp\.media\/[rq]\?[^"\s]*(?:p=3297|promo_id=3297)[^"\s]*/gi, '/go/klook')
+    .replace(/https?:\/\/tp\.media\/[rq]\?[^"\s]*(?:p=3813|promo_id=3813)[^"\s]*/gi, '/go/expedia')
+    .replace(/https?:\/\/tp\.media\/[rq]\?[^"\s]*(?:p=3697|promo_id=3697)[^"\s]*/gi, '/go/wise')
+    .replace(/https?:\/\/tp\.media\/[rq]\?[^"\s]*(?:p=5328|promo_id=5328)[^"\s]*/gi, '/go/nordvpn')
+    .replace(/https?:\/\/tp\.media\/[rq]\?[^"\s]*(?:p=2377|promo_id=2377)[^"\s]*/gi, '/go/worldnomads')
+    .replace(/https?:\/\/tp\.media\/[rq]\?[^"\s]*(?:p=3801|promo_id=3801)[^"\s]*/gi, '/go/gocity');
+}
+
+
 
 
 const pages: Array<{ path: string; title: string; description: string; noindex?: boolean; content?: string }> = [
@@ -515,7 +531,7 @@ for (const art of ARTICLES) {
 
     content: `<h1>${art.title}</h1>
     ${atAGlanceHtml(art)}
-    ${art.content}
+    ${sanitizeStaticAffiliateContent(art.content)}
 
     ${relatedGuidesHtml(art)}`
 
@@ -585,7 +601,7 @@ for (const page of pages) {
 
     html = html.replace(
       /(<div id="root">)[\s\S]*?(<\/div>\s*<\/body>)/,
-      function (_m, openTag, close) { return openTag + '\n' + page.content + '\n' + close; }
+      function (_m, openTag, close) { return openTag + '\n' + sanitizeStaticAffiliateContent(page.content) + '\n' + close; }
     );
 
   }

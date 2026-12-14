@@ -458,7 +458,7 @@ async function startServer() {
       worldnomads: 'https://www.worldnomads.com/?affiliate=685596',
       wise: 'https://wise.com/?source=bookmethat',
       radicalstorage: 'https://radicalstorage.tpk.lu/Qm4b7jm0',
-      ektatraveling: 'https://ektatraveling.tpk.lu/2dmZqZZg'
+      ektatraveling: 'https://www.worldnomads.com/?affiliate=685596'
     };
 
     let targetUrl = affiliateMap[affiliateId] || affiliateMap[affiliateId.replace('-', '')];

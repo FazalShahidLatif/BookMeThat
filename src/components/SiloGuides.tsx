@@ -37,7 +37,7 @@ export function cleanAffiliateContentLinks(html: string): string {
     { regex: /https?:\/\/(?:www\.)?wegotrip\.tpk\.lu\/[a-zA-Z0-9_-]+/gi, replacement: "/go/wegotrip" },
     { regex: /https?:\/\/(?:www\.)?gocity\.tpk\.lu\/[a-zA-Z0-9_-]+/gi, replacement: "/go/gocity" },
     { regex: /https?:\/\/(?:www\.)?radicalstorage\.tpk\.lu\/[a-zA-Z0-9_-]+/gi, replacement: "/go/radicalstorage" },
-    { regex: /https?:\/\/(?:www\.)?ektatraveling\.tpk\.lu\/[a-zA-Z0-9_-]+/gi, replacement: "/go/ektatraveling" },
+    { regex: /https?:\/\/(?:www\.)?ektatraveling\.tpk\.lu\/[a-zA-Z0-9_-]+/gi, replacement: "/go/worldnomads" },
     { regex: /https?:\/\/tpk\.lu\/[a-zA-Z0-9_-]+/gi, replacement: "/go/travelpayouts" },
     
     // travelpayouts tp.media redirect formats (p=ID or promo_id=ID)

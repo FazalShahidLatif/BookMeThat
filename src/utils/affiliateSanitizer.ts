@@ -67,7 +67,7 @@ export function sanitizeAffiliateUrl(
       return 'https://radicalstorage.tpk.lu/Qm4b7jm0';
     }
     if (rawUrl.includes('p=3585') || rawUrl.includes('ektatraveling')) {
-      return 'https://ektatraveling.tpk.lu/2dmZqZZg';
+      return '/go/worldnomads';
     }
     if (rawUrl.includes('p=3813') || rawUrl.includes('promo_id=3813')) {
       return '/go/expedia';
@@ -175,7 +175,7 @@ export function generateValidAffiliateUrl(
     case 'ekta':
     case 'ektatraveling':
     case 'ekta traveling':
-      return `https://ektatraveling.tpk.lu/2dmZqZZg`;
+      return '/go/worldnomads';
 
     default:
       // Fallback network safety route

@@ -261,7 +261,7 @@ export const AFFILIATES: AffiliatePartner[] = [
     id: 'klook',
     name: 'Klook Experience Pass',
     category: 'booking',
-    url: 'https://tp.media/r?marker=685596&p=3297',
+    url: '/go/klook',
     description: 'Massive travel platform offering discount passes to the world\'s best theme parks, regional attractions, cultural tours, and high-speed rail lines.',
     benefits: ['Exclusive discount vouchers', 'Instant contactless digital passes', 'Access to global top attractions'],
     searchKeywords: ['cheap attraction tickets', 'Klook promo discount pass', 'book tours online'],
@@ -356,16 +356,6 @@ export const AFFILIATES: AffiliatePartner[] = [
     benefits: ['Secure localized luggage storage', 'Flat daily pricing structure', '$500 guarantee coverage per bag'],
     searchKeywords: ['luggage storage near me', 'leave baggage in train station', 'Radical Storage safe lock'],
     features: ['Fully vetted local partners (Angels)', 'No baggage weight or size limits', 'Fast QR-code drop off and collection']
-  },
-  {
-    id: 'ektatraveling',
-    name: 'Ekta Traveling Insurance',
-    category: 'utility',
-    url: 'https://ektatraveling.tpk.lu/2dmZqZZg',
-    description: 'Highly affordable international medical insurance covering PCR diagnostics, acute medical treatments, and global baggage loss protection.',
-    benefits: ['Full medical & baggage coverage safety', 'COVID-19 and illness coverage included', 'Instant digital certificate for visa centers'],
-    searchKeywords: ['cheap travel medical insurance', 'Ekta policy visa verification', 'affordable health cover abroad'],
-    features: ['Accepted by all global embassies', 'Baggage delay and loss reimbursement', 'Fast claim resolution procedures']
   },
   {
     id: 'callhippo',
