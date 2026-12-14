@@ -48,6 +48,7 @@ export const HUBS = {
   <li><a href="/step-by-step-esim-installation-manual">Step-by-step eSIM installation</a> — a hands-on setup guide.</li>
   <li><a href="/keep-home-number-active-abroad-otp-sms-guide">Keep your home number active</a> — bank 2FA and SMS strategies.</li>
   <li><a href="/nomad-esim-review">Nomad eSIM review</a> — long-stay and digital-nomad use.</li>
+  <li><a href="/calculators/esim-data-calculator">eSIM data calculator</a> — estimate your data need and plan size.</li>
   
   
   
@@ -115,6 +116,7 @@ export const HUBS = {
   <li><a href="/localrent-georgia-tbilisi-car-rental-reviews-model">Localrent in Georgia</a> — a real pickup and driving example.</li>
   <li><a href="/international-ground-logistics-car-rental-transfers">International ground logistics</a> — when to rent and when to take a transfer.</li>
   <li><a href="/renting-cars-montenegro-greece-georgia-safety">Montenegro, Greece &amp; Georgia checklist</a> — what to check before you book.</li>
+  <li><a href="/calculators">Free travel calculators</a> — EU261, eSIM data and car-vs-transfer estimators.</li>
 </ul>
 
 <h2>Compare car rental deals</h2>
@@ -207,6 +209,7 @@ export const HUBS = {
   <li><a href="/passenger-rights-north-america-asia-pacific-flights">Passenger rights beyond Europe</a> — rules in other regions.</li>
   <li><a href="/smart-jetsetter-booking-savings-compensation-playbook">Smart Jetsetter playbook</a> — booking, delay and claim strategy.</li>
   <li><a href="/expedia-hotel-flight-cart-bundling-hacks">Expedia bundling hacks</a> — when a package can change the claim.</li>
+  <li><a href="/calculators/eu261-compensation-calculator">EU261 compensation calculator</a> — check the standard band for your route and delay.</li>
 </ul>
 
 <h2>How we choose</h2>

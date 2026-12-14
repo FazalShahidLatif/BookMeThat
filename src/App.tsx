@@ -10,6 +10,9 @@ import { AFFILIATES, KEYWORD_CLUSTERS, DEAL_CARDS } from './data/affiliates';
 import { ARTICLES } from './data/articles';
 import InteractivePlanner from './components/InteractivePlanner';
 import ComparisonCalculators from './components/ComparisonCalculators';
+import CalculatorsHub from './components/CalculatorsHub';
+import EU261Calculator from './components/EU261Calculator';
+import ESIMDataCalculator from './components/ESIMDataCalculator';
 import SiloGuides from './components/SiloGuides';
 import AdsterraAd from './components/AdsterraAd';
 import LegalPages from './components/LegalPages';
@@ -23,15 +26,19 @@ import BrandLogo, { BrandIcon } from './components/BrandLogo';
 import OutboundClickTracker from './components/OutboundClickTracker';
 import HubGuide from './data/hubs';
 
-type ActiveTab = 'overview' | 'planner' | 'calculators' | 'guides' | 'legal' | 'heatmap' | 'faq' | 'quiz' | 'flightsRooms';
+type ActiveTab = 'overview' | 'planner' | 'calculators' | 'calculatorsHub' | 'eu261' | 'esimData' | 'carEsimCost' | 'guides' | 'legal' | 'heatmap' | 'faq' | 'quiz' | 'flightsRooms';
 type EdgeNode = 'fra' | 'nrt' | 'sfo' | 'sin' | 'lhr';
 type AppLanguage = 'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'ja' | 'ko' | 'th' | 'vi' | 'id' | 'da' | 'sv' | 'no' | 'fi' | 'pl' | 'nl' | 'ru' | 'zh' | 'ar';
 
 export default function App() {
   const currentPath = typeof window !== 'undefined' ? window.location.pathname : '/';
   const isEsimHub = currentPath === '/esim';
-  const isCarHub = currentPath === '/car-rental';
-  const isFlightsHub = currentPath === '/flights';
+    const isCarHub = currentPath === '/car-rental';
+    const isFlightsHub = currentPath === '/flights';
+    const isCalculatorsHub = currentPath === '/calculators';
+    const isEu261 = currentPath === '/calculators/eu261-compensation-calculator';
+    const isEsimData = currentPath === '/calculators/esim-data-calculator';
+    const isCarEsimCost = currentPath === '/calculators/car-esim-cost-estimator';
 
   const [activeTab, setActiveTab ] = useState<ActiveTab>('overview');
   const [appLanguage, setAppLanguage] = useState<AppLanguage>('en');
@@ -360,9 +367,25 @@ export default function App() {
           finalDesc = "Work out your trip costs and plan your itinerary — flights, hotels, car rentals, and more.";
           break;
         case 'calculators':
-          finalTitle = "eSIM & Car Rental Price Comparison | Which Is Cheaper?";
-                finalDesc = "Compare Saily, Airalo and Yesim data plans with Localrent, QEEQ and Auto Europe car hire — side by side, so you see the real cost.";
-          break;
+                  finalTitle = "eSIM & Car Rental Price Comparison | Which Is Cheaper?";
+                        finalDesc = "Compare Saily, Airalo and Yesim data plans with Localrent, QEEQ and Auto Europe car hire — side by side, so you see the real cost.";
+                  break;
+                case 'calculatorsHub':
+                  finalTitle = "Free Travel Calculators: EU261 & eSIM Data | BookMeThat";
+                  finalDesc = "Use free EU261, eSIM data and car/eSIM cost calculators to check compensation bands, data needs and trip costs before you book.";
+                  break;
+                case 'eu261':
+                  finalTitle = "EU261 Compensation Calculator | Estimate Your Claim | BookMeThat";
+                  finalDesc = "Estimate the standard EU261 compensation band for a delayed, canceled or denied-boarding flight using route distance, delay and cause.";
+                  break;
+                case 'esimData':
+                  finalTitle = "eSIM Data Calculator | Estimate Your Data Need | BookMeThat";
+                  finalDesc = "Estimate your eSIM data need by trip length, daily use, video and hotspot use, then compare the plan size to buy.";
+                  break;
+                case 'carEsimCost':
+                  finalTitle = "Car & eSIM Cost Estimator | BookMeThat";
+                  finalDesc = "Compare self-drive car hire with a private transfer and compare eSIM data costs across Saily, Airalo and Yesim.";
+                  break;
         case 'guides':
           finalTitle = "Cheap eSIM Data Compared & Coupons | Save Up To 60% | BookMeThat";
           finalDesc = "Compare eSIM data plans, find working promo codes and learn which travel connection is cheapest for your destination. Updated monthly.";
@@ -453,7 +476,7 @@ export default function App() {
 
       // Check standard tabs in query params
       if (tabQuery) {
-        const allowedTabs: ActiveTab[] = ['overview', 'planner', 'calculators', 'guides', 'legal', 'heatmap', 'faq', 'quiz', 'flightsRooms'];
+        const allowedTabs: ActiveTab[] = ['overview', 'planner', 'calculators', 'calculatorsHub', 'eu261', 'esimData', 'carEsimCost', 'guides', 'legal', 'heatmap', 'faq', 'quiz', 'flightsRooms'];
         if (allowedTabs.includes(tabQuery as ActiveTab)) {
           setActiveTab(tabQuery as ActiveTab);
           setActiveArticle(null);
@@ -464,16 +487,32 @@ export default function App() {
 
       // 301 Permanent Redirect Mapping Engine for alias & legacy paths
       let targetTab: ActiveTab | null = null;
-      let targetSubTab: 'disclosure' | 'privacy' | 'terms' | 'ai_seo' | 'impressum' = 'disclosure';
+      let targetSubTab: 'disclosure' | 'privacy' | 'terms' | 'ai_seo' | 'impressum' | 'cookie_policy' = 'disclosure';
       let canonicalTarget = '/';
       let wasRedirected = false;
 
-      if (path.includes('compliance') || path.includes('disclosure')) {
-        targetTab = 'legal';
-        targetSubTab = 'disclosure';
-        canonicalTarget = '/about';
-        if (path !== '/about') wasRedirected = true;
-      } else if (path.includes('privacy')) {
+      if (path === '/calculators') {
+              targetTab = 'calculatorsHub';
+              canonicalTarget = '/calculators';
+              if (path !== '/calculators') wasRedirected = true;
+            } else if (path === '/calculators/eu261-compensation-calculator') {
+              targetTab = 'eu261';
+              canonicalTarget = '/calculators/eu261-compensation-calculator';
+              if (path !== '/calculators/eu261-compensation-calculator') wasRedirected = true;
+            } else if (path === '/calculators/esim-data-calculator') {
+              targetTab = 'esimData';
+              canonicalTarget = '/calculators/esim-data-calculator';
+              if (path !== '/calculators/esim-data-calculator') wasRedirected = true;
+            } else if (path === '/calculators/car-esim-cost-estimator') {
+              targetTab = 'carEsimCost';
+              canonicalTarget = '/calculators/car-esim-cost-estimator';
+              if (path !== '/calculators/car-esim-cost-estimator') wasRedirected = true;
+            } else if (path.includes('compliance') || path.includes('disclosure')) {
+              targetTab = 'legal';
+              targetSubTab = 'disclosure';
+              canonicalTarget = '/about';
+              if (path !== '/about') wasRedirected = true;
+            } else if (path.includes('privacy')) {
         targetTab = 'legal';
         targetSubTab = 'privacy';
         canonicalTarget = '/privacy';
@@ -623,8 +662,20 @@ export default function App() {
           path = '/planner';
           break;
         case 'calculators':
-          path = '/car-rental';
-          break;
+                  path = '/car-rental';
+                  break;
+                case 'calculatorsHub':
+                  path = '/calculators';
+                  break;
+                case 'eu261':
+                  path = '/calculators/eu261-compensation-calculator';
+                  break;
+                case 'esimData':
+                  path = '/calculators/esim-data-calculator';
+                  break;
+                case 'carEsimCost':
+                  path = '/calculators/car-esim-cost-estimator';
+                  break;
         case 'guides':
           path = '/esim';
           break;
@@ -1917,7 +1968,8 @@ body {
             <button onClick={() => handleSectionScroll('hot-packages')} className="px-3 py-2 text-gray-500 hover:text-brand-orange transition cursor-pointer select-none">Holiday Packs</button>
             <button onClick={() => handleSectionScroll('destinations')} className="px-3 py-2 text-gray-500 hover:text-brand-orange transition cursor-pointer select-none">Deal Cards Grid</button>
             <button onClick={() => handleSectionScroll('core-calculators')} className="px-3 py-2 text-gray-500 hover:text-brand-orange transition cursor-pointer select-none">Nomad Planner</button>
-            <button onClick={() => handleSectionScroll('compliance-desk')} className="px-3 py-2 text-gray-500 hover:text-brand-orange transition cursor-pointer select-none">Compliance Desk</button>
+                        <button onClick={() => { setActiveTab('calculatorsHub'); window.history.pushState(null, '', '/calculators'); }} className="px-3 py-2 text-gray-500 hover:text-brand-orange transition cursor-pointer select-none">Calculators</button>
+                        <button onClick={() => handleSectionScroll('compliance-desk')} className="px-3 py-2 text-gray-500 hover:text-brand-orange transition cursor-pointer select-none">Compliance Desk</button>
 
             {/* Language Switcher */}
             <div className="ml-2 flex items-center gap-1">
@@ -1976,6 +2028,7 @@ body {
             <a href="#hot-packages" onClick={(e) => { e.preventDefault(); handleSectionScroll('hot-packages'); setMobileMenuOpen(false); }} className="w-full min-h-[44px] flex items-center text-left px-4 py-2.5 text-gray-800 hover:bg-[#F8F7F2] hover:text-[#B84200] transition rounded-lg">Holiday Packs Showcases</a>
             <a href="#destinations" onClick={(e) => { e.preventDefault(); handleSectionScroll('destinations'); setMobileMenuOpen(false); }} className="w-full min-h-[44px] flex items-center text-left px-4 py-2.5 text-gray-800 hover:bg-[#F8F7F2] hover:text-[#B84200] transition rounded-lg">Hotel eSIM / Cars Cards</a>
             <a href="/planner" onClick={(e) => { e.preventDefault(); setActiveTab('planner'); handleSectionScroll('core-calculators'); setMobileMenuOpen(false); window.history.pushState(null, '', '/planner'); }} className="w-full min-h-[44px] flex items-center text-left px-4 py-2.5 text-gray-800 hover:bg-[#F8F7F2] hover:text-[#B84200] transition rounded-lg">Nomad Cost Planner</a>
+            <a href="/calculators" onClick={(e) => { e.preventDefault(); setActiveTab('calculatorsHub'); handleSectionScroll('core-calculators'); setMobileMenuOpen(false); window.history.pushState(null, '', '/calculators'); }} className="w-full min-h-[44px] flex items-center text-left px-4 py-2.5 text-gray-800 hover:bg-[#F8F7F2] hover:text-[#B84200] transition rounded-lg">Free Travel Calculators</a>
             <a href="/esim" onClick={(e) => { e.preventDefault(); setActiveTab('guides'); handleSectionScroll('core-calculators'); setMobileMenuOpen(false); window.history.pushState(null, '', '/esim'); }} className="w-full min-h-[44px] flex items-center text-left px-4 py-2.5 text-gray-800 hover:bg-[#F8F7F2] hover:text-[#B84200] transition rounded-lg">Travel Guides & Silos</a>
             <a href="#compliance-desk" onClick={(e) => { e.preventDefault(); handleSectionScroll('compliance-desk'); setMobileMenuOpen(false); }} className="w-full min-h-[44px] flex items-center text-left px-4 py-2.5 text-gray-800 hover:bg-[#F8F7F2] hover:text-[#B84200] transition rounded-lg">Compliance Disclosure</a>
             <div className="border-t border-[#E5E5E1] pt-3 text-[10px] font-mono text-[#B84200] font-bold px-4 flex items-center justify-between">
@@ -2044,10 +2097,26 @@ body {
                                     Car Rental Without a Credit Card Deposit: What to Check
                                   </h1>
                                 ) : isFlightsHub ? (
-                                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
-                                    Flight Delay Compensation Hub: EU261, UK261 &amp; US Rules
-                                  </h1>
-                                ) : (
+                                                                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
+                                                                    Flight Delay Compensation Hub: EU261, UK261 &amp; US Rules
+                                                                  </h1>
+                                                                ) : isCalculatorsHub ? (
+                                                                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
+                                                                    Free Travel Calculators
+                                                                  </h1>
+                                                                ) : isEu261 ? (
+                                                                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
+                                                                    EU261 Compensation Estimator
+                                                                  </h1>
+                                                                ) : isEsimData ? (
+                                                                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
+                                                                    eSIM Data Calculator
+                                                                  </h1>
+                                                                ) : isCarEsimCost ? (
+                                                                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
+                                                                    Car &amp; eSIM Cost Estimator
+                                                                  </h1>
+                                                                ) : (
                                   <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.08] sm:leading-[1.02] font-serif italic tracking-tight text-[#1A1A1A]">
                                     Direct Travel Deals & <span className="not-italic font-bold block mt-2 text-[#B84200]">Promo Code Vault.</span>
                                   </h1>
@@ -2807,7 +2876,8 @@ body {
               {[
                 { tab: 'flightsRooms', label: 'AI Routes & Stays (Expedia)', path: '/flights' },
                 { tab: 'planner', label: 'Interactive Nomad Planner', path: '/planner' },
-                { tab: 'calculators', label: 'Car & eSIM Cost Estimator', path: '/car-rental' },
+                { tab: 'calculatorsHub', label: 'Free Travel Calculators', path: '/calculators' },
+                { tab: 'carEsimCost', label: 'Car & eSIM Cost Estimator', path: '/calculators/car-esim-cost-estimator' },
                 { tab: 'guides', label: 'Topical SEO Silos', path: '/esim' },
                 { tab: 'heatmap', label: 'AI Keyword Potential Heatmap', path: '/heatmap' },
                 { tab: 'faq', label: 'FAQ Intelligence', path: '/faq' },
@@ -2838,6 +2908,10 @@ body {
               {activeTab === 'flightsRooms' && !isFlightsHub && <AIFlightStayPlanner />}
                             {activeTab === 'planner' && <InteractivePlanner />}
                             {activeTab === 'calculators' && !isCarHub && <ComparisonCalculators />}
+                            {activeTab === 'calculatorsHub' && <CalculatorsHub />}
+                            {activeTab === 'eu261' && <EU261Calculator />}
+                            {activeTab === 'esimData' && <ESIMDataCalculator />}
+                            {activeTab === 'carEsimCost' && <ComparisonCalculators />}
                             {(activeTab === 'guides' || activeTab === 'overview') && (
                               isEsimHub ? (
                                 <HubGuide hub="esim" />
@@ -3045,6 +3119,7 @@ body {
               <ul className="flex flex-col gap-1 text-xs text-gray-700 font-sans list-none p-0 m-0">
                 <li><a href="/esim" onClick={(e) => { e.preventDefault(); handleSectionScroll('core-calculators'); setActiveTab('guides'); }} className="min-h-[44px] inline-flex items-center py-2 px-1 text-gray-800 hover:text-[#B84200] transition cursor-pointer text-left select-none font-medium">eSIM & Connection Directories</a></li>
                 <li><a href="/car-rental" onClick={(e) => { e.preventDefault(); handleSectionScroll('core-calculators'); setActiveTab('calculators'); }} className="min-h-[44px] inline-flex items-center py-2 px-1 text-gray-800 hover:text-[#B84200] transition cursor-pointer text-left select-none font-medium">Car Rentals Cost Comparers</a></li>
+                <li><a href="/calculators" onClick={(e) => { e.preventDefault(); handleSectionScroll('core-calculators'); setActiveTab('calculatorsHub'); }} className="min-h-[44px] inline-flex items-center py-2 px-1 text-gray-800 hover:text-[#B84200] transition cursor-pointer text-left select-none font-medium">Free Travel Calculators</a></li>
                 <li><a href="/" onClick={(e) => { e.preventDefault(); handleSectionScroll('hero'); }} className="min-h-[44px] inline-flex items-center py-2 px-1 text-gray-800 hover:text-[#B84200] transition cursor-pointer text-left select-none font-bold">Launch Carrier Router</a></li>
               </ul>
             </div>

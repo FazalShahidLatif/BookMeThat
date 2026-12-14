@@ -1762,6 +1762,11 @@ export const ARTICLES: Article[] = [
 
       <h2>Deadlines and Record-Keeping</h2>
       <p>Act quickly and keep a clear record: save the airline's responses, note every follow-up with dates and references, and keep your documents together. Some enforcement bodies have time limits, so do not wait too long after a refusal. A tidy file makes escalation faster and your case stronger.</p>
+<div class="calculator-cta" style="margin:1.5rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
+<p style="margin:0 0 .4rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Flight rights tool</p>
+<p style="margin:0;font-size:.9rem;line-height:1.7;">Check the standard EU261 band for your route, delay and cause: <a href="/calculators/eu261-compensation-calculator" style="color:#B84200;font-weight:700;">EU261 Compensation Estimator</a>.</p>
+</div>
+
 <div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
@@ -2624,6 +2629,11 @@ export const ARTICLES: Article[] = [
 
       <h2>What to Keep Ready</h2>
       <p>Have your booking confirmation, ticket, boarding pass, and any delay or cancellation notices ready before you submit. A short, factual summary of what happened, plus the documents, speeds up review. If the airline asks for more, respond quickly and in writing.</p>
+<div class="calculator-cta" style="margin:1.5rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
+<p style="margin:0 0 .4rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Flight rights tool</p>
+<p style="margin:0;font-size:.9rem;line-height:1.7;">Check the standard EU261 band for your route, delay and cause: <a href="/calculators/eu261-compensation-calculator" style="color:#B84200;font-weight:700;">EU261 Compensation Estimator</a>.</p>
+</div>
+
 <div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
@@ -4217,6 +4227,11 @@ export const ARTICLES: Article[] = [
       </ul>
       <h2>Bottom Line</h2>
       <p>For Japan, pick an eSIM that matches your data needs and trip length, install it before you fly, and manage your data with Wi-Fi and offline maps. Keep your home line for calls and messages, and test data on arrival.</p>
+<div class="calculator-cta" style="margin:1.5rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
+<p style="margin:0 0 .4rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Planning tool</p>
+<p style="margin:0;font-size:.9rem;line-height:1.7;">Estimate your data need and plan size before you compare Japan eSIM options: <a href="/calculators/esim-data-calculator" style="color:#B84200;font-weight:700;">eSIM Data Calculator</a>.</p>
+</div>
+
 <div class="related-reading" style="margin:1.75rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
 <p style="margin:0 0 .5rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Related reading</p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;">
@@ -5063,6 +5078,9 @@ export const ARTICLES: Article[] = [
 
       <h2>Bottom Line</h2>
       <p>Identify whether EU261/UK261 or US DOT rules apply, know the difference between a refund and compensation, claim directly with strong evidence, and escalate when an airline refuses. That path recovers the most, in the shortest time, for the least hassle.</p>
+
+      <h2>Plan the Claim</h2>
+      <p>Use the <a href="/calculators/eu261-compensation-calculator">EU261 Compensation Estimator</a> to check the standard band for your route, delay and cause before you contact the airline. It is an estimate, not legal advice; keep your booking, boarding pass, itinerary and written communications.</p>
 `
   },
   {

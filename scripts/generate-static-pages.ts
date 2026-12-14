@@ -65,8 +65,9 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
       <ul>
         <li><a href="/esim">Travel eSIM deals</a> — data costs by destination</li>
         <li><a href="/car-rental">Car and scooter rentals</a> — deposits and total cost</li>
-        <li><a href="/flights">Flight delay compensation</a> — what to do if plans change</li>
-      </ul>
+        <li><a href="/flights">Flight delay compensation</a> — what to do if plans change.</li>
+                <li><a href="/calculators">Free travel calculators</a> — EU261, eSIM data and car-vs-transfer estimators.</li>
+              </ul>
       <p>Use these estimates as a planning frame, then confirm live prices with the providers before booking.</p>`,
   },
 
@@ -129,7 +130,8 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
   <li><a href="/localrent-georgia-tbilisi-car-rental-reviews-model">Localrent in Georgia</a> — a real pickup and driving example.</li>
   <li><a href="/international-ground-logistics-car-rental-transfers">International ground logistics</a> — when to rent and when to take a transfer.</li>
   <li><a href="/renting-cars-montenegro-greece-georgia-safety">Montenegro, Greece &amp; Georgia checklist</a> — what to check before you book.</li>
-</ul>
+    <li><a href="/calculators">Free travel calculators</a> — EU261, eSIM data and car-vs-transfer estimators.</li>
+  </ul>
 
 <h2>Compare car rental deals</h2>
 <p>Compare the main brokers on total price, deposit hold, insurance and support. Check live availability before you book; offers change.</p>
@@ -196,6 +198,7 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
   <li><a href="/step-by-step-esim-installation-manual">Step-by-step eSIM installation</a> — a hands-on setup guide.</li>
   <li><a href="/keep-home-number-active-abroad-otp-sms-guide">Keep your home number active</a> — bank 2FA and SMS strategies.</li>
   <li><a href="/nomad-esim-review">Nomad eSIM review</a> — long-stay and digital-nomad use.</li>
+    <li><a href="/calculators/esim-data-calculator">eSIM data calculator</a> — estimate your data need and plan size.</li>
   
   
   
@@ -302,7 +305,8 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
   <li><a href="/passenger-rights-north-america-asia-pacific-flights">Passenger rights beyond Europe</a> — rules in other regions.</li>
   <li><a href="/smart-jetsetter-booking-savings-compensation-playbook">Smart Jetsetter playbook</a> — booking, delay and claim strategy.</li>
   <li><a href="/expedia-hotel-flight-cart-bundling-hacks">Expedia bundling hacks</a> — when a package can change the claim.</li>
-</ul>
+    <li><a href="/calculators/eu261-compensation-calculator">EU261 compensation calculator</a> — check the standard band for your route and delay.</li>
+  </ul>
 
 <h2>How we choose</h2>
 <p>We explain the rules in plain language and link to the guides that cover the details. We note that claims companies take a fee and that outcomes depend on the facts. Some links are affiliate links; they do not change the price you pay. Confirm the current rules with the airline or the relevant authority before you claim. Updated December 2026.</p>`,
@@ -463,8 +467,133 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
       <h2>Flight Compensation</h2>
       <p>Under EU261, delays of 3+ hours at your final destination, cancellations, and denied boarding can qualify for €250–€600 depending on distance, subject to extraordinary-circumstances rules.</p>
       <p>For step-by-step answers, see the <a href="/esim">eSIM hub</a>, the <a href="/car-rental">car rental hub</a>, and the <a href="/flights">flights hub</a>.</p>`,
-  },
-];
+        },
+        {
+          path: 'calculators',
+          title: 'Free Travel Calculators: EU261 & eSIM Data | BookMeThat',
+          description: 'Use free EU261, eSIM data and car/eSIM cost calculators to check compensation bands, data needs and trip costs before you book.',
+          content: `<h1>Free Travel Calculators</h1>
+            <p>Instant answers for the questions that shape a trip: how much a flight disruption may be worth, how much data you need, and whether a car or a transfer costs less. These tools are free, work without an account, and give a clear starting point you can check against the airline, provider or supplier.</p>
+            <h2>The three calculators</h2>
+            <ul>
+              <li><a href="/calculators/eu261-compensation-calculator">EU261 Compensation Estimator</a> — enter a route, what happened, the delay and the stated cause. The tool estimates the standard €250/€400/€600 band and flags the 50% reduction and extraordinary-circumstances risk. It is an estimate, not legal advice.</li>
+              <li><a href="/calculators/esim-data-calculator">eSIM Data Calculator</a> — choose trip length, daily use, video and hotspot use. The tool estimates your data need and the plan size to compare, without quoting a live price.</li>
+              <li><a href="/calculators/car-esim-cost-estimator">Car &amp; eSIM Cost Estimator</a> — compare self-drive car hire with a private transfer, and compare eSIM data costs across Saily, Airalo and Yesim.</li>
+            </ul>
+            <h2>How to use them</h2>
+            <ol>
+              <li>Start with the question you are trying to answer: a claim, a data plan, or a transport choice.</li>
+              <li>Enter the facts you know. If a value is unknown, use the closest honest option and check the result.</li>
+              <li>Treat the output as a comparison. For compensation, check the airline's written reason and the national enforcement body. For eSIM, check coverage, validity, hotspot rules and fair-use terms. For car hire, confirm the deposit, insurance and total cost in the booking terms.</li>
+              <li>Use the result to decide what to check next, not to skip the fine print.</li>
+            </ol>
+            <h2>Where to go next</h2>
+            <ul>
+              <li><a href="/flights">Flight delay compensation hub</a> — EU261, UK261 and US DOT rules, claims and evidence.</li>
+              <li><a href="/esim">Travel eSIM guide</a> — how to choose, install and keep your home number active.</li>
+              <li><a href="/best-esim-japan">Best eSIM for Japan</a> — a tested pick for Shinkansen and city use.</li>
+              <li><a href="/car-rental">Car rental without a credit card deposit</a> — deposit holds, low-deposit options and booking checks.</li>
+            </ul>
+            <p>The EU261 tool is not legal advice. Prices, coverage and plan rules change. Some links on the site are affiliate links and do not change the price. Check the current terms before you act.</p>`,
+        },
+        {
+          path: 'calculators/eu261-compensation-calculator',
+          title: 'EU261 Compensation Calculator | Estimate Your Claim | BookMeThat',
+          description: 'Estimate the standard EU261 compensation band for a delayed, canceled or denied-boarding flight using route distance, delay and cause.',
+          content: `<h1>EU261 Compensation Estimator</h1>
+            <p>Use this estimator to check the standard compensation band for a flight that was delayed, canceled or denied boarding. Enter the departure and arrival airports, what happened, the arrival delay, the stated cause and who caused the disruption. The tool calculates the great-circle route distance, selects the EU261 distance band, and shows the standard amount before any reduction or extraordinary-circumstances defence.</p>
+            <h2>How the estimate works</h2>
+            <ul>
+              <li><strong>Distance:</strong> the tool uses the great-circle distance between the two airports. Short routes up to 1,500 km use the €250 band; 1,500–3,500 km use €400; over 3,500 km use €600. Some intra-EU/short-haul rules and operating-carrier details can change the outcome.</li>
+              <li><strong>Delay:</strong> a delay of 3 hours or more at the final destination is the usual EU261 threshold. A 2–3 hour delay on a 1,500–3,500 km route, or 3–4 hours on other routes, can trigger a 50% reduction.</li>
+              <li><strong>Cancellation or denied boarding:</strong> an airline cancellation or involuntary denied boarding can qualify. A passenger cancellation or voluntary giving up a seat normally does not.</li>
+              <li><strong>Cause:</strong> technical faults and crew shortages are usually operational, not extraordinary. Severe weather, air traffic control and security incidents may allow the airline to argue extraordinary circumstances. This tool cannot decide the legal outcome.</li>
+            </ul>
+            <h2>Example results</h2>
+            <ul>
+              <li>London–New York, delayed 5 hours, technical fault: over 3,500 km, so the standard band is €600. If the 50% reduction applied, the reduced amount would be €300. The airline may still argue extraordinary circumstances if it can prove the cause.</li>
+              <li>London–Paris, delayed 2 hours on a 1,500–3,500 km route: below the 3-hour threshold, so no fixed compensation under the usual delay rule; care and rebooking rights may still apply.</li>
+              <li>Short domestic flight, canceled by the airline: the standard band is €250, subject to the facts and any reduction or defence.</li>
+            </ul>
+            <h2>What this calculator does not do</h2>
+            <p>It does not file a claim, decide whether extraordinary circumstances apply, or replace a national enforcement body, the airline's claims team or a solicitor. It also does not account for every national rule, operating-carrier detail or special ticket condition. Keep your booking confirmation, tickets, boarding passes, itinerary, receipts and written communications. If the airline refuses or ignores a valid claim, escalate to the relevant national enforcement body or a claims service.</p>
+            <h2>Where to go next</h2>
+            <ul>
+              <li><a href="/flights">Flight delay compensation hub</a> — the rules, claims process and what to keep.</li>
+              <li><a href="/airhelp-flight-delay-compensation-eu261-guide">EU261 flight delay compensation guide</a> — a fuller walkthrough.</li>
+              <li><a href="/flight-delay-cancellation-refund-chargeback-guide">Delay, cancellation and chargeback guide</a> — refunds, cards and escalation.</li>
+              <li><a href="/claiming-flight-reimbursement-us-dot-vs-eu261">US DOT vs EU261</a> — compare the US and EU systems.</li>
+            </ul>
+            <p>This is an estimate, not legal advice. Check the current rules with the airline or the relevant authority before relying on the result.</p>`,
+        },
+        {
+          path: 'calculators/esim-data-calculator',
+          title: 'eSIM Data Calculator | Estimate Your Data Need | BookMeThat',
+          description: 'Estimate your eSIM data need by trip length, daily use, video and hotspot use, then compare the plan size to buy.',
+          content: `<h1>eSIM Data Calculator</h1>
+            <p>Estimate how much data a trip needs before you compare eSIM plans. Choose the trip length, your typical day, video streaming and whether you will use hotspot/tethering. The tool adds a planning buffer and shows a total data need and a plan size to compare. It does not quote a live price.</p>
+            <h2>How the estimate works</h2>
+            <ul>
+              <li><strong>Base use:</strong> light use is about 0.3 GB/day (maps, messaging, email); moderate is about 1.0 GB/day (social, photos, some video); heavy is about 3.0 GB/day (streaming, hotspot, work).</li>
+              <li><strong>Video:</strong> about 0.7 GB per hour at the quality used in this estimate.</li>
+              <li><strong>Hotspot/tethering:</strong> about 0.5 GB/day when switched on; some plans restrict or throttle hotspot use.</li>
+              <li><strong>Overhead and buffer:</strong> 0.1 GB/day for background/operating use, plus a 20% buffer for uncertainty and background traffic.</li>
+            </ul>
+            <h2>Example result</h2>
+            <p>A 7-day trip with moderate use, 1 hour of video per day and hotspot on gives about 1.6 GB/day before the buffer and roughly 13.4 GB after it. The plan-size comparison suggests a 10 GB plan, with a check of the provider's validity and hotspot rules. A light 3-day trip with Wi-Fi may be under 3 GB, so a 1–3 GB plan can be enough.</p>
+            <h2>Plan-size guide</h2>
+            <ul>
+              <li><strong>1–3 GB:</strong> short, light trips with lots of Wi-Fi; maps, messaging and email.</li>
+              <li><strong>5 GB:</strong> about a week of moderate use; social media, photos and some video.</li>
+              <li><strong>10 GB:</strong> a week or two of moderate/heavy use, or a longer trip with some streaming.</li>
+              <li><strong>20 GB:</strong> longer stays, heavy use or regular hotspot/work use.</li>
+              <li><strong>30 GB+ / unlimited:</strong> heavy use, tethering or work; check fair-use and throttling terms.</li>
+            </ul>
+            <h2>What to check before you buy</h2>
+            <ul>
+              <li>Coverage for the exact cities and regions you will visit, including transit countries.</li>
+              <li>Validity period and whether the plan matches your trip length.</li>
+              <li>Hotspot/tethering rules and fair-use/throttling terms.</li>
+              <li>Whether the plan includes a phone number for bank texts; many data-only eSIMs do not.</li>
+              <li>Activation/QR code, installation steps and support before you fly.</li>
+            </ul>
+            <h2>Where to go next</h2>
+            <ul>
+              <li><a href="/esim">Travel eSIM guide</a> — how to choose, install and activate.</li>
+              <li><a href="/best-esim-japan">Best eSIM for Japan</a> — a tested pick for Shinkansen and city use.</li>
+              <li><a href="/best-esim-europe">Best eSIM for Europe</a> — regional coverage for 30+ countries.</li>
+              <li><a href="/best-esim-usa">Best eSIM for the USA</a> — T-Mobile and AT&T testing.</li>
+              <li><a href="/best-esim-italy">Best eSIM for Italy</a> — Rome, Florence and train travel.</li>
+            </ul>
+            <p>Prices and plans change. This is a planning estimate, not a quote. Check coverage, validity, hotspot rules and fair-use terms before you buy.</p>`,
+        },
+        {
+          path: 'calculators/car-esim-cost-estimator',
+          title: 'Car & eSIM Cost Estimator | BookMeThat',
+          description: 'Compare self-drive car hire with a private transfer and compare eSIM data costs across Saily, Airalo and Yesim.',
+          content: `<h1>Car &amp; eSIM Cost Estimator</h1>
+            <p>Compare the costs people usually mix when planning a self-drive trip: a rental car versus a private transfer, and an eSIM data plan across Saily, Airalo and Yesim. The calculator uses simple planning inputs and shows a comparison; it is not a live booking quote.</p>
+            <h2>How to use the car comparison</h2>
+            <ul>
+              <li>Enter the total drive distance and the number of rental days.</li>
+              <li>The tool compares a self-drive rental estimate (daily rate, insurance waiver and fuel) with a private-transfer estimate (base bid plus distance).</li>
+              <li>Add the actual deposit, insurance excess, tolls, parking, one-way/cross-border fees and fuel policy from the booking terms. The estimate is a starting point, not the final price.</li>
+            </ul>
+            <h2>How to use the eSIM comparison</h2>
+            <ul>
+              <li>Choose the data volume and trip length to estimate the eSIM cost comparison.</li>
+              <li>The tool compares Saily, Airalo and Yesim using planning rates and any shown promo codes; prices and plans change. Check the current price, coverage, validity and hotspot rules before you buy.</li>
+            </ul>
+            <h2>Where to go next</h2>
+            <ul>
+              <li><a href="/car-rental">Car rental without a credit card deposit</a> — deposit holds, low-deposit options and booking checks.</li>
+              <li><a href="/esim">Travel eSIM guide</a> — how to choose, install and activate.</li>
+              <li><a href="/calculators/eu261-compensation-calculator">EU261 compensation estimator</a> — check a flight disruption.</li>
+              <li><a href="/calculators/esim-data-calculator">eSIM data calculator</a> — estimate your data need.</li>
+            </ul>
+            <p>Some links are affiliate links and do not change the price. Confirm current terms with the supplier or provider.</p>`,
+        },
+      ];
 
 
 // Pages that must never appear in search results. The client-side check in
@@ -609,12 +738,28 @@ for (const page of pages) {
 
 
   if (page.content) {
-
     html = html.replace(
       /(<div id="root">)[\s\S]*?(<\/div>\s*<\/body>)/,
       function (_m, openTag, close) { return openTag + '\n' + sanitizeStaticAffiliateContent(page.content) + '\n' + close; }
     );
+  }
 
+  if (page.path.startsWith('calculators')) {
+    const calculatorSchema = {
+      '@context': 'https://schema.org',
+      '@type': page.path === 'calculators' ? 'WebApplication' : 'SoftwareApplication',
+      '@id': `${canonicalUrl}#calculator`,
+      name: page.title,
+      description: page.description,
+      url: canonicalUrl,
+      applicationCategory: 'UtilitiesApplication',
+      operatingSystem: 'Any',
+      isAccessibleForFree: true,
+    };
+    html = html.replace(
+      '</head>',
+      `<script type="application/ld+json">${JSON.stringify(calculatorSchema)}</script></head>`
+    );
   }
 
   fs.writeFileSync(path.join(pageDir, 'index.html'), html, 'utf-8');

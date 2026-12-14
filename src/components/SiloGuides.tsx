@@ -322,9 +322,9 @@ export default function SiloGuides({
                   Find your match in 60s →
                 </button>
               )}
-              <button type="button" onClick={() => window.dispatchEvent(new CustomEvent("bookmethatNav", { detail: { tab: "calculators" } }))} className="inline-flex items-center gap-1.5 border border-[#E5E5E1] hover:border-[#E55B13] text-gray-800 text-xs font-semibold px-3 py-2 rounded-none">
+              <a href="/calculators" className="inline-flex items-center gap-1.5 border border-[#E5E5E1] hover:border-[#E55B13] text-gray-800 text-xs font-semibold px-3 py-2 rounded-none">
                 Run a calculator
-              </button>
+              </a>
             </div>
           </div>
           {/* Optimized Image with Alt Text markup visible */}
