@@ -557,3 +557,25 @@ Revert commit `f34e05a` (three files, one self-contained block per page; no sche
 
 **Rollback:** revert commit 7a7114f (one optional field plus two template branches).
 
+---
+
+## 2026-12-15 — One internal link: broker comparison reached from the road-trip budget page
+
+**Card:** t_c2988efa (weekly monetization card, key: link).
+**Supporting page:** /road-trip-budget-car-scooter-rental-comparison — "Road Trip Budget Planner: Auto Europe vs EconomyBookings vs BikesBooking".
+**Money page:** /discovercars-vs-localrent-vs-economybookings — "DiscoverCars vs Localrent vs EconomyBookings: Which Car Broker Is Safest in 2026?" (Tier 1).
+**Change (commit 2050c82):** the page's existing `Related reading` block gained one item, inserted first — a link to the broker comparison. The block went from 3 to 4 items. No other content, heading, table, CTA or schema was touched.
+
+**Why this pair:** the road-trip page's own summary says it "compare[s] major broker networks", and its body lists Auto Europe, EconomyBookings, BikesBooking and Searadar; the money page is the site's only dedicated broker comparison on total price, deposit hold, excess and cancellation. It was also the money page with the fewest related inbound links (3 related of 7 total), so the link went to the weakest-supported Tier 1 page instead of another page that already had 13.
+
+**Live verification (2026-12-15):**
+- Prerendered `dist/road-trip-budget-car-scooter-rental-comparison/index.html`: 4 `Related reading` items, the money page first, exactly one occurrence of the money page URL on the page; canonical `https://bookmethat.com/road-trip-budget-car-scooter-rental-comparison`; one H1.
+- Live: HTTP 200 on https://bookmethat.com/road-trip-budget-car-scooter-rental-comparison with the same single link, same canonical and one H1.
+- Deploy: commit pushed to main; Vercel production deployment `3kxx00mjd` Ready (build 11s).
+- `python3 scripts/internal_link_audit.py https://bookmethat.com`: /discovercars-vs-localrent-vs-economybookings went from 7 inbound / 3 related to 8 / 4. Every money page still has at least one related inbound link; the lowest is now 4 (localrent-car-hire-secrets-balkans-georgia).
+- The audit's `/go/*` "broken" list is a false positive: those are affiliate redirect tunnels that 301 out (verified /go/compensair returns a 301 to a tpk.lu affiliate URL with utm/sub_id). They are not 404s.
+
+**Judge on 2026-12-22:** GA4 affiliate_click with page_path=/road-trip-budget-car-scooter-rental-comparison (this is an internal link, so watch that page's engagement/scroll as much as affiliate clicks), plus clicks/CTR/position on /discovercars-vs-localrent-vs-economybookings. The link should not move affiliate revenue by itself — it is a crawl-equity and conversion-path fix. If the money page's clicks stay flat, the next lever is its page-3 head terms, not another link.
+
+**Rollback:** revert commit 2050c82 (one `<li>` removed from a static block).
+
