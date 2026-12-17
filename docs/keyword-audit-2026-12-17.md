@@ -45,7 +45,7 @@ Use **12 pages** first (section 3). Do not make a page for every one of the 206 
 
 350 rows, top cities at 1,000 searches a month, difficulty 15–29, pay-per-click about $0.80–$2.30. That is a real commercial cluster: people who land at an airport or station and need to store a bag.
 
-The problem is monetization. The site's affiliate partners are travel suppliers (eSIM, car hire, flights, insurance, tours). There is no luggage-storage partner in the current setup. These pages can still earn from display ads and from links to the eSIM/car/flights pages, but they are not the same as an eSIM page with a purchase link. So: build a small number (6 in Wave 1–2), make each page genuinely useful (what is available, prices, opening hours, security, nearby options), and add a luggage-storage partner or a clear "book storage" CTA before treating these as money pages.
+The problem is monetization depth. The site has a Radical Storage affiliate link, but no dedicated luggage-storage comparison or partner page, so these pages would earn less directly than an eSIM page with a purchase path. These pages can still earn from display ads and from links to the eSIM/car/flights pages, but they are not the same as an eSIM page with a purchase link. So: build a small number (6 in Wave 1–2), make each page genuinely useful (what is available, prices, opening hours, security, nearby options), and add a luggage-storage partner or a clear "book storage" CTA before treating these as money pages.
 
 Do **not** build pages for competitor-brand searches such as "luggagehero - luggage storage penn station" or "bounce luggage storage capitol hill". Those are searches for another company's brand. They are not a content opportunity for us.
 
