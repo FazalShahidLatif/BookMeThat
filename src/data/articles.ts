@@ -4,6 +4,7 @@ import { ARTICLES_COUNTRY_ESIM } from './articles-country-esim';
 import { ARTICLES_COUNTRY_ESIM_CANADA } from './articles-country-esim-canada';
 import { ARTICLES_LUGGAGE } from './articles-luggage';
 import { ARTICLES_LUGGAGE_SEATTLE } from './articles-luggage-seattle';
+import { ARTICLES_LUGGAGE_LAX } from './articles-luggage-lax';
 
 export const ARTICLES: Article[] = [
   // ==========================================
@@ -5631,6 +5632,7 @@ export const ARTICLES: Article[] = [
   },
   ...ARTICLES_LUGGAGE,
   ...ARTICLES_LUGGAGE_SEATTLE,
+  ...ARTICLES_LUGGAGE_LAX,
   ...ARTICLES_COUNTRY_ESIM,
   ...ARTICLES_COUNTRY_ESIM_CANADA,
   ...ARTICLES_JAPAN_ESIM,
