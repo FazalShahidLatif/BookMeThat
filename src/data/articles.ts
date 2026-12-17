@@ -17,6 +17,9 @@ import { ARTICLES_LUGGAGE_MADRID } from './articles-luggage-madrid';
 import { ARTICLES_LUGGAGE_ROME } from './articles-luggage-rome';
 import { ARTICLES_LUGGAGE_BOSTON } from './articles-luggage-boston';
 import { ARTICLES_LUGGAGE_CHICAGO } from './articles-luggage-chicago';
+import { ARTICLES_LUGGAGE_MIAMI } from './articles-luggage-miami';
+import { ARTICLES_LUGGAGE_VANCOUVER } from './articles-luggage-vancouver';
+import { ARTICLES_LUGGAGE_SINGAPORE } from './articles-luggage-singapore';
 
 export const ARTICLES: Article[] = [
   // ==========================================
@@ -5917,6 +5920,9 @@ export const ARTICLES: Article[] = [
   ...ARTICLES_LUGGAGE_ROME,
   ...ARTICLES_LUGGAGE_BOSTON,
   ...ARTICLES_LUGGAGE_CHICAGO,
+  ...ARTICLES_LUGGAGE_MIAMI,
+  ...ARTICLES_LUGGAGE_VANCOUVER,
+  ...ARTICLES_LUGGAGE_SINGAPORE,
   ...ARTICLES_COUNTRY_ESIM,
   ...ARTICLES_COUNTRY_ESIM_CANADA,
   ...ARTICLES_COUNTRY_ESIM_GREECE,
