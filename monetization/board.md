@@ -5,8 +5,7 @@ Week: 2026-12-14
 
 ## Backlog
 
-- **[M-030]** Keyword audit: build the eSIM, luggage-storage and travel-guide slate (high, due 2026-12-24)
-  - Acceptance: Slate approved in docs/keyword-audit-2026-12-17.md; Wave 1 pages written at 900+ words, live with self-canonicals and sitemap entries, and internal links to the existing eSIM/luggage/guide hubs; per-page GSC and GA4 data recorded at 28 days.
+_None._
 
 ## This Week
 
@@ -18,6 +17,8 @@ _None._
   - Acceptance: One money page has a documented change and is live/canonical.
 - **[M-025]** UX: implement 2-3 page fixes and measure before/after (high, due 2026-12-22)
   - Acceptance: 2-3 page-specific fixes implemented and live with before/after measurement; target is affiliate clicks/bookings, not just engagement; before/after values recorded; no broad redesign.
+- **[M-030]** Keyword audit: build the eSIM, luggage-storage and travel-guide slate (high, due 2026-12-24)
+  - Acceptance: Slate approved in docs/keyword-audit-2026-12-17.md; Wave 1 pages written at 900+ words, live with self-canonicals and sitemap entries, and internal links to the existing eSIM/luggage/guide hubs; per-page GSC and GA4 data recorded at 28 days.
 
 ## Waiting
 
