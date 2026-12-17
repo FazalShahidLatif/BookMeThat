@@ -13,6 +13,8 @@ import { ARTICLES_COUNTRY_ESIM_ARGENTINA } from './articles-country-esim-argenti
 import { ARTICLES_LUGGAGE } from './articles-luggage';
 import { ARTICLES_LUGGAGE_SEATTLE } from './articles-luggage-seattle';
 import { ARTICLES_LUGGAGE_LAX } from './articles-luggage-lax';
+import { ARTICLES_LUGGAGE_MADRID } from './articles-luggage-madrid';
+import { ARTICLES_LUGGAGE_ROME } from './articles-luggage-rome';
 
 export const ARTICLES: Article[] = [
   // ==========================================
@@ -5909,6 +5911,8 @@ export const ARTICLES: Article[] = [
   ...ARTICLES_LUGGAGE,
   ...ARTICLES_LUGGAGE_SEATTLE,
   ...ARTICLES_LUGGAGE_LAX,
+  ...ARTICLES_LUGGAGE_MADRID,
+  ...ARTICLES_LUGGAGE_ROME,
   ...ARTICLES_COUNTRY_ESIM,
   ...ARTICLES_COUNTRY_ESIM_CANADA,
   ...ARTICLES_COUNTRY_ESIM_GREECE,
