@@ -121,6 +121,13 @@ export const ARTICLES_LUGGAGE_LAX: Article[] = [
   </details>
 </div>
 
+<h2>More luggage storage guides</h2>
+<div class="my-4 grid gap-2 text-sm">
+  <p><a href="/luggage-storage-manhattan" style="color:#B84200;font-weight:700;">Luggage storage in Manhattan</a> — 11 locations from $4.90 per bag per day.</p>
+  <p><a href="/luggage-storage-seattle-airport" style="color:#B84200;font-weight:700;">Luggage storage in Seattle</a> — 13+ locations from $2 per bag per day.</p>
+  <p><a href="/luggage-storage-radical-storage-guide" style="color:#B84200;font-weight:700;">The Radical Storage guide</a> — safety, bag limits and pricing.</p>
+</div>
+
 <h2>Related tools</h2>
 <p>Estimate your data needs for the trip: <a href="/calculators/esim-data-calculator" style="color:#B84200;font-weight:700;">eSIM Data Calculator</a>. For the wider picture, see the <a href="/esim" style="color:#B84200;font-weight:700;">Travel eSIM Guide</a> and the <a href="/planner" style="color:#B84200;font-weight:700;">trip planner</a>.</p>
 

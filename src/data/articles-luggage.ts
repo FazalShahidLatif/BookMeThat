@@ -15,7 +15,7 @@ export const ARTICLES_LUGGAGE: Article[] = [
     searchVolume: "1,000/mo",
     altTextMap: { hero: "Traveler storing a suitcase at a Manhattan storage location with skyscrapers and a street map in the background." },
     metaTitle: "Luggage Storage Manhattan 2026: 11 Locations Compared",
-    metaDescription: "Compare 11 Radical Storage locations in Manhattan from $4.90 per bag per day. See what changes the price, hours, booking and pickup, and when lockers or hotel storage are better.",
+    metaDescription: "Compare 11 Manhattan locations from $4.90 per bag per day. See price factors, hours, booking and pickup, and when lockers are better.",
     content: `
 <p>Planning a day in Manhattan without dragging a suitcase? You have three realistic options: a network of shops and hotels that store bags for the day, official lockers at an airport or station, or a hotel front desk. The best choice depends on where you will be, how long you need the bag stored, and whether you already have a hotel or a ticket for a locker. This page focuses on the first option and compares it with the other two so you can choose before you pack.</p>
 
@@ -123,6 +123,13 @@ export const ARTICLES_LUGGAGE: Article[] = [
     <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Is it safe?</summary>
     <p class="mt-2 text-sm text-gray-700">Radical Storage works with vetted local partners and advertises a $10,000 guarantee. Some locations are staffed; others are self-service lockers. Leave valuables with you and confirm the current terms.</p>
   </details>
+</div>
+
+<h2>More luggage storage guides</h2>
+<div class="my-4 grid gap-2 text-sm">
+  <p><a href="/luggage-storage-seattle-airport" style="color:#B84200;font-weight:700;">Luggage storage in Seattle</a> — 13+ locations from $2 per bag per day.</p>
+  <p><a href="/luggage-storage-lax" style="color:#B84200;font-weight:700;">Luggage storage at LAX</a> — options near Los Angeles airport.</p>
+  <p><a href="/luggage-storage-radical-storage-guide" style="color:#B84200;font-weight:700;">The Radical Storage guide</a> — safety, bag limits and pricing.</p>
 </div>
 
 <h2>Related tools</h2>
