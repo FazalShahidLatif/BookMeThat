@@ -1,0 +1,256 @@
+[
+  {
+    "url": "https://bookmethat.com/flights",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 11636,
+    "h1": "Flight Delay Compensation Hub: EU261, UK261 & US Rules",
+    "h1_top_px": 157,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 157,
+    "words_before_first_heading": 108,
+    "links_total": 97,
+    "links_internal": 89,
+    "links_external": 8,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T",
+        "href": "/best-esim-usa",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Georgia)",
+        "href": "/georgia-tbilisi-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Japan)",
+        "href": "/japan-tokyo-kyoto-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Claim up to €600 for a delayed flight",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "Compare car rentals with zero deposit",
+        "href": "/discovercars-vs-localrent-vs-economybookings",
+        "tag": "a"
+      },
+      {
+        "text": "Localrent Georgia review (192 impressions)",
+        "href": "/localrent-georgia-tbilisi-car-rental-reviews-model",
+        "tag": "a"
+      },
+      {
+        "text": "PLAY 60S CHALLENGE →",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ACCEPT OPTIMAL COOKIES",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 0,
+    "body_text_chars": 26323,
+    "cls": 0.6527722152438578,
+    "shift_sources": [
+      {
+        "value": 0.02052,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      },
+      {
+        "value": 0.63225,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\recheck-flights\\mobile-bookmethat_com_flights.png"
+  },
+  {
+    "url": "https://bookmethat.com/flights",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 4619,
+    "h1": "Flight Delay Compensation Hub: EU261, UK261 & US Rules",
+    "h1_top_px": 201,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 201,
+    "words_before_first_heading": 281,
+    "links_total": 97,
+    "links_internal": 89,
+    "links_external": 8,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS DIRECT TRAVEL DEALS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Promo Coupon Vault",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Holiday Packs",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Deal Cards Grid",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Nomad Planner",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Compliance Desk",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T",
+        "href": "/best-esim-usa",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Georgia)",
+        "href": "/georgia-tbilisi-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Japan)",
+        "href": "/japan-tokyo-kyoto-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Claim up to €600 for a delayed flight",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "Compare car rentals with zero deposit",
+        "href": "/discovercars-vs-localrent-vs-economybookings",
+        "tag": "a"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 0,
+    "body_text_chars": 26496,
+    "cls": 0.4501014806676794,
+    "shift_sources": [
+      {
+        "value": 0.01832,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      },
+      {
+        "value": 0.43178,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\recheck-flights\\desktop-bookmethat_com_flights.png"
+  }
+]

@@ -113,6 +113,26 @@
       "statusCode": 301
     },
     {
+      "source": "/expedia-vacation-bundle-deals-and-hacks",
+      "destination": "/expedia-discount-dynamic-bundling-algorithm-hacks",
+      "statusCode": 301
+    },
+    {
+      "source": "/expedia-hotel-flight-cart-bundling-hacks",
+      "destination": "/expedia-discount-dynamic-bundling-algorithm-hacks",
+      "statusCode": 301
+    },
+    {
+      "source": "/cheap-regional-esim-southeat-asia-europe",
+      "destination": "/best-regional-esim-southeast-asia-saily-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/localrent-georgia-tbilisi-car-rental-reviews-model",
+      "destination": "/localrent-car-hire-secrets-balkans-georgia",
+      "statusCode": 301
+    },
+    {
       "source": "/go/expedia",
       "destination": "https://www.expedia.com/?affcid=network.travelpayouts.685596",
       "statusCode": 301

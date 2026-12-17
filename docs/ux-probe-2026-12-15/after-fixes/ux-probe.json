@@ -1,0 +1,600 @@
+[
+  {
+    "url": "https://bookmethat.com/viator-vs-getyourguide-vs-klook",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 11774,
+    "h1": "Viator vs GetYourGuide vs Klook 2026: Tour Pricing, Cancellation & Skip-the-Line Access",
+    "h1_top_px": 478,
+    "first_h2": "Platform Strengths by Destination",
+    "first_heading_top_px": 478,
+    "words_before_first_heading": 258,
+    "links_total": 120,
+    "links_internal": 89,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "← BACK TO ALL GUIDES",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Home",
+        "href": "/",
+        "tag": "a"
+      },
+      {
+        "text": "Smart Flight Bookings",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 16387,
+    "cls": 0,
+    "shift_sources": [],
+    "screenshot": "docs\\ux-probe-2026-12-15\\after-fixes\\mobile-bookmethat_com_viator-vs-getyourguide-vs-klook.png"
+  },
+  {
+    "url": "https://bookmethat.com/viator-vs-getyourguide-vs-klook",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 5620,
+    "h1": "Viator vs GetYourGuide vs Klook 2026: Tour Pricing, Cancellation & Skip-the-Line Access",
+    "h1_top_px": 331,
+    "first_h2": "Platform Strengths by Destination",
+    "first_heading_top_px": 331,
+    "words_before_first_heading": 431,
+    "links_total": 120,
+    "links_internal": 89,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS DIRECT TRAVEL DEALS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Promo Coupon Vault",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Holiday Packs",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Deal Cards Grid",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Nomad Planner",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Compliance Desk",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 16560,
+    "cls": 0,
+    "shift_sources": [],
+    "screenshot": "docs\\ux-probe-2026-12-15\\after-fixes\\desktop-bookmethat_com_viator-vs-getyourguide-vs-klook.png"
+  },
+  {
+    "url": "https://bookmethat.com/luggage-storage-radical-storage-guide",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4775,
+    "h1": "Baggage-Free Travel: The Ultimate Radical Storage Guide for Urban Sightseeing (2026)",
+    "h1_top_px": 478,
+    "first_h2": "Is Radical Storage Safe? The 30-Second Answer",
+    "first_heading_top_px": 478,
+    "words_before_first_heading": 264,
+    "links_total": 116,
+    "links_internal": 85,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "← BACK TO ALL GUIDES",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Home",
+        "href": "/",
+        "tag": "a"
+      },
+      {
+        "text": "Security & Nomad Banking",
+        "href": "/about",
+        "tag": "a"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 14034,
+    "cls": 0,
+    "shift_sources": [],
+    "screenshot": "docs\\ux-probe-2026-12-15\\after-fixes\\mobile-bookmethat_com_luggage-storage-radical-storage-guide.png"
+  },
+  {
+    "url": "https://bookmethat.com/luggage-storage-radical-storage-guide",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 4690,
+    "h1": "Baggage-Free Travel: The Ultimate Radical Storage Guide for Urban Sightseeing (2026)",
+    "h1_top_px": 331,
+    "first_h2": "Is Radical Storage Safe? The 30-Second Answer",
+    "first_heading_top_px": 331,
+    "words_before_first_heading": 437,
+    "links_total": 116,
+    "links_internal": 85,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS DIRECT TRAVEL DEALS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Promo Coupon Vault",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Holiday Packs",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Deal Cards Grid",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Nomad Planner",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Compliance Desk",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ALL SILOS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ESIM CONNECTIVITY",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "CAR RENT & TRANSFER",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REFUNDS & STAYS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "SECURITY & FINANCE",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 1,
+    "body_text_chars": 14207,
+    "cls": 0,
+    "shift_sources": [],
+    "screenshot": "docs\\ux-probe-2026-12-15\\after-fixes\\desktop-bookmethat_com_luggage-storage-radical-storage-guide.png"
+  },
+  {
+    "url": "https://bookmethat.com/flights",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 4727,
+    "h1": "Flight Delay Compensation Hub: EU261, UK261 & US Rules",
+    "h1_top_px": 157,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 157,
+    "words_before_first_heading": 108,
+    "links_total": 97,
+    "links_internal": 89,
+    "links_external": 8,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T",
+        "href": "/best-esim-usa",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Georgia)",
+        "href": "/georgia-tbilisi-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Japan)",
+        "href": "/japan-tokyo-kyoto-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Claim up to €600 for a delayed flight",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "Compare car rentals with zero deposit",
+        "href": "/discovercars-vs-localrent-vs-economybookings",
+        "tag": "a"
+      },
+      {
+        "text": "Localrent Georgia review (192 impressions)",
+        "href": "/localrent-georgia-tbilisi-car-rental-reviews-model",
+        "tag": "a"
+      },
+      {
+        "text": "PLAY 60S CHALLENGE →",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ACCEPT OPTIMAL COOKIES",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 0,
+    "body_text_chars": 26323,
+    "cls": 0.6527722152438578,
+    "shift_sources": [
+      {
+        "value": 0.02052,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      },
+      {
+        "value": 0.63225,
+        "sources": [
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono fo",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "P.text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\after-fixes\\mobile-bookmethat_com_flights.png"
+  },
+  {
+    "url": "https://bookmethat.com/flights",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 4580,
+    "h1": "Flight Delay Compensation Hub: EU261, UK261 & US Rules",
+    "h1_top_px": 201,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 201,
+    "words_before_first_heading": 281,
+    "links_total": 97,
+    "links_internal": 89,
+    "links_external": 8,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS DIRECT TRAVEL DEALS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Promo Coupon Vault",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Holiday Packs",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Deal Cards Grid",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Nomad Planner",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Compliance Desk",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T",
+        "href": "/best-esim-usa",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Georgia)",
+        "href": "/georgia-tbilisi-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Japan)",
+        "href": "/japan-tokyo-kyoto-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Claim up to €600 for a delayed flight",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "Compare car rentals with zero deposit",
+        "href": "/discovercars-vs-localrent-vs-economybookings",
+        "tag": "a"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 0,
+    "body_text_chars": 26496,
+    "cls": 0.4501014806676794,
+    "shift_sources": [
+      {
+        "value": 0.01832,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      },
+      {
+        "value": 0.43178,
+        "sources": [
+          {
+            "node": "DIV.lg:col-span-5",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "DIV.bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:fl",
+            "previousRect": {},
+            "currentRect": {}
+          },
+          {
+            "node": "SECTION.py-16 bg-white border-b border-[#E5E5E1]",
+            "previousRect": {},
+            "currentRect": {}
+          }
+        ]
+      }
+    ],
+    "screenshot": "docs\\ux-probe-2026-12-15\\after-fixes\\desktop-bookmethat_com_flights.png"
+  }
+]

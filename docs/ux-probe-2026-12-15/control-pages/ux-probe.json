@@ -1,0 +1,224 @@
+[
+  {
+    "url": "http://localhost:4173/about",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 404,
+    "load_ms": 8679,
+    "h1": "",
+    "h1_top_px": null,
+    "first_h2": "",
+    "first_heading_top_px": null,
+    "words_before_first_heading": 0,
+    "links_total": 0,
+    "links_internal": 0,
+    "links_external": 0,
+    "ctas_first_viewport": [],
+    "images_without_dims": 0,
+    "images_total": 0,
+    "body_text_chars": 9,
+    "cls": 0,
+    "shift_sources": [],
+    "screenshot": "docs\\ux-probe-2026-12-15\\control-pages\\mobile-http:__localhost:4173_about.png"
+  },
+  {
+    "url": "http://localhost:4173/about",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 404,
+    "load_ms": 3583,
+    "h1": "",
+    "h1_top_px": null,
+    "first_h2": "",
+    "first_heading_top_px": null,
+    "words_before_first_heading": 0,
+    "links_total": 0,
+    "links_internal": 0,
+    "links_external": 0,
+    "ctas_first_viewport": [],
+    "images_without_dims": 0,
+    "images_total": 0,
+    "body_text_chars": 9,
+    "cls": 0,
+    "shift_sources": [],
+    "screenshot": "docs\\ux-probe-2026-12-15\\control-pages\\desktop-http:__localhost:4173_about.png"
+  },
+  {
+    "url": "http://localhost:4173/",
+    "tag": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 3970,
+    "h1": "Direct Travel Deals & Promo Code Vault.",
+    "h1_top_px": 157,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 157,
+    "words_before_first_heading": 108,
+    "links_total": 282,
+    "links_internal": 251,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T",
+        "href": "/best-esim-usa",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Georgia)",
+        "href": "/georgia-tbilisi-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Japan)",
+        "href": "/japan-tokyo-kyoto-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Claim up to €600 for a delayed flight",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "Compare car rentals with zero deposit",
+        "href": "/discovercars-vs-localrent-vs-economybookings",
+        "tag": "a"
+      },
+      {
+        "text": "Localrent Georgia review (192 impressions)",
+        "href": "/localrent-georgia-tbilisi-car-rental-reviews-model",
+        "tag": "a"
+      },
+      {
+        "text": "PLAY 60S CHALLENGE →",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "REJECT NON-CORE",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "ACCEPT OPTIMAL COOKIES",
+        "href": "",
+        "tag": "button"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 55,
+    "body_text_chars": 38956,
+    "cls": 0,
+    "shift_sources": [],
+    "screenshot": "docs\\ux-probe-2026-12-15\\control-pages\\mobile-http:__localhost:4173_.png"
+  },
+  {
+    "url": "http://localhost:4173/",
+    "tag": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 3917,
+    "h1": "Direct Travel Deals & Promo Code Vault.",
+    "h1_top_px": 201,
+    "first_h2": "Are you a smart traveler? Take the 60S Nomad IQ Test",
+    "first_heading_top_px": 201,
+    "words_before_first_heading": 281,
+    "links_total": 282,
+    "links_internal": 251,
+    "links_external": 31,
+    "ctas_first_viewport": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "href": "#main-content",
+        "tag": "a"
+      },
+      {
+        "text": "BOOK METHAT ™ EASY SCHEDULING & BOOKINGS DIRECT TRAVEL DEALS",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Promo Coupon Vault",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Holiday Packs",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Deal Cards Grid",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Nomad Planner",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Compliance Desk",
+        "href": "",
+        "tag": "button"
+      },
+      {
+        "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T",
+        "href": "/best-esim-usa",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Georgia)",
+        "href": "/georgia-tbilisi-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Plan the whole trip (Japan)",
+        "href": "/japan-tokyo-kyoto-complete-travel-guide",
+        "tag": "a"
+      },
+      {
+        "text": "Claim up to €600 for a delayed flight",
+        "href": "/flights",
+        "tag": "a"
+      },
+      {
+        "text": "Compare car rentals with zero deposit",
+        "href": "/discovercars-vs-localrent-vs-economybookings",
+        "tag": "a"
+      }
+    ],
+    "images_without_dims": 0,
+    "images_total": 55,
+    "body_text_chars": 39129,
+    "cls": 0,
+    "shift_sources": [],
+    "screenshot": "docs\\ux-probe-2026-12-15\\control-pages\\desktop-http:__localhost:4173_.png"
+  }
+]

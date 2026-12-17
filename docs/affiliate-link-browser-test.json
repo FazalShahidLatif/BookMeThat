@@ -1,0 +1,239 @@
+{
+  "results": [
+    {
+      "url": "https://airalo.tpk.lu/...",
+      "final": "https://airalo.tpk.lu/...",
+      "title": "\ud83d\udc34",
+      "text": "404 page not found",
+      "verdict": "unconfirmed",
+      "attempt": 1
+    },
+    {
+      "url": "https://airhelp.tpk.lu/O7W8mEaB",
+      "final": "https://airhelp.tpk.lu/O7W8mEaB",
+      "title": "\ud83d\udc34",
+      "text": "{\"error\":\"not found a link\",\"status\":404}",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://compensair.tpk.lu/77zG0qTq",
+      "final": "https://compensair.tpk.lu/77zG0qTq",
+      "title": "\ud83d\udc34",
+      "text": "{\"error\":\"not found a link\",\"status\":404}",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://economybookings.tpk.lu/koWZfRVI",
+      "final": "https://www.economybookings.com/?btag=travelpayouts&tpo_uid=83a904a56a5c411e9b538fc5b-685596",
+      "title": "\ud83d\udc34 Just a moment...",
+      "text": "www.economybookings.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a66f094f48ce9095 Performance and Security by Cloudflare Privacy",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://ektatraveling.tpk.lu/2dmZqZZg",
+      "final": "https://ektatraveling.tpk.lu/2dmZqZZg",
+      "title": "\ud83d\udc34",
+      "text": "marker is not subscribed to campaign",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://gocity.tpk.lu/u1mHhjxd",
+      "error": "_IPCResponseTimeout: Page.navigate timed out after 5s waiting for the daemon",
+      "final": "https://gocity.com/?subId1=137ea20cda3443088b6b86ef4-685596&clickref=1100lDNhiznZ&utm_medium=affiliate&utm_source=partnerize&utm_campaign=travelpayouts&utm_adcampaigngroup=gocity&utm_publisher=travelpayouts&utm_referrer=&utm_content=Influencer+Network&utm_creative=0&~click_id=1100lDNhiznZ&~campaign_id=1011l673",
+      "title": "\ud83d\udc34 Attention Required! | Cloudflare",
+      "text": "Sorry, you have been blocked You are unable to access gocity.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including",
+      "verdict": "live",
+      "attempt": 2
+    },
+    {
+      "url": "https://localrent.tpk.lu/G4vT6NUE",
+      "final": "https://localrent.tpk.lu/G4vT6NUE",
+      "title": "\ud83d\udc34",
+      "text": "{\"error\":\"not found a link\",\"status\":404}",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://nomad.tpk.lu/...",
+      "final": "https://nomad.tpk.lu/...",
+      "title": "\ud83d\udc34",
+      "text": "404 page not found",
+      "verdict": "unconfirmed",
+      "attempt": 1
+    },
+    {
+      "url": "https://qeeq.tpk.lu/D7nSxEBA",
+      "final": "https://qeeq.tpk.lu/D7nSxEBA",
+      "title": "\ud83d\udc34",
+      "text": "{\"error\":\"not found a link\",\"status\":404}",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://saily.tpk.lu/9KzgxKRI",
+      "final": "https://saily.com/?utm_source=8014&utm_medium=affiliate&utm_campaign=126&aff_transaction_id=1024da0ced5827876ccf8ae4dc1965&aff_sub=e3d94da066884d74b421c5e65-685596&aff_offer_id=126&aff_id=8014",
+      "title": "\ud83d\udc34 Just a moment...",
+      "text": "saily.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a66f0a5e5eb0773a Performance and Security by Cloudflare Privacy",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://tp.media/click?shmarker=685596&promo_id=3813&source_type=link&type=click",
+      "final": "https://tp.media/click?shmarker=685596&promo_id=3813&source_type=link&type=click",
+      "title": "\ud83d\udc34",
+      "text": "campaign_id is not valid",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://tp.media/click?shmarker=685596&promo_id=5328&source_type=link&type=click",
+      "final": "https://tp.media/click?shmarker=685596&promo_id=5328&source_type=link&type=click",
+      "title": "\ud83d\udc34",
+      "text": "campaign_id is not valid",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://tp.media/r?marker=685596&p=2377",
+      "final": "https://tp.media/r?marker=685596&p=2377",
+      "title": "\ud83d\udc34",
+      "text": "promo not found",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://tp.media/r?marker=685596&p=3297",
+      "final": "https://tp.media/r?marker=685596&p=3297",
+      "title": "\ud83d\udc34",
+      "text": "promo not found",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://tp.media/r?marker=685596&p=3697",
+      "final": "https://tp.media/r?marker=685596&p=3697",
+      "title": "\ud83d\udc34",
+      "text": "promo not found",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://tp.media/r?marker=685596&p=3801",
+      "final": "https://tp.media/r?marker=685596&p=3801",
+      "title": "\ud83d\udc34",
+      "text": "marker is not subscribed to campaign",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://tp.media/r?marker=685596&p=3813",
+      "final": "https://tp.media/r?marker=685596&p=3813",
+      "title": "\ud83d\udc34",
+      "text": "promo not found",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://tp.media/r?marker=685596&p=5328",
+      "final": "https://tp.media/r?marker=685596&p=5328",
+      "title": "\ud83d\udc34",
+      "text": "marker is not subscribed to campaign",
+      "verdict": "dead",
+      "attempt": 1
+    },
+    {
+      "url": "https://localrent.tpk.lu/YI6tdTTl",
+      "final": "https://www.localrent.com/en/?r=2869&utm_source=travelpayouts&trace_id=fe9b8106b8f541a8876fc5fb2-685596",
+      "title": "\ud83d\udc34 Car rental in Europe, Asia and Africa \u2014 Localrent.com",
+      "text": "Car rental in Europe, Asia and Africa Find a car to your liking for the next trip 4.6 / 5 5421 reviews Choose destination 1722 cars Albania 169 cars Argentina 554 cars Armenia 98 cars Austria 943 cars Azerbaijan 212 cars Bosnia and Herzegovina 451 cars Bulgaria 28 cars Cabo Verde 49 cars Chile 14 c",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://airhelp.tpk.lu/DhUcIRcD",
+      "final": "https://www.airhelp.com/en-int/?a_aid=Travelpayouts&data1=efdc9889799442aeb42d1cea9-685596&utm_campaign=aff-Travelpayouts&utm_medium=affiliate&utm_source=pap",
+      "title": "\ud83d\udc34 AirHelp - #1 Air Passenger Rights Experts",
+      "text": "Airhelp EN Delayed or canceled flight? Get up to \u20ac600! You've got rights when your flight's disrupted. We enforce them and handle everything so you get paid. What went wrong? My flight was delayed My flight was canceled Other (e.g. strike, denied boarding) Find out how much you\u2019re owed FREE COMPE",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://qeeq.tpk.lu/nAGGDc6e",
+      "error": "_IPCResponseTimeout: Page.navigate timed out after 5s waiting for the daemon",
+      "final": "https://www.qeeq.com/?utm_source=travelpayouts&utm_medium=&sub_id=d64fc9bc2d774ca4ae21787f6-685596",
+      "title": "\ud83d\udc34 Car Rentals Worldwide & Travel Discount | QEEQ.COM",
+      "text": "Car Rental Travel Guides US$ Deals Bookings Sign in 24/7 App Best Car Rental Deals Worldwide Affordable Cars & Personalized Adventures Fri Jan 08 10:00 AM Sat Jan 09 10:00 AM Same drop-off location Driver's age: 30-60 Driver's license issued in: Pakistan Rental days: 1 day No Hidden Fees 24/7 Custo",
+      "verdict": "live",
+      "attempt": 2
+    },
+    {
+      "url": "https://compensair.tpk.lu/NgywpzQL",
+      "final": "https://www.compensair.com/en/?utm_source=travelpayouts&utm_medium=affiliate&sub_id=3e2fb8852e164062ab99b6c7b-685596",
+      "title": "\ud83d\udc34 Compensation for flight delay or cancellation | Compensair",
+      "text": "Claim up to \u20ac600 per passenger in case of: Delayed flight Cancelled flight Denied boarding Missed connection Check your flight now in 2 minutes 1 Check your compensation We will provide you our software to check if you are entitled to compensation \u2013 totally free 2 \u20ac450 Average compensation amount",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://yesim.tpk.lu/G4BRVuDa",
+      "final": "https://yesim.tech/?im_ref=&sharedid=685596_&irpid=1209822&deep_link_sub2=irpid.1209822&deep_link_sub3=clickId.&irgwc=1&afsrc=1",
+      "text": "Sign in Join over 4 million users who rely on our eSIMs eSIM mobile data plans for travel and business Global1-Click Installation24/7 Support A VERY MERRY DECEMBER Valid 1\u201331 December Chance to win a \u20ac5,000 trip and other festive prizes Learn more 170+ countries in one eSIM Pay as you go with",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://drimsim.tpk.lu/Nytg5OEC",
+      "final": "https://w1.drimsim.com/en/?utm_travelpayouts_track_id=fac8726909f9407da62226726-685596",
+      "text": "SIM Card for traveling around the world Affordable Internet in 190 countries. No monthly fees or hidden payments. Drimsim skimps on mobile Internet, not on your impressions. ORDER SIM CARD Say hello to Drimsim! Easygoing Drimsim starts working as soon as it's in the phone. Only the provider icon",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://gettransfer.tpk.lu/zUalOSms",
+      "final": "https://gettransfer.com/en?utm_campaign=travelpayouts&utm_source=travelpayouts&utm_medium=cpa&sub_id=709a0a0357894b0eb5c16b603-685596",
+      "text": "Experiences Car hire Yacht charter US$ km Ride for less. Compare offers from drivers. Airport transfers City-to-city rides Hourly rides City rides Find your driver From: address, airport, hotel To: address, airport, hotel Get offers See car photos before you pay Compare offers from drivers Choose th",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://bikesbooking.tpk.lu/m68zE4eF",
+      "final": "https://bikesbooking.com/en/?utm_source=travelpayouts&sub_id=1d24afe5e7d8462c81279d1b9-685596",
+      "text": "EUR Add rental Search for a rental Country: Select country Pick-up City: Select city Return to the same location Pick-up Date: 10 : 00 Drop-off Date: 10 : 00 Type: Bicycle Scooter Motorcycle Quad bike No hidden commissions No credit card fees Search, Compare & Save Search Rent a motorcycle, scoo",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://autoeurope.tpk.lu/W4ORKTUt",
+      "final": "https://www.autoeurope.eu/?aff=travelpayoutseu&sub_id=5287231271da4-685596",
+      "text": "CAR RENTAL MOTORHOME HIRE PARTNERS HELP MY ACCOUNT AUTO EUROPE CAR RENTAL MOTORHOME HIRE PARTNERS HELP MY ACCOUNT EUROPE GLOBAL SALE UP TO 20% OFF CAR HIRE ACCESS OUR MEMBER-ONLY DISCOUNTS AND MAXIMIZE YOUR SAVINGS! SIGN UP / IN HERE SEARCH AND COMPARE CAR RENTAL RATES PICK-UP LOCATION: Drop-off at",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://getrentacar.tpk.lu/3igontje",
+      "error": "_IPCResponseTimeout: Page.navigate timed out after 5s waiting for the daemon",
+      "final": "https://getrentacar.com/?track_id=eeef30983e394e5882bbe2ecb-685596&utm_source=travelpayouts&utm_medium=partner_cpa&utm_campaign=partner",
+      "text": "getrentacar.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a66f131ded2a4dd8 Performance and Security by Cloudflare Privacy",
+      "verdict": "live",
+      "attempt": 2
+    },
+    {
+      "url": "https://searadar.tpk.lu/Xr7qE7op",
+      "final": "https://searadar.com/",
+      "text": "Search yachts Charter yachts the easy way! Answer 8 simple questions and receive a selection of the best yachts directly on WhatsApp Where do you want to go? Next Guaranteed availability, online booking and payment Only yachts with the highest ratings from verified charter companies ONLINE BOO",
+      "verdict": "live",
+      "attempt": 1
+    },
+    {
+      "url": "https://wegotrip.tpk.lu/V5RH9CtE",
+      "final": "https://wegotrip.com/?utm_source=travelpayouts&sub_id=4900aaa489c14a7597aaec1e6-685596",
+      "text": "EUR ? Book attraction tickets with audio guides Search Instant access Open your tour from the link we send. No app required. Explore at your pace Start, pause, and continue whenever you like. Online or offline Listen in your browser or download the tour in the app. TOP activities worldwide Bes",
+      "verdict": "live",
+      "attempt": 1
+    }
+  ]
+}

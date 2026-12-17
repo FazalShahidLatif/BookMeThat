@@ -1,0 +1,108 @@
+{
+  "sitemap": {
+    "live_count": 75,
+    "built_count": 75,
+    "sets_equal": true,
+    "only_live": [],
+    "only_built": [],
+    "non_ok": []
+  },
+  "affiliate_links": {
+    "distinct_external": 33,
+    "failing_external": [
+      {
+        "url": "https://airalo.tpk.lu/...",
+        "status": 404,
+        "final": "https://airalo.tpk.lu/..."
+      },
+      {
+        "url": "https://airhelp.tpk.lu/O7W8mEaB",
+        "status": 404,
+        "final": "https://airhelp.tpk.lu/O7W8mEaB"
+      },
+      {
+        "url": "https://compensair.tpk.lu/77zG0qTq",
+        "status": 404,
+        "final": "https://compensair.tpk.lu/77zG0qTq"
+      },
+      {
+        "url": "https://economybookings.tpk.lu/koWZfRVI",
+        "status": 403,
+        "final": "https://www.economybookings.com/?btag=travelpayouts&tpo_uid=fe4409903ec6499594fb5ebb9-685596"
+      },
+      {
+        "url": "https://ektatraveling.tpk.lu/2dmZqZZg",
+        "status": 400,
+        "final": "https://ektatraveling.tpk.lu/2dmZqZZg"
+      },
+      {
+        "url": "https://gocity.tpk.lu/u1mHhjxd",
+        "status": 403,
+        "final": "https://gocity.com/?subId1=a47c0c4a1e784269a10b8d84f-685596&clickref=1100lDNhhJNW&utm_medium=affiliate&utm_source=partnerize&utm_campaign=travelpayouts&utm_adcampaigngroup=gocity&utm_publisher=travelpayouts&utm_referrer=&utm_content=Influencer+Network&utm_creative=0&~click_id=1100lDNhhJNW&~campaign_id=1011l673"
+      },
+      {
+        "url": "https://localrent.tpk.lu/G4vT6NUE",
+        "status": 404,
+        "final": "https://localrent.tpk.lu/G4vT6NUE"
+      },
+      {
+        "url": "https://nomad.tpk.lu/...",
+        "status": 404,
+        "final": "https://nomad.tpk.lu/..."
+      },
+      {
+        "url": "https://qeeq.tpk.lu/D7nSxEBA",
+        "status": 404,
+        "final": "https://qeeq.tpk.lu/D7nSxEBA"
+      },
+      {
+        "url": "https://saily.tpk.lu/9KzgxKRI",
+        "status": 403,
+        "final": "https://saily.com/?utm_source=8014&utm_medium=affiliate&utm_campaign=126&aff_transaction_id=102dcdba706c03943c61a19199e947&aff_sub=06904f7f357145daa026f5992-685596&aff_offer_id=126&aff_id=8014"
+      },
+      {
+        "url": "https://tp.media/click?shmarker=685596&promo_id=3813&source_type=link&type=click",
+        "status": 400,
+        "final": "https://tp.media/click?shmarker=685596&promo_id=3813&source_type=link&type=click"
+      },
+      {
+        "url": "https://tp.media/click?shmarker=685596&promo_id=5328&source_type=link&type=click",
+        "status": 400,
+        "final": "https://tp.media/click?shmarker=685596&promo_id=5328&source_type=link&type=click"
+      },
+      {
+        "url": "https://tp.media/r?marker=685596&p=2377",
+        "status": 404,
+        "final": "https://tp.media/r?marker=685596&p=2377"
+      },
+      {
+        "url": "https://tp.media/r?marker=685596&p=3297",
+        "status": 404,
+        "final": "https://tp.media/r?marker=685596&p=3297"
+      },
+      {
+        "url": "https://tp.media/r?marker=685596&p=3697",
+        "status": 404,
+        "final": "https://tp.media/r?marker=685596&p=3697"
+      },
+      {
+        "url": "https://tp.media/r?marker=685596&p=3801",
+        "status": 400,
+        "final": "https://tp.media/r?marker=685596&p=3801"
+      },
+      {
+        "url": "https://tp.media/r?marker=685596&p=3813",
+        "status": 404,
+        "final": "https://tp.media/r?marker=685596&p=3813"
+      },
+      {
+        "url": "https://tp.media/r?marker=685596&p=5328",
+        "status": 400,
+        "final": "https://tp.media/r?marker=685596&p=5328"
+      }
+    ],
+    "distinct_site_go": 0,
+    "failing_site_go": [],
+    "go_destinations": {}
+  }
+}

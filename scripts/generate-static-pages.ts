@@ -226,90 +226,299 @@ const pages: Array<{ path: string; title: string; description: string; noindex?:
 
     description: 'Check if a delayed, canceled or denied flight qualifies for compensation, and learn how to claim under EU261 and US rules.',
 
-    content: `<h1>Flight Delay Compensation Hub: EU261, UK261 & US Rules</h1>
-<p>If your flight is delayed, canceled or you are denied boarding, you may be entitled to money or care. The rules depend on the airline, the route, the notice you received and what caused the problem. This hub explains the main claims, how to check eligibility, what evidence to keep and how to claim. It is a practical starting point, not legal advice; rules can change and individual cases vary.</p>
+    content: `<div id="global-layout-root">
+  <!-- Static Header (matches NavBar structure) -->
+  <header class="bg-white border-b border-[#E5E5E1] sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-14">
+        <div class="flex items-center gap-6">
+          <a href="/" class="flex items-center gap-2 shrink-0" aria-label="BookMeThat Home">
+            <svg class="w-8 h-8 text-[#B84200]" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#B84200"/><path d="M8 16L14 22L24 10" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="font-serif font-bold text-xl text-gray-900 italic hidden sm:block">BookMeThat</span>
+          </a>
+          <nav class="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+            <a href="/esim" class="min-h-[44px] px-3 py-2 text-[11px] font-mono font-bold uppercase tracking-wider text-gray-700 hover:text-[#B84200] transition-colors">eSIM</a>
+            <a href="/car-rental" class="min-h-[44px] px-3 py-2 text-[11px] font-mono font-bold uppercase tracking-wider text-gray-700 hover:text-[#B84200] transition-colors">Car Rental</a>
+            <a href="/flights" class="min-h-[44px] px-3 py-2 text-[11px] font-mono font-bold uppercase tracking-wider text-[#B84200] border-b-2 border-[#B84200]">Flights</a>
+            <a href="/calculators" class="min-h-[44px] px-3 py-2 text-[11px] font-mono font-bold uppercase tracking-wider text-gray-700 hover:text-[#B84200] transition-colors">Calculators</a>
+            <a href="/ai-seo" class="min-h-[44px] px-3 py-2 text-[11px] font-mono font-bold uppercase tracking-wider text-gray-700 hover:text-[#B84200] transition-colors">AI Planner</a>
+          </nav>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="/contact" class="min-h-[44px] px-4 py-2 text-[10px] font-mono font-bold uppercase tracking-wider text-gray-700 hover:text-[#B84200] transition-colors hidden sm:block">Contact</a>
+          <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer nofollow sponsored" class="min-h-[44px] bg-[#B84200] text-white px-4 py-2 text-[10px] font-mono font-bold uppercase tracking-wider hover:bg-[#7A2A00] transition-colors">Check Compensation</a>
+        </div>
+      </div>
+    </div>
+  </header>
 
-<div style="background:#F8F7F2;border:2px solid #E5E5E1;padding:1.25rem 1.25rem 1rem;margin:1.5rem 0;border-radius:6px;">
-        <h3 style="margin:0 0 .5rem;font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B84200;">⚡ Claim route at a glance (2026)</h3>
-        <p style="margin:0 0 .75rem;font-size:13px;line-height:1.6;color:#1F2937;"><strong>Best value:</strong> claim directly with the airline first — it is free and you keep the full amount. <strong>Want it handled:</strong> AirHelp or Compensair file the claim for you on a no-win, no-fee basis, and take a share only if the airline pays.</p>
-        <div style="overflow-x:auto;margin:0 0 .85rem;">
-          <table style="width:100%;border-collapse:collapse;font-size:12px;">
-            <thead>
-              <tr style="background:#FFFFFF;border-bottom:2px solid #E5E5E1;text-align:left;text-transform:uppercase;letter-spacing:.06em;font-size:10px;color:#4B5563;">
-                <th style="padding:8px 6px;">What you want</th>
-                <th style="padding:8px 6px;">Pick</th>
-                <th style="padding:8px 6px;">What it does</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr style="border-bottom:1px solid #E5E5E1;">
-                <td style="padding:8px 6px;vertical-align:top;">I want to claim directly and keep the full amount</td>
-                <td style="padding:8px 6px;vertical-align:top;font-weight:700;">Airline claims form</td>
-                <td style="padding:8px 6px;vertical-align:top;">Free; escalate to your national authority if refused</td>
-              </tr>
-              <tr style="border-bottom:1px solid #E5E5E1;">
-                <td style="padding:8px 6px;vertical-align:top;">I want the claim filed for me</td>
-                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">AirHelp</a></td>
-                <td style="padding:8px 6px;vertical-align:top;">Free eligibility check; commission only if it recovers money</td>
-              </tr>
-              <tr style="border-bottom:1px solid #E5E5E1;">
-                <td style="padding:8px 6px;vertical-align:top;">I want to compare the two services first</td>
-                <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="/flight-delay-compensation-compensair-airhelp" style="color:#B84200;text-decoration:underline;">Compensair vs AirHelp</a></td>
-                <td style="padding:8px 6px;vertical-align:top;">See fees, coverage and when each is worth it</td>
-              </tr>
-            </tbody>
-          </table>
+  <main id="main-content" class="flex-1">
+    <!-- Hero Section -->
+    <section id="hero" class="relative pt-10 pb-16 lg:pb-20" style="background:#F8F7F2;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Left Column: Hero Content + Challenge Box -->
+          <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold italic text-gray-900 leading-tight">Flight Delay Compensation Hub: EU261, UK261 &amp; US Rules</h1>
+            <p class="text-gray-700 text-base sm:text-lg leading-relaxed max-w-xl">If your flight is delayed, canceled or you are denied boarding, you may be entitled to money or care. The rules depend on the airline, the route, the notice you received and what caused the problem. This hub explains the main claims, how to check eligibility, what evidence to keep and how to claim. It is a practical starting point, not legal advice; rules can change and individual cases vary.</p>
+
+            <!-- Claim Route at a Glance -->
+            <div style="background:#F8F7F2;border:2px solid #E5E5E1;padding:1.25rem 1.25rem 1rem;margin:1.5rem 0;border-radius:6px;">
+              <h3 style="margin:0 0 .5rem;font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B84200;">⚡ Claim route at a glance (2026)</h3>
+              <p style="margin:0 0 .75rem;font-size:13px;line-height:1.6;color:#1F2937;"><strong>Best value:</strong> claim directly with the airline first — it is free and you keep the full amount. <strong>Want it handled:</strong> AirHelp or Compensair file the claim for you on a no-win, no-fee basis, and take a share only if the airline pays.</p>
+              <div style="overflow-x:auto;margin:0 0 .85rem;">
+                <table style="width:100%;border-collapse:collapse;font-size:12px;">
+                  <thead>
+                    <tr style="background:#FFFFFF;border-bottom:2px solid #E5E5E1;text-align:left;text-transform:uppercase;letter-spacing:.06em;font-size:10px;color:#4B5563;">
+                      <th style="padding:8px 6px;">What you want</th>
+                      <th style="padding:8px 6px;">Pick</th>
+                      <th style="padding:8px 6px;">What it does</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr style="border-bottom:1px solid #E5E5E1;">
+                      <td style="padding:8px 6px;vertical-align:top;">I want to claim directly and keep the full amount</td>
+                      <td style="padding:8px 6px;vertical-align:top;font-weight:700;">Airline claims form</td>
+                      <td style="padding:8px 6px;vertical-align:top;">Free; escalate to your national authority if refused</td>
+                    </tr>
+                    <tr style="border-bottom:1px solid #E5E5E1;">
+                      <td style="padding:8px 6px;vertical-align:top;">I want the claim filed for me</td>
+                      <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:#B84200;text-decoration:underline;">AirHelp</a></td>
+                      <td style="padding:8px 6px;vertical-align:top;">Free eligibility check; commission only if it recovers money</td>
+                    </tr>
+                    <tr style="border-bottom:1px solid #E5E5E1;">
+                      <td style="padding:8px 6px;vertical-align:top;">I want to compare the two services first</td>
+                      <td style="padding:8px 6px;vertical-align:top;font-weight:700;"><a href="/flight-delay-compensation-compensair-airhelp" style="color:#B84200;text-decoration:underline;">Compensair vs AirHelp</a></td>
+                      <td style="padding:8px 6px;vertical-align:top;">See fees, coverage and when each is worth it</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Check your flight on AirHelp →</a>
+                <a href="https://compensair.tpk.lu/NgywpzQL" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#111827;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Check your flight with Compensair →</a>
+                <a href="/flight-delay-compensation-compensair-airhelp" style="display:inline-block;background:#FFFFFF;color:#111827;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;border:1.5px solid #111827;">Compare the two services</a>
+              </div>
+              <p style="margin:.75rem 0 0;font-size:11px;line-height:1.5;color:#4B5563;">You can still claim directly with the airline first — free. Claims companies may charge a fee or take a share only if the airline pays; check their terms before you submit. These are affiliate links: they do not change what the airline owes you. Rules, fees and claim windows can change, so confirm the details before you rely on them. Updated December 2026.</p>
+            </div>
+
+            <!-- Interactive Diagnostic Challenge Box -->
+            <div class="bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm border-y border-r border-[#E5E5E1]">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-[#B84200] animate-ping"></span>
+                  <span class="text-[9px] font-mono font-bold tracking-wider uppercase text-[#B84200]">Interactive Diagnostic Challenge</span>
+                </div>
+                <h2 class="text-sm font-bold font-serif italic text-gray-950 leading-tight">Are you a smart traveler? Take the 60S Nomad IQ Test</h2>
+                <p class="text-xs text-gray-700 font-sans leading-normal">Read real scenarios to spot hidden carrier markup charges and secure a special secret coupon code.</p>
+              </div>
+              <button class="min-h-[44px] inline-flex items-center justify-center bg-[#1A1A1A] hover:bg-[#B84200] text-white text-[9.5px] font-mono font-bold uppercase py-2.5 px-4 whitespace-nowrap self-start sm:self-center cursor-pointer transition-colors" disabled>Play 60S Challenge →</button>
+            </div>
+
+            <!-- Verified Coupon Codes Bar -->
+            <div class="flex flex-wrap gap-x-6 gap-y-2 text-[9.5px] font-mono text-gray-700 uppercase tracking-wider font-semibold">
+              <span class="flex items-center gap-1"><span class="w-3.5 h-3.5 text-[#B84200]" aria-hidden="true">%</span> Verified ACTIVE Coupon Codes</span>
+              <span class="flex items-center gap-1"><span class="w-3.5 h-3.5 text-[#B84200]" aria-hidden="true">⌖</span> Direct Car, eSIM &amp; Tour Portals</span>
+              <span class="flex items-center gap-1"><span class="w-3.5 h-3.5 text-[#B84200]" aria-hidden="true">⛨</span> No Hidden Added Commissions</span>
+            </div>
+          </div>
+
+          <!-- Right Column: CDN Node Simulator + Search Form -->
+          <div class="lg:col-span-5">
+            <div class="bg-white border border-[#E5E5E1] p-6 sm:p-8 shadow-[0_4px_25px_rgba(0,0,0,0.02)] relative" style="min-height: 400px;">
+              <div class="mb-4">
+                <h2 class="text-[10px] font-mono font-bold text-gray-700 uppercase tracking-widest">Global CDN Node Simulator</h2>
+                <h3 class="text-base font-serif font-bold italic mt-0.5 text-gray-900">Configure Local Router Edge</h3>
+              </div>
+              <div class="grid grid-cols-5 gap-1.5 mb-5">
+                <button class="min-h-[44px] p-2 border rounded flex flex-col items-center justify-center text-center select-none bg-[#B84200] border-[#B84200] text-white font-bold" disabled><span class="text-[10px] font-bold block uppercase">FRA</span><span class="text-[8px] font-mono tracking-tighter block mt-0.5 opacity-90 font-semibold">12ms</span></button>
+                <button class="min-h-[44px] p-2 border rounded flex flex-col items-center justify-center text-center select-none bg-white border-gray-300 text-gray-800" disabled><span class="text-[10px] font-bold block uppercase">NRT</span><span class="text-[8px] font-mono tracking-tighter block mt-0.5 opacity-90 font-semibold">89ms</span></button>
+                <button class="min-h-[44px] p-2 border rounded flex flex-col items-center justify-center text-center select-none bg-white border-gray-300 text-gray-800" disabled><span class="text-[10px] font-bold block uppercase">SFO</span><span class="text-[8px] font-mono tracking-tighter block mt-0.5 opacity-90 font-semibold">156ms</span></button>
+                <button class="min-h-[44px] p-2 border rounded flex flex-col items-center justify-center text-center select-none bg-white border-gray-300 text-gray-800" disabled><span class="text-[10px] font-bold block uppercase">SIN</span><span class="text-[8px] font-mono tracking-tighter block mt-0.5 opacity-90 font-semibold">42ms</span></button>
+                <button class="min-h-[44px] p-2 border rounded flex flex-col items-center justify-center text-center select-none bg-white border-gray-300 text-gray-800" disabled><span class="text-[10px] font-bold block uppercase">LHR</span><span class="text-[8px] font-mono tracking-tighter block mt-0.5 opacity-90 font-semibold">8ms</span></button>
+              </div>
+
+              <!-- Booking Search Form (Static Placeholder) -->
+              <form class="space-y-3.5">
+                <div>
+                  <label class="block text-[10px] font-mono font-bold text-gray-700 uppercase tracking-widest mb-1.5">Destination</label>
+                  <input type="text" placeholder="Tokyo, Paris, New York..." class="w-full px-4 py-3 border border-[#E5E5E1] bg-white text-gray-900 placeholder-gray-400 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-[#B84200] focus:border-transparent transition" disabled />
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-[10px] font-mono font-bold text-gray-700 uppercase tracking-widest mb-1.5">Check-in</label>
+                    <input type="date" class="w-full px-4 py-3 border border-[#E5E5E1] bg-white text-gray-900 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-[#B84200] focus:border-transparent transition" disabled />
+                  </div>
+                  <div>
+                    <label class="block text-[10px] font-mono font-bold text-gray-700 uppercase tracking-widest mb-1.5">Check-out</label>
+                    <input type="date" class="w-full px-4 py-3 border border-[#E5E5E1] bg-white text-gray-900 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-[#B84200] focus:border-transparent transition" disabled />
+                  </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-[10px] font-mono font-bold text-gray-700 uppercase tracking-widest mb-1.5">Travelers</label>
+                    <select class="w-full px-4 py-3 border border-[#E5E5E1] bg-white text-gray-900 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-[#B84200] focus:border-transparent transition" disabled>
+                      <option>1 Adult</option>
+                      <option>2 Adults</option>
+                      <option>3 Adults</option>
+                      <option>4 Adults</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-[10px] font-mono font-bold text-gray-700 uppercase tracking-widest mb-1.5">Class</label>
+                    <select class="w-full px-4 py-3 border border-[#E5E5E1] bg-white text-gray-900 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-[#B84200] focus:border-transparent transition" disabled>
+                      <option>Economy</option>
+                      <option>Premium Economy</option>
+                      <option>Business</option>
+                      <option>First</option>
+                    </select>
+                  </div>
+                </div>
+                <button type="submit" class="w-full min-h-[48px] bg-[#B84200] text-white font-mono font-bold uppercase py-3 px-6 text-sm tracking-widest cursor-pointer transition-colors" disabled>Search Flights &amp; Stays →</button>
+              </form>
+            </div>
+          </div>
         </div>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;">
-          <a href="https://airhelp.tpk.lu/DhUcIRcD" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#B84200;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Check your flight on AirHelp →</a>
-          <a href="https://compensair.tpk.lu/NgywpzQL" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display:inline-block;background:#111827;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;">Check your flight with Compensair →</a>
-          <a href="/flight-delay-compensation-compensair-airhelp" style="display:inline-block;background:#FFFFFF;color:#111827;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:4px;border:1.5px solid #111827;">Compare the two services</a>
+      </div>
+    </section>
+
+    <!-- Core Calculators Section (matches React structure) -->
+    <section id="core-calculators" class="py-14 bg-[#F8F7F2] border-b border-[#E5E5E1]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-xl mx-auto space-y-2 mb-8">
+          <span class="text-[10px] tracking-widest uppercase text-gray-700 font-bold font-mono">Affiliate Toolbox Cabinet</span>
+          <h2 class="text-2xl font-serif font-bold italic text-gray-900">Unified Logistics Cab</h2>
+          <p class="text-xs text-gray-700 font-sans leading-relaxed">Responsive estimators to check direct travel costs and secure local conversion codes.</p>
         </div>
-        <p style="margin:.75rem 0 0;font-size:11px;line-height:1.5;color:#4B5563;">You can still claim directly with the airline first — free. Claims companies may charge a fee or take a share only if the airline pays; check their terms before you submit. These are affiliate links: they do not change what the airline owes you. Rules, fees and claim windows can change, so confirm the details before you rely on them. Updated December 2026.</p>
+
+        <div class="flex justify-center border-b border-[#E5E5E1] mb-6 overflow-x-auto whitespace-nowrap">
+          <a href="/flights" class="min-h-[44px] flex items-center justify-center px-4 sm:px-6 py-2.5 text-[9.5px] uppercase tracking-widest font-mono font-bold border-b-2 border-[#B84200] text-[#B84200] font-extrabold cursor-pointer select-none">AI Routes &amp; Stays (Expedia)</a>
+          <a href="/planner" class="min-h-[44px] flex items-center justify-center px-4 sm:px-6 py-2.5 text-[9.5px] uppercase tracking-widest font-mono font-bold border-b-2 border-transparent text-gray-700 hover:text-gray-950 hover:border-gray-300 cursor-pointer select-none">Interactive Nomad Planner</a>
+          <a href="/calculators" class="min-h-[44px] flex items-center justify-center px-4 sm:px-6 py-2.5 text-[9.5px] uppercase tracking-widest font-mono font-bold border-b-2 border-transparent text-gray-700 hover:text-gray-950 hover:border-gray-300 cursor-pointer select-none">Free Travel Calculators</a>
+          <a href="/calculators/car-esim-cost-estimator" class="min-h-[44px] flex items-center justify-center px-4 sm:px-6 py-2.5 text-[9.5px] uppercase tracking-widest font-mono font-bold border-b-2 border-transparent text-gray-700 hover:text-gray-950 hover:border-gray-300 cursor-pointer select-none">Car &amp; eSIM Cost Estimator</a>
+          <a href="/esim" class="min-h-[44px] flex items-center justify-center px-4 sm:px-6 py-2.5 text-[9.5px] uppercase tracking-widest font-mono font-bold border-b-2 border-transparent text-gray-700 hover:text-gray-950 hover:border-gray-300 cursor-pointer select-none">Topical SEO Silos</a>
+          <a href="/heatmap" class="min-h-[44px] flex items-center justify-center px-4 sm:px-6 py-2.5 text-[9.5px] uppercase tracking-widest font-mono font-bold border-b-2 border-transparent text-gray-700 hover:text-gray-950 hover:border-gray-300 cursor-pointer select-none">AI Keyword Potential Heatmap</a>
+          <a href="/faq" class="min-h-[44px] flex items-center justify-center px-4 sm:px-6 py-2.5 text-[9.5px] uppercase tracking-widest font-mono font-bold border-b-2 border-transparent text-gray-700 hover:text-gray-950 hover:border-gray-300 cursor-pointer select-none">FAQ Intelligence</a>
+          <a href="/challenge" class="min-h-[44px] flex items-center justify-center px-4 sm:px-6 py-2.5 text-[9.5px] uppercase tracking-widest font-mono font-bold border-b-2 border-transparent text-gray-700 hover:text-gray-950 hover:border-gray-300 cursor-pointer select-none">Nomad IQ Challenge (60s)</a>
+        </div>
+
+        <!-- Content Area with HubGuide -->
+        <div class="bg-white border border-[#E5E5E1] p-6 sm:p-8 shadow-[0_4px_25px_rgba(0,0,0,0.02)] view-enter">
+          <div class="hub-guide" style="max-width: 48rem; margin: 0 auto; color: #111827; font-size: 15px; line-height: 1.75;">
+            <style>
+              .hub-guide { max-width: 48rem; margin: 0 auto; color: #111827; font-size: 15px; line-height: 1.75; }
+              .hub-guide h2 { margin: 2rem 0 0.75rem; font-family: Georgia, 'Times New Roman', serif; font-size: 1.55rem; line-height: 1.25; color: #111827; }
+              .hub-guide p { margin: 0 0 1rem; }
+              .hub-guide ul, .hub-guide ol { margin: 0 0 1rem 1.25rem; padding: 0; }
+              .hub-guide li { margin: 0.35rem 0; }
+              .hub-guide a { color: #B84200; text-decoration: underline; text-underline-offset: 2px; }
+              .hub-guide a:hover { color: #7A2A00; }
+              .hub-guide strong { font-weight: 700; }
+              @media (min-width: 640px) { .hub-guide { font-size: 16px; } }
+            </style>
+            <h2>What counts as a delay or cancellation?</h2>
+            <p>Under EU Regulation 261/2004, compensation is usually based on your arrival time at the final destination. A delay of three hours or more can qualify, depending on the distance and the reason. A cancellation can qualify, especially if you are notified with little notice. Denied boarding can also qualify when you are moved to another flight or asked to give up your seat. UK261 applies to many UK flights and has similar rules, with some differences. US rules are different: the US Department of Transportation requires refunds for canceled flights in many cases, but there is no fixed EU-style cash compensation for every delay.</p>
+
+            <h2>How compensation is calculated</h2>
+            <p>For EU261, the amount is based on the distance of the flight: about €250 for shorter flights, €400 for medium-distance flights and €600 for long-haul flights, with some variations. The exact band depends on the route and the airline's operating country. A delay of three hours or more at the final destination is the usual threshold, but the airline can argue that extraordinary circumstances, such as severe weather or an air traffic control strike, explain the problem. The airline must usually show that it could not have avoided the delay even with reasonable measures.</p>
+            <p>A cancellation is often stronger than a delay if you are notified close to the departure time. If you cancel your own flight, you may get a refund or rebooking, but not EU261 compensation. If the airline cancels, ask for your options in writing: refund, rebooking or compensation. Compensation is separate from a refund.</p>
+
+            <h2>How to claim</h2>
+            <ol>
+              <li>Keep your booking confirmation, tickets, boarding passes, itinerary, receipts and any emails from the airline.</li>
+              <li>Note the flight number, dates, routes, scheduled and actual arrival times, and the reason if you know it.</li>
+              <li>Check the distance and the delay threshold. Use a calculator or the airline's claims form.</li>
+              <li>Contact the airline in writing. Use the claims form or email, and keep a copy.</li>
+              <li>If the airline rejects the claim or does not respond, use a claims company or the national enforcement body for the country where the airline is based.</li>
+              <li>Follow up and keep records of every reply. Claims companies usually charge a fee or take a percentage, so compare the offer.</li>
+            </ol>
+
+            <h2>What airlines may argue</h2>
+            <p>Airlines often say the delay was caused by extraordinary circumstances, that the flight was not delayed enough, that the ticket was invalid, or that another carrier operated the flight. They may also argue that you missed the check-in or boarding cutoff. Respond with evidence: booking confirmation, boarding passes, weather or air traffic control notices, and the airline's own communications. Do not accept a vague answer; ask for the specific reason and the policy they are applying.</p>
+
+            <h2>What if the airline says the delay was "extraordinary"?</h2>
+            <p>The airline must be able to show that the problem was genuinely outside its control and that it could not have avoided it. Severe weather, air traffic control strikes and security incidents are common examples. A technical fault or a staff shortage is usually not enough, but the exact test depends on the facts. Ask the airline for the specific reason and the evidence it is relying on. Keep the airline's response; if it is vague, ask for the operational reason in writing.</p>
+
+            <h2>Refunds, rebooking and compensation</h2>
+            <p>If your flight is canceled, you may have a choice between a refund and rebooking. Under EU261, you may also be entitled to compensation, but the airline may offer care and rebooking first. A refund is not the same as compensation. If you are offered a voucher, read the expiry and conditions. If you are denied boarding, you may be entitled to compensation and care, depending on why you were denied.</p>
+
+            <h2>What care should you expect?</h2>
+            <p>Even when compensation does not apply, you may still have rights to care. Under EU261, a delayed flight usually means meals, refreshments and, if you are stuck overnight, accommodation and transport, depending on how long you wait. A cancellation often means rebooking or a refund, plus care while you wait. These entitlements can end when the delay is caused by extraordinary circumstances, so the airline may offer help without cash compensation. Keep every receipt for meals, hotels and transport if you paid for them yourself; some claims can include those costs. If the airline fails to provide care, ask for it in writing and keep the refusal.</p>
+
+            <h2>Where to go next</h2>
+            <ul>
+              <li><a href="/airhelp-flight-delay-compensation-eu261-guide">EU261 flight delay compensation guide</a> — the main rules and examples.</li>
+              <li><a href="/flight-delay-cancellation-refund-chargeback-guide">Delay, cancellation and chargeback guide</a> — refunds, credit cards and escalation.</li>
+              <li><a href="/claiming-flight-reimbursement-us-dot-vs-eu261">US DOT vs EU261</a> — compare the US and EU systems.</li>
+              <li><a href="/passenger-rights-north-america-asia-pacific-flights">Passenger rights beyond Europe</a> — rules in other regions.</li>
+              <li><a href="/smart-jetsetter-booking-savings-compensation-playbook">Smart Jetsetter playbook</a> — booking, delay and claim strategy.</li>
+              <li><a href="/expedia-hotel-flight-cart-bundling-hacks">Expedia bundling hacks</a> — when a package can change the claim.</li>
+              <li><a href="/calculators/eu261-compensation-calculator">EU261 compensation calculator</a> — check the standard band for your route and delay.</li>
+            </ul>
+
+            <h2>How we choose</h2>
+            <p>We explain the rules in plain language and link to the guides that cover the details. We note that claims companies take a fee and that outcomes depend on the facts. Some links are affiliate links; they do not change the price you pay. Confirm the current rules with the airline or the relevant authority before you claim. Updated December 2026.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compliance Desk Section -->
+    <section id="compliance-desk" class="py-14 bg-white">
+      <div class="max-w-4xl mx-auto px-4 text-center space-y-6">
+        <span class="inline-flex items-center gap-1.5 text-[9px] text-gray-700 font-mono font-bold uppercase tracking-widest border border-gray-300 px-2.5 py-1">⛨ Legal Disclosures &amp; Compliance Desk</span>
+        <h2 class="text-xl font-serif font-bold italic text-gray-900">Official Regulatory Declarations</h2>
+        <p class="text-xs text-gray-700 font-sans leading-relaxed max-w-2xl mx-auto">BookMeThat operates in full transparency with FTC affiliate directories under publisher code 685596. We integrate direct checkout hyperlinks to verified carrier networks, charging zero additional middleman markups.</p>
+        <div class="text-left border border-[#E5E5E1] bg-[#F8F7F2] p-4 sm:p-5 text-xs max-h-[300px] overflow-y-auto font-sans leading-relaxed">
+          <h3 class="font-bold mb-2">Privacy Policy</h3>
+          <p class="mb-4">This page explains what BookMeThat collects, why, and the choices you have. We use analytics and affiliate links; analytics may record page views and device data, and affiliate links may track a click to a partner. We collect information you give us through forms, plus technical data needed to run the site. We do not sell personal data. We use service providers to host, analyze and deliver the site, and we keep data only as long as needed for the service, legal obligations or disputes. You can ask to access, correct or delete your information, or object to certain processing, by emailing the contact address.</p>
+          <h3 class="font-bold mb-2">Terms of Service</h3>
+          <p class="mb-4">These terms cover your use of the BookMeThat site and guides. The site is for information; it is not a booking engine, insurance policy or travel contract. Always confirm prices, coverage, cancellation and deposit terms with the provider before you pay. You may not use the site to violate law, upload malicious code, or scrape content without permission. Links to partners are provided for convenience; we are not responsible for their acts, omissions or terms.</p>
+          <h3 class="font-bold mb-2">Cookie Policy</h3>
+          <p class="mb-4">We use cookies for analytics, affiliate tracking, and consent management. Essential cookies are always active. Analytics and marketing cookies require your consent. You can manage preferences via the cookie banner.</p>
+          <h3 class="font-bold mb-2">Refund Policy</h3>
+          <p>BookMeThat does not sell products directly. Refunds for partner services are subject to their terms. Contact the relevant provider for refund requests.</p>
+        </div>
+      </div    </section>
+  </main>
+
+  <!-- Static Footer -->
+  <footer class="bg-white border-t border-[#E5E5E1] mt-auto" id="site-footer">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
+      <div class="border-b border-[#E5E5E1] pb-10 space-y-6" id="organic-silos-directory">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <span class="text-[9px] font-mono font-bold text-[#B84200] uppercase tracking-widest bg-[#B84200]/10 px-2 py-0.5 border border-[#B84200]/30">Semantic Knowledge Hub</span>
+            <h3 class="text-base font-serif font-bold text-gray-900 mt-1">Complete Directory of In-Depth Travel Guides &amp; Comparators</h3>
+          </div>
+          <span class="text-[10px] font-mono text-gray-500">48 Live Articles · Direct Carrier Endpoints</span>
+        </div>
+        <nav aria-label="Organic Guides Silo Directory" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-xs">
+          <div class="space-y-2">
+            <div class="flex items-center gap-1.5 text-[10px] font-mono font-bold text-gray-900 uppercase border-b border-[#E5E5E1] pb-1.5"><span class="w-3.5 h-3.5 text-[#B84200]" aria-hidden="true">📱</span><span>eSIM &amp; Connectivity (12)</span></div>
+            <ul class="space-y-1 text-gray-600 list-none p-0 m-0"><li><a href="/best-esim-usa" class="hover:text-[#B84200] transition">Best eSIM for USA</a></li><li><a href="/best-esim-japan" class="hover:text-[#B84200] transition">Best eSIM for Japan</a></li><li><a href="/best-esim-europe" class="hover:text-[#B84200] transition">Best eSIM for Europe</a></li><li><a href="/best-esim-italy" class="hover:text-[#B84200] transition">Best eSIM for Italy</a></li></ul>
+          </div>
+          <div class="space-y-2">
+            <div class="flex items-center gap-1.5 text-[10px] font-mono font-bold text-gray-900 uppercase border-b border-[#E5E5E1] pb-1.5"><span class="w-3.5 h-3.5 text-[#B84200]" aria-hidden="true">🚗</span><span>Car Rental &amp; Transport (12)</span></div>
+            <ul class="space-y-1 text-gray-600 list-none p-0 m-0"><li><a href="/localrent-cars-review" class="hover:text-[#B84200] transition">Localrent Review</a></li><li><a href="/discovercars-vs-localrent" class="hover:text-[#B84200] transition">DiscoverCars vs Localrent</a></li><li><a href="/car-rental-insurance-excess" class="hover:text-[#B84200] transition">Insurance Excess Hacks</a></li></ul>
+          </div>
+          <div class="space-y-2">
+            <div class="flex items-center gap-1.5 text-[10px] font-mono font-bold text-gray-900 uppercase border-b border-[#E5E5E1] pb-1.5"><span class="w-3.5 h-3.5 text-[#B84200]" aria-hidden="true">✈️</span><span>Flights &amp; Compensation (12)</span></div>
+            <ul class="space-y-1 text-gray-600 list-none p-0 m-0"><li><a href="/airhelp-flight-delay-compensation-eu261-guide" class="hover:text-[#B84200] transition">EU261 Guide</a></li><li><a href="/flight-delay-cancellation-refund-chargeback-guide" class="hover:text-[#B84200] transition">Refund &amp; Chargeback Guide</a></li><li><a href="/claiming-flight-reimbursement-us-dot-vs-eu261" class="hover:text-[#B84200] transition">US DOT vs EU261</a></li></ul>
+          </div>
+          <div class="space-y-2">
+            <div class="flex items-center gap-1.5 text-[10px] font-mono font-bold text-gray-900 uppercase border-b border-[#E5E5E1] pb-1.5"><span class="w-3.5 h-3.5 text-[#B84200]" aria-hidden="true">🛡️</span><span>Security &amp; Nomad Finance (12)</span></div>
+            <ul class="space-y-1 text-gray-600 list-none p-0 m-0"><li><a href="/digital-nomad-armor-banking-vpn-insurance-blueprint" class="hover:text-[#B84200] transition">Nomad Armor Blueprint</a></li><li><a href="/keep-home-number-active-abroad-otp-sms-guide" class="hover:text-[#B84200] transition">Keep Home Number Active</a></li><li><a href="/step-by-step-esim-installation-manual" class="hover:text-[#B84200] transition">eSIM Installation Manual</a></li></ul>
+          </div>
+        </nav>
       </div>
 
-<h2>What counts as a delay or cancellation?</h2>
-<p>Under EU Regulation 261/2004, compensation is usually based on your arrival time at the final destination. A delay of three hours or more can qualify, depending on the distance and the reason. A cancellation can qualify, especially if you are notified with little notice. Denied boarding can also qualify when you are moved to another flight or asked to give up your seat. UK261 applies to many UK flights and has similar rules, with some differences. US rules are different: the US Department of Transportation requires refunds for canceled flights in many cases, but there is no fixed EU-style cash compensation for every delay.</p>
-
-<h2>How compensation is calculated</h2>
-<p>For EU261, the amount is based on the distance of the flight: about €250 for shorter flights, €400 for medium-distance flights and €600 for long-haul flights, with some variations. The exact band depends on the route and the airline's operating country. A delay of three hours or more at the final destination is the usual threshold, but the airline can argue that extraordinary circumstances, such as severe weather or an air traffic control strike, explain the problem. The airline must usually show that it could not have avoided the delay even with reasonable measures.</p>
-<p>A cancellation is often stronger than a delay if you are notified close to the departure time. If you cancel your own flight, you may get a refund or rebooking, but not EU261 compensation. If the airline cancels, ask for your options in writing: refund, rebooking or compensation. Compensation is separate from a refund.</p>
-
-<h2>How to claim</h2>
-<ol>
-  <li>Keep your booking confirmation, tickets, boarding passes, itinerary, receipts and any emails from the airline.</li>
-  <li>Note the flight number, dates, routes, scheduled and actual arrival times, and the reason if you know it.</li>
-  <li>Check the distance and the delay threshold. Use a calculator or the airline's claims form.</li>
-  <li>Contact the airline in writing. Use the claims form or email, and keep a copy.</li>
-  <li>If the airline rejects the claim or does not respond, use a claims company or the national enforcement body for the country where the airline is based.</li>
-  <li>Follow up and keep records of every reply. Claims companies usually charge a fee or take a percentage, so compare the offer.</li>
-</ol>
-
-<h2>What airlines may argue</h2>
-<p>Airlines often say the delay was caused by extraordinary circumstances, that the flight was not delayed enough, that the ticket was invalid, or that another carrier operated the flight. They may also argue that you missed the check-in or boarding cutoff. Respond with evidence: booking confirmation, boarding passes, weather or air traffic control notices, and the airline's own communications. Do not accept a vague answer; ask for the specific reason and the policy they are applying.</p>
-
-<h2>What if the airline says the delay was "extraordinary"?</h2>
-<p>The airline must be able to show that the problem was genuinely outside its control and that it could not have avoided it. Severe weather, air traffic control strikes and security incidents are common examples. A technical fault or a staff shortage is usually not enough, but the exact test depends on the facts. Ask the airline for the specific reason and the evidence it is relying on. Keep the airline's response; if it is vague, ask for the operational reason in writing.</p>
-
-<h2>Refunds, rebooking and compensation</h2>
-<p>If your flight is canceled, you may have a choice between a refund and rebooking. Under EU261, you may also be entitled to compensation, but the airline may offer care and rebooking first. A refund is not the same as compensation. If you are offered a voucher, read the expiry and conditions. If you are denied boarding, you may be entitled to compensation and care, depending on why you were denied.</p>
-
-<h2>What care should you expect?</h2>
-<p>Even when compensation does not apply, you may still have rights to care. Under EU261, a delayed flight usually means meals, refreshments and, if you are stuck overnight, accommodation and transport, depending on how long you wait. A cancellation often means rebooking or a refund, plus care while you wait. These entitlements can end when the delay is caused by extraordinary circumstances, so the airline may offer help without cash compensation. Keep every receipt for meals, hotels and transport if you paid for them yourself; some claims can include those costs. If the airline fails to provide care, ask for it in writing and keep the refusal.</p>
-
-<h2>Where to go next</h2>
-<ul>
-  <li><a href="/airhelp-flight-delay-compensation-eu261-guide">EU261 flight delay compensation guide</a> — the main rules and examples.</li>
-  <li><a href="/flight-delay-cancellation-refund-chargeback-guide">Delay, cancellation and chargeback guide</a> — refunds, credit cards and escalation.</li>
-  <li><a href="/claiming-flight-reimbursement-us-dot-vs-eu261">US DOT vs EU261</a> — compare the US and EU systems.</li>
-  <li><a href="/passenger-rights-north-america-asia-pacific-flights">Passenger rights beyond Europe</a> — rules in other regions.</li>
-  <li><a href="/smart-jetsetter-booking-savings-compensation-playbook">Smart Jetsetter playbook</a> — booking, delay and claim strategy.</li>
-  <li><a href="/expedia-hotel-flight-cart-bundling-hacks">Expedia bundling hacks</a> — when a package can change the claim.</li>
-    <li><a href="/calculators/eu261-compensation-calculator">EU261 compensation calculator</a> — check the standard band for your route and delay.</li>
-  </ul>
-
-<h2>How we choose</h2>
-<p>We explain the rules in plain language and link to the guides that cover the details. We note that claims companies take a fee and that outcomes depend on the facts. Some links are affiliate links; they do not change the price you pay. Confirm the current rules with the airline or the relevant authority before you claim. Updated December 2026.</p>`,
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-gray-500">
+        <p>&copy; 2026 BookMeThat. All rights reserved.</p>
+        <div class="flex items-center gap-4"><a href="/privacy" class="hover:text-[#B84200] transition">Privacy</a><a href="/terms" class="hover:text-[#B84200] transition">Terms</a><a href="/cookie-policy" class="hover:text-[#B84200] transition">Cookies</a><a href="/contact" class="hover:text-[#B84200] transition">Contact</a></div>
+      </div>
+    </div  </footer>
+</div>`,
   },
 
   {
@@ -822,29 +1031,38 @@ if (fs.existsSync(SITEMAP_PATH)) {
 
 // The homepage is not part of `pages` (it is the Vite entrypoint), so it is
 // emitted explicitly and kept first.
-const today = new Date().toISOString().slice(0, 10);
 const homeImg = imageByUrl['https://bookmethat.com/'];
 const homeEntry = [
   '  <url>',
   '    <loc>https://bookmethat.com/</loc>',
-  `    <lastmod>${today}</lastmod>`,
   '    <changefreq>daily</changefreq>',
   '    <priority>1.0</priority>',
   ...(homeImg ? ['    ' + homeImg] : []),
   '  </url>'
 ].join('\n');
 
+const EXCLUDED_PATHS = new Set([
+  // Legal and utility pages: keep them out of the sitemap so crawlers
+  // spend their budget on money and guide pages.
+  'about', 'contact', 'privacy', 'terms', 'cookie-policy', 'imprint', 'faq', 'disclosure',
+  // Duplicate/overlapping guides: one survivor per topic, canonicalised
+  // by a 301 in vercel.json.
+  'expedia-vacation-bundle-deals-and-hacks',
+  'expedia-hotel-flight-cart-bundling-hacks',
+  'cheap-regional-esim-southeat-asia-europe',
+  'localrent-georgia-tbilisi-car-rental-reviews-model',
+]);
+
 const sitemapEntries = [
   homeEntry,
   ...pages
-    .filter((pg) => !pg.noindex)
+    .filter((pg) => !pg.noindex && !EXCLUDED_PATHS.has(pg.path))
     .map((pg) => {
       const loc = `https://bookmethat.com/${pg.path}`;
       const img = imageByUrl[loc];
       return [
         '  <url>',
         `    <loc>${loc}</loc>`,
-        `    <lastmod>${today}</lastmod>`,
         '    <changefreq>weekly</changefreq>',
         '    <priority>0.8</priority>',
         ...(img ? ['    ' + img] : []),
@@ -854,7 +1072,6 @@ const sitemapEntries = [
 ].join('\n\n');
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">

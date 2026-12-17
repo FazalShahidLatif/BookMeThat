@@ -2912,7 +2912,7 @@ body {
                             {activeTab === 'eu261' && <EU261Calculator />}
                             {activeTab === 'esimData' && <ESIMDataCalculator />}
                             {activeTab === 'carEsimCost' && <ComparisonCalculators />}
-                            {(activeTab === 'guides' || activeTab === 'overview') && (
+                            {(activeTab === 'guides' || activeTab === 'overview') && !isFlightsHub && !isCarHub && !isEsimHub && (
                               isEsimHub ? (
                                 <HubGuide hub="esim" />
                               ) : (

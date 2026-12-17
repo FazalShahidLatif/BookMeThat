@@ -1,0 +1,642 @@
+{
+  "mobile": {
+    "url": "https://bookmethat.com/flights",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "load_ms": 20199,
+    "t0": 4592.400000035763,
+    "shifts": [
+      {
+        "value": 0.02052,
+        "startTime": 6193.9,
+        "t": 1601.5,
+        "sources": [
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm border-y border-r border-[#E5E5E1]",
+              "text": "INTERACTIVE DIAGNOSTIC CHALLENGE Are you a smart traveler? Take the 60S Nomad IQ Test Read real scenarios to spot hidden carrier markup charges and secure a special secret coupon code. PLAY 60S CHALLENGE →"
+            },
+            "previousRect": {
+              "x": 11,
+              "y": 546,
+              "w": 368,
+              "h": 195.09375
+            },
+            "currentRect": {
+              "x": 11,
+              "y": 518,
+              "w": 368,
+              "h": 195.09375
+            }
+          },
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono font-bold",
+              "text": "Plan the whole trip (Georgia) Plan the whole trip (Japan) Claim up to €600 for a delayed flight Compare car rentals with zero deposit Localrent Georgia review (192 impressions)"
+            },
+            "previousRect": {
+              "x": 16,
+              "y": 431.5,
+              "w": 358,
+              "h": 98.5
+            },
+            "currentRect": {
+              "x": 16,
+              "y": 403.5,
+              "w": 358,
+              "h": 98.5
+            }
+          },
+          {
+            "node": {
+              "tag": "P",
+              "class": "text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+              "text": "Bypass costly travel brokers. Secure wholesale-direct eSIM cell connectivity, premium scooter/car rentals, delayed flight cash-backs, and attraction passes with active promotion codes verified in real time."
+            },
+            "previousRect": {
+              "x": 16,
+              "y": 285,
+              "w": 358,
+              "h": 78
+            },
+            "currentRect": {
+              "x": 16,
+              "y": 257,
+              "w": 358,
+              "h": 78
+            }
+          },
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "flex flex-wrap gap-x-6 gap-y-2 text-[9.5px] font-mono text-gray-700 uppercase tracking-wider font-semibold",
+              "text": "VERIFIED ACTIVE COUPON CODES DIRECT CAR, ESIM & TOUR PORTALS NO HIDDEN ADDED COMMISSIONS"
+            },
+            "previousRect": {
+              "x": 16,
+              "y": 776.09375,
+              "w": 358,
+              "h": 58.75
+            },
+            "currentRect": {
+              "x": 16,
+              "y": 748.09375,
+              "w": 358,
+              "h": 58.75
+            }
+          },
+          {
+            "node": {
+              "tag": "A",
+              "class": "inline-flex items-center gap-1.5 text-[11px] font-mono font-bold text-[#B84200] hover:underline mt-1",
+              "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T"
+            },
+            "previousRect": {
+              "x": 16,
+              "y": 387,
+              "w": 328.453125,
+              "h": 16.5
+            },
+            "currentRect": {
+              "x": 16,
+              "y": 359,
+              "w": 328.453125,
+              "h": 16.5
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.632252,
+        "startTime": 6227.6,
+        "t": 1635.2,
+        "sources": [
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm border-y border-r border-[#E5E5E1]",
+              "text": "INTERACTIVE DIAGNOSTIC CHALLENGE Are you a smart traveler? Take the 60S Nomad IQ Test Read real scenarios to spot hidden carrier markup charges and secure a special secret coupon code. PLAY 60S CHALLENGE →"
+            },
+            "previousRect": {
+              "x": 11,
+              "y": 518,
+              "w": 368,
+              "h": 195.09375
+            },
+            "currentRect": {
+              "x": 11,
+              "y": 546,
+              "w": 368,
+              "h": 195.09375
+            }
+          },
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono font-bold",
+              "text": "Plan the whole trip (Georgia) Plan the whole trip (Japan) Claim up to €600 for a delayed flight Compare car rentals with zero deposit Localrent Georgia review (192 impressions)"
+            },
+            "previousRect": {
+              "x": 16,
+              "y": 403.5,
+              "w": 358,
+              "h": 98.5
+            },
+            "currentRect": {
+              "x": 16,
+              "y": 431.5,
+              "w": 358,
+              "h": 98.5
+            }
+          },
+          {
+            "node": {
+              "tag": "P",
+              "class": "text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+              "text": "Bypass costly travel brokers. Secure wholesale-direct eSIM cell connectivity, premium scooter/car rentals, delayed flight cash-backs, and attraction passes with active promotion codes verified in real time."
+            },
+            "previousRect": {
+              "x": 16,
+              "y": 257,
+              "w": 358,
+              "h": 78
+            },
+            "currentRect": {
+              "x": 16,
+              "y": 285,
+              "w": 358,
+              "h": 78
+            }
+          },
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "flex flex-wrap gap-x-6 gap-y-2 text-[9.5px] font-mono text-gray-700 uppercase tracking-wider font-semibold",
+              "text": "VERIFIED ACTIVE COUPON CODES DIRECT CAR, ESIM & TOUR PORTALS NO HIDDEN ADDED COMMISSIONS"
+            },
+            "previousRect": {
+              "x": 16,
+              "y": 748.09375,
+              "w": 358,
+              "h": 58.75
+            },
+            "currentRect": {
+              "x": 16,
+              "y": 776.09375,
+              "w": 358,
+              "h": 58.75
+            }
+          },
+          {
+            "node": {
+              "tag": "A",
+              "class": "inline-flex items-center gap-1.5 text-[11px] font-mono font-bold text-[#B84200] hover:underline mt-1",
+              "text": "Featured: Best eSIM for USA 2026 — T-Mobile vs AT&T"
+            },
+            "previousRect": {
+              "x": 16,
+              "y": 359,
+              "w": 328.453125,
+              "h": 16.5
+            },
+            "currentRect": {
+              "x": 16,
+              "y": 387,
+              "w": 328.453125,
+              "h": 16.5
+            }
+          }
+        ]
+      }
+    ],
+    "mutations": [],
+    "timers": [
+      {
+        "type": "timeout",
+        "ms": 1500,
+        "t": 1252.2,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at https://bookmethat.com/assets/index-CwRbt_oH.js:4927:839\n    at Fo (https://bookmethat.com/assets/index-CwRbt_oH.js:48:92706)\n    at zu (https://bookmethat.com/assets/index-CwRbt_oH.js:48:107936)\n    at Jt (https://bookmethat.com/assets/index-CwRbt_oH.js:48:107820)\n    at zu (https://bookmethat.com/assets/index-CwRbt_oH.js:48:108702)\n    at Jt (https://bookmethat.com/assets/index-CwRbt_oH.js:48:107820)\n    at zu (https://bookmethat.com/assets/index-CwRbt_oH.js:48:107982)\n    at ih (https://bookmethat.com/assets/index-CwRbt_oH.js:48:121070)\n    at https://bookmethat.com/assets/index-CwRbt_oH.js:48:118428"
+      },
+      {
+        "type": "timeout",
+        "ms": 5000,
+        "t": 1622.1,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at _ (https://emrldtp.cc/NDc0ODQx.js?t=474841:1:3724)\n    at M (https://emrldtp.cc/NDc0ODQx.js?t=474841:1:1721)\n    at v (https://emrldtp.cc/NDc0ODQx.js?t=474841:1:1645)\n    at https://emrldtp.cc/NDc0ODQx.js?t=474841:1:1444\n    at https://emrldtp.cc/NDc0ODQx.js?t=474841:1:4008"
+      },
+      {
+        "type": "timeout",
+        "ms": 9999.5,
+        "t": 1855.1,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at ue (https://emrldtp.cc/chunk.BcDkfM4w.js:4:154071)\n    at te (https://emrldtp.cc/chunk.BcDkfM4w.js:4:152523)\n    at jg (https://emrldtp.cc/chunk.BcDkfM4w.js:4:156562)\n    at Vg (https://emrldtp.cc/chunk.BcDkfM4w.js:4:158737)\n    at https://emrldtp.cc/chunk.BcDkfM4w.js:4:159842"
+      },
+      {
+        "type": "interval",
+        "ms": 1000,
+        "t": 1855.8,
+        "stack": "Error\n    at window.setInterval (<anonymous>:81:151)\n    at Bg (https://emrldtp.cc/chunk.BcDkfM4w.js:4:158406)\n    at Vg (https://emrldtp.cc/chunk.BcDkfM4w.js:4:159758)\n    at https://emrldtp.cc/chunk.BcDkfM4w.js:4:159842"
+      },
+      {
+        "type": "interval",
+        "ms": 86400000,
+        "t": 2230.4,
+        "stack": "Error\n    at window.setInterval (<anonymous>:81:151)\n    at n.<computed> (https://emrldtp.cc/chunk.BcDkfM4w.js:4:55266)\n    at kd (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:378:304)\n    at new yx (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:736:1264)\n    at Fx (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:739:237)\n    at TX (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:1257:132)\n    at Pk (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:1262:1)\n    at https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:1265:198\n    at c (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:1263:138)\n    at https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:1265:161"
+      },
+      {
+        "type": "timeout",
+        "ms": 500,
+        "t": 2251.6,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at n.<computed> (https://emrldtp.cc/chunk.BcDkfM4w.js:4:55266)\n    at Gm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:546:394)\n    at Fm.default (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:545:219)\n    at Pm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:553:245)\n    at fp (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:570:568)\n    at wE.consent (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:840:184)\n    at oF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:855:392)\n    at pF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:858:457)\n    at rF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:863:321)"
+      },
+      {
+        "type": "timeout",
+        "ms": 500,
+        "t": 2252.2,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at n.<computed> (https://emrldtp.cc/chunk.BcDkfM4w.js:4:55266)\n    at Gm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:546:394)\n    at Fm.default (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:545:219)\n    at Pm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:553:245)\n    at fp (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:570:568)\n    at wE.consent (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:840:184)\n    at oF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:855:392)\n    at pF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:858:457)\n    at rF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:863:321)"
+      },
+      {
+        "type": "timeout",
+        "ms": 500,
+        "t": 2252.3,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at n.<computed> (https://emrldtp.cc/chunk.BcDkfM4w.js:4:55266)\n    at Gm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:546:394)\n    at Fm.default (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:545:219)\n    at Pm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:553:245)\n    at fp (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:570:568)\n    at wE.consent (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:840:184)\n    at oF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:855:392)\n    at pF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:858:457)\n    at rF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:863:321)"
+      },
+      {
+        "type": "timeout",
+        "ms": 500,
+        "t": 2252.4,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at n.<computed> (https://emrldtp.cc/chunk.BcDkfM4w.js:4:55266)\n    at Gm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:546:394)\n    at Fm.default (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:545:219)\n    at Pm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:553:245)\n    at fp (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:570:568)\n    at wE.consent (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:840:184)\n    at oF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:855:392)\n    at pF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:858:457)\n    at rF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:863:321)"
+      }
+    ],
+    "changes": [
+      {
+        "t": 806.8,
+        "label": "animations",
+        "value": []
+      }
+    ],
+    "events": [
+      {
+        "t": 4.2,
+        "type": "focus",
+        "y": 0,
+        "innerWidth": 390,
+        "innerHeight": 844
+      },
+      {
+        "t": 879.9,
+        "type": "load",
+        "y": 0,
+        "innerWidth": 390,
+        "innerHeight": 844
+      },
+      {
+        "t": 880.1,
+        "type": "pageshow",
+        "y": 0,
+        "innerWidth": 390,
+        "innerHeight": 844
+      }
+    ],
+    "longTasks": [
+      {
+        "t": 720.7,
+        "duration": 93
+      },
+      {
+        "t": 927.6,
+        "duration": 272
+      },
+      {
+        "t": 2167.8,
+        "duration": 63
+      }
+    ],
+    "shiftObserverError": null,
+    "mutationObserverError": "TypeError: Failed to execute 'observe' on 'MutationObserver': parameter 1 is not of type 'Node'.",
+    "longTaskObserverError": null
+  },
+  "desktop": {
+    "url": "https://bookmethat.com/flights",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http_status": 200,
+    "load_ms": 15096,
+    "t0": 160.5,
+    "shifts": [
+      {
+        "value": 0.018321,
+        "startTime": 1130.7,
+        "t": 970.2,
+        "sources": [
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "lg:col-span-5",
+              "text": "GLOBAL CDN NODE SIMULATOR Configure Local Router Edge SFO 2ms FRA 4ms NRT 7ms SIN 5ms LHR 3ms SEARCH TRANSIT CACHE AFFILIATE SILOS CATEGORY Cellular eSIMs (Saily, Airalo, Yesim) Rental Car Logistics (Localrent, QEEQ) Deals & Ticket Advocates (Expedia, AirHelp) Travel Cybersecurity (NordVPN, Wise, World Nomads) SCAN DIRECT BIDS INSIDE CACHE HOST: Cloudflare Pages US-West LATENCY: 2ms"
+            },
+            "previousRect": {
+              "x": 844.65625,
+              "y": 273.1875,
+              "w": 483.328125,
+              "h": 417.6875
+            },
+            "currentRect": {
+              "x": 844.65625,
+              "y": 242.390625,
+              "w": 483.328125,
+              "h": 417.6875
+            }
+          },
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm border-y border-r border-[#E5E5E1]",
+              "text": "INTERACTIVE DIAGNOSTIC CHALLENGE Are you a smart traveler? Take the 60S Nomad IQ Test Read real scenarios to spot hidden carrier markup charges and secure a special secret coupon code. PLAY 60S CHALLENGE →"
+            },
+            "previousRect": {
+              "x": 107,
+              "y": 635.53125,
+              "w": 702.65625,
+              "h": 118.296875
+            },
+            "currentRect": {
+              "x": 107,
+              "y": 573.9375,
+              "w": 702.65625,
+              "h": 118.296875
+            }
+          },
+          {
+            "node": {
+              "tag": "SECTION",
+              "class": "py-16 bg-white border-b border-[#E5E5E1]",
+              "text": "ACTIVE TRAVELPAYOUTS SAVINGS VAULT (2026 VERIFIED) Exclusive Holiday Promo Codes & Deals Click to instantly copy verified partner coupons and activate direct deals across eSIM data, rental cars, city passes, airport chauffeurs, and nomad security. ALL DEALS (12) ESIM & DATA CAR HIRE & TRANSFERS PASSES & TOURS SECURITY & LUGGAGE CHECKED JUL 2026 ESIM & DATA 15% OFF GLOBAL DATA Saily eSIM Global Data Bypass expensive roaming across 150+ countries. Powered by Nord Security with instant activation and ultra-fast 5G speeds. PROMO CODE TECH KEY LOCKED COPY CODE & GO TO DIRECT DEAL → ⚡ 1-Click Action"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 892.078125,
+              "w": 1440,
+              "h": 7.921875
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 830.484375,
+              "w": 1440,
+              "h": 69.515625
+            }
+          },
+          {
+            "node": {
+              "tag": "P",
+              "class": "text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+              "text": "Bypass costly travel brokers. Secure wholesale-direct eSIM cell connectivity, premium scooter/car rentals, delayed flight cash-backs, and attraction passes with active promotion codes verified in real time."
+            },
+            "previousRect": {
+              "x": 112,
+              "y": 433.78125,
+              "w": 576,
+              "h": 68.25
+            },
+            "currentRect": {
+              "x": 112,
+              "y": 372.1875,
+              "w": 576,
+              "h": 68.25
+            }
+          },
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono font-bold",
+              "text": "Plan the whole trip (Georgia) Plan the whole trip (Japan) Claim up to €600 for a delayed flight Compare car rentals with zero deposit Localrent Georgia review (192 impressions)"
+            },
+            "previousRect": {
+              "x": 112,
+              "y": 578.53125,
+              "w": 692.65625,
+              "h": 37
+            },
+            "currentRect": {
+              "x": 112,
+              "y": 516.9375,
+              "w": 692.65625,
+              "h": 37
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.43178,
+        "startTime": 1178,
+        "t": 1017.5,
+        "sources": [
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "lg:col-span-5",
+              "text": "GLOBAL CDN NODE SIMULATOR Configure Local Router Edge SFO 2ms FRA 4ms NRT 7ms SIN 5ms LHR 3ms SEARCH TRANSIT CACHE AFFILIATE SILOS CATEGORY Cellular eSIMs (Saily, Airalo, Yesim) Rental Car Logistics (Localrent, QEEQ) Deals & Ticket Advocates (Expedia, AirHelp) Travel Cybersecurity (NordVPN, Wise, World Nomads) SCAN DIRECT BIDS INSIDE CACHE HOST: Cloudflare Pages US-West LATENCY: 2ms"
+            },
+            "previousRect": {
+              "x": 844.65625,
+              "y": 242.390625,
+              "w": 483.328125,
+              "h": 417.6875
+            },
+            "currentRect": {
+              "x": 844.65625,
+              "y": 273.1875,
+              "w": 483.328125,
+              "h": 417.6875
+            }
+          },
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "bg-white border-l-4 border-[#B84200] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm border-y border-r border-[#E5E5E1]",
+              "text": "INTERACTIVE DIAGNOSTIC CHALLENGE Are you a smart traveler? Take the 60S Nomad IQ Test Read real scenarios to spot hidden carrier markup charges and secure a special secret coupon code. PLAY 60S CHALLENGE →"
+            },
+            "previousRect": {
+              "x": 107,
+              "y": 573.9375,
+              "w": 702.65625,
+              "h": 118.296875
+            },
+            "currentRect": {
+              "x": 107,
+              "y": 635.53125,
+              "w": 702.65625,
+              "h": 118.296875
+            }
+          },
+          {
+            "node": {
+              "tag": "SECTION",
+              "class": "py-16 bg-white border-b border-[#E5E5E1]",
+              "text": "ACTIVE TRAVELPAYOUTS SAVINGS VAULT (2026 VERIFIED) Exclusive Holiday Promo Codes & Deals Click to instantly copy verified partner coupons and activate direct deals across eSIM data, rental cars, city passes, airport chauffeurs, and nomad security. ALL DEALS (12) ESIM & DATA CAR HIRE & TRANSFERS PASSES & TOURS SECURITY & LUGGAGE CHECKED JUL 2026 ESIM & DATA 15% OFF GLOBAL DATA Saily eSIM Global Data Bypass expensive roaming across 150+ countries. Powered by Nord Security with instant activation and ultra-fast 5G speeds. PROMO CODE TECH KEY LOCKED COPY CODE & GO TO DIRECT DEAL → ⚡ 1-Click Action"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 830.484375,
+              "w": 1440,
+              "h": 69.515625
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 892.078125,
+              "w": 1440,
+              "h": 7.921875
+            }
+          },
+          {
+            "node": {
+              "tag": "P",
+              "class": "text-gray-700 text-xs md:text-sm leading-relaxed max-w-xl",
+              "text": "Bypass costly travel brokers. Secure wholesale-direct eSIM cell connectivity, premium scooter/car rentals, delayed flight cash-backs, and attraction passes with active promotion codes verified in real time."
+            },
+            "previousRect": {
+              "x": 112,
+              "y": 372.1875,
+              "w": 576,
+              "h": 68.25
+            },
+            "currentRect": {
+              "x": 112,
+              "y": 433.78125,
+              "w": 576,
+              "h": 68.25
+            }
+          },
+          {
+            "node": {
+              "tag": "DIV",
+              "class": "flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[11px] font-mono font-bold",
+              "text": "Plan the whole trip (Georgia) Plan the whole trip (Japan) Claim up to €600 for a delayed flight Compare car rentals with zero deposit Localrent Georgia review (192 impressions)"
+            },
+            "previousRect": {
+              "x": 112,
+              "y": 516.9375,
+              "w": 692.65625,
+              "h": 37
+            },
+            "currentRect": {
+              "x": 112,
+              "y": 578.53125,
+              "w": 692.65625,
+              "h": 37
+            }
+          }
+        ]
+      }
+    ],
+    "mutations": [],
+    "timers": [
+      {
+        "type": "timeout",
+        "ms": 1500,
+        "t": 907.6,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at https://bookmethat.com/assets/index-CwRbt_oH.js:4927:839\n    at Fo (https://bookmethat.com/assets/index-CwRbt_oH.js:48:92706)\n    at zu (https://bookmethat.com/assets/index-CwRbt_oH.js:48:107936)\n    at Jt (https://bookmethat.com/assets/index-CwRbt_oH.js:48:107820)\n    at zu (https://bookmethat.com/assets/index-CwRbt_oH.js:48:108702)\n    at Jt (https://bookmethat.com/assets/index-CwRbt_oH.js:48:107820)\n    at zu (https://bookmethat.com/assets/index-CwRbt_oH.js:48:107982)\n    at ih (https://bookmethat.com/assets/index-CwRbt_oH.js:48:121070)\n    at https://bookmethat.com/assets/index-CwRbt_oH.js:48:118428"
+      },
+      {
+        "type": "timeout",
+        "ms": 5000,
+        "t": 990.6,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at _ (https://emrldtp.cc/NDc0ODQx.js?t=474841:1:3724)\n    at M (https://emrldtp.cc/NDc0ODQx.js?t=474841:1:1721)\n    at v (https://emrldtp.cc/NDc0ODQx.js?t=474841:1:1645)\n    at https://emrldtp.cc/NDc0ODQx.js?t=474841:1:1444\n    at https://emrldtp.cc/NDc0ODQx.js?t=474841:1:4008"
+      },
+      {
+        "type": "timeout",
+        "ms": 9999.300000011921,
+        "t": 1425.6,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at ue (https://emrldtp.cc/chunk.BcDkfM4w.js:4:154071)\n    at te (https://emrldtp.cc/chunk.BcDkfM4w.js:4:152523)\n    at jg (https://emrldtp.cc/chunk.BcDkfM4w.js:4:156562)\n    at Vg (https://emrldtp.cc/chunk.BcDkfM4w.js:4:158737)\n    at https://emrldtp.cc/chunk.BcDkfM4w.js:4:159842"
+      },
+      {
+        "type": "interval",
+        "ms": 1000,
+        "t": 1426.4,
+        "stack": "Error\n    at window.setInterval (<anonymous>:81:151)\n    at Bg (https://emrldtp.cc/chunk.BcDkfM4w.js:4:158406)\n    at Vg (https://emrldtp.cc/chunk.BcDkfM4w.js:4:159758)\n    at https://emrldtp.cc/chunk.BcDkfM4w.js:4:159842"
+      },
+      {
+        "type": "interval",
+        "ms": 86400000,
+        "t": 1491.9,
+        "stack": "Error\n    at window.setInterval (<anonymous>:81:151)\n    at n.<computed> (https://emrldtp.cc/chunk.BcDkfM4w.js:4:55266)\n    at kd (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:378:304)\n    at new yx (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:736:1264)\n    at Fx (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:739:237)\n    at TX (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:1257:132)\n    at Pk (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:1262:1)\n    at https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:1265:198\n    at c (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:1263:138)\n    at https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:1265:161"
+      },
+      {
+        "type": "timeout",
+        "ms": 500,
+        "t": 1515.1,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at n.<computed> (https://emrldtp.cc/chunk.BcDkfM4w.js:4:55266)\n    at Gm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:546:394)\n    at Fm.default (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:545:219)\n    at Pm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:553:245)\n    at fp (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:570:568)\n    at wE.consent (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:840:184)\n    at oF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:855:392)\n    at pF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:858:457)\n    at rF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:863:321)"
+      },
+      {
+        "type": "timeout",
+        "ms": 500,
+        "t": 1516,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at n.<computed> (https://emrldtp.cc/chunk.BcDkfM4w.js:4:55266)\n    at Gm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:546:394)\n    at Fm.default (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:545:219)\n    at Pm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:553:245)\n    at fp (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:570:568)\n    at wE.consent (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:840:184)\n    at oF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:855:392)\n    at pF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:858:457)\n    at rF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:863:321)"
+      },
+      {
+        "type": "timeout",
+        "ms": 500,
+        "t": 1516,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at n.<computed> (https://emrldtp.cc/chunk.BcDkfM4w.js:4:55266)\n    at Gm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:546:394)\n    at Fm.default (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:545:219)\n    at Pm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:553:245)\n    at fp (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:570:568)\n    at wE.consent (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:840:184)\n    at oF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:855:392)\n    at pF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:858:457)\n    at rF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:863:321)"
+      },
+      {
+        "type": "timeout",
+        "ms": 500,
+        "t": 1516.1,
+        "stack": "Error\n    at window.setTimeout (<anonymous>:76:150)\n    at n.<computed> (https://emrldtp.cc/chunk.BcDkfM4w.js:4:55266)\n    at Gm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:546:394)\n    at Fm.default (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:545:219)\n    at Pm (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:553:245)\n    at fp (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:570:568)\n    at wE.consent (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:840:184)\n    at oF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:855:392)\n    at pF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:858:457)\n    at rF (https://www.googletagmanager.com/gtag/js?id=G-W3YTBFV1LS:863:321)"
+      }
+    ],
+    "changes": [
+      {
+        "t": 488.7,
+        "label": "animations",
+        "value": []
+      }
+    ],
+    "events": [
+      {
+        "t": 1.5,
+        "type": "focus",
+        "y": 0,
+        "innerWidth": 1440,
+        "innerHeight": 900
+      },
+      {
+        "t": 534.3,
+        "type": "load",
+        "y": 0,
+        "innerWidth": 1440,
+        "innerHeight": 900
+      },
+      {
+        "t": 534.5,
+        "type": "pageshow",
+        "y": 0,
+        "innerWidth": 1440,
+        "innerHeight": 900
+      }
+    ],
+    "longTasks": [
+      {
+        "t": 375.3,
+        "duration": 120
+      },
+      {
+        "t": 583.4,
+        "duration": 280
+      },
+      {
+        "t": 1435.4,
+        "duration": 57
+      }
+    ],
+    "shiftObserverError": null,
+    "mutationObserverError": "TypeError: Failed to execute 'observe' on 'MutationObserver': parameter 1 is not of type 'Node'.",
+    "longTaskObserverError": null
+  }
+}
