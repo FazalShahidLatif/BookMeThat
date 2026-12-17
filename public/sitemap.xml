@@ -411,6 +411,30 @@
   </url>
 
   <url>
+    <loc>https://bookmethat.com/travel-guide-bosnia</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://bookmethat.com/travel-guide-madagascar</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://bookmethat.com/travel-guide-nepal</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://bookmethat.com/travel-guide-chile</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://bookmethat.com/best-esim-mexico</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

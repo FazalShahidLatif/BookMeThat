@@ -20,6 +20,10 @@ import { ARTICLES_LUGGAGE_CHICAGO } from './articles-luggage-chicago';
 import { ARTICLES_LUGGAGE_MIAMI } from './articles-luggage-miami';
 import { ARTICLES_LUGGAGE_VANCOUVER } from './articles-luggage-vancouver';
 import { ARTICLES_LUGGAGE_SINGAPORE } from './articles-luggage-singapore';
+import { ARTICLES_GUIDE_BOSNIA } from './articles-guide-bosnia';
+import { ARTICLES_GUIDE_MADAGASCAR } from './articles-guide-madagascar';
+import { ARTICLES_GUIDE_NEPAL } from './articles-guide-nepal';
+import { ARTICLES_GUIDE_CHILE } from './articles-guide-chile';
 
 export const ARTICLES: Article[] = [
   // ==========================================
@@ -5923,6 +5927,10 @@ export const ARTICLES: Article[] = [
   ...ARTICLES_LUGGAGE_MIAMI,
   ...ARTICLES_LUGGAGE_VANCOUVER,
   ...ARTICLES_LUGGAGE_SINGAPORE,
+  ...ARTICLES_GUIDE_BOSNIA,
+  ...ARTICLES_GUIDE_MADAGASCAR,
+  ...ARTICLES_GUIDE_NEPAL,
+  ...ARTICLES_GUIDE_CHILE,
   ...ARTICLES_COUNTRY_ESIM,
   ...ARTICLES_COUNTRY_ESIM_CANADA,
   ...ARTICLES_COUNTRY_ESIM_GREECE,
