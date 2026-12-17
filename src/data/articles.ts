@@ -5639,6 +5639,267 @@ export const ARTICLES: Article[] = [
       <p>Nomad is a strong, flexible choice for multi-country and longer trips, with competitive pricing and a traveler-focused app. It is less "set and forget" than the simplest single-trip providers, but the flexibility and pricing are worth it for the right traveler.</p>
     `
   },
+  {
+    id: 'egypt-travel-guide',
+    title: 'Egypt Travel Guide 2026: Cairo, Luxor, Aswan and the Red Sea',
+    slug: 'egypt-travel-guide',
+    silo: 'travel',
+    summary: 'Plan an Egypt trip with a realistic Cairo-Luxor-Aswan route, domestic transport, where to stay, money and connectivity tips, and the practical details that shape the day.',
+    readabilityScore: 60,
+    longTailKeywords: [
+      'egypt travel guide 2026',
+      'cairo luxor aswan itinerary',
+      'nile cruise vs hotels egypt',
+      'egypt domestic flights and trains',
+      'egypt travel eSIM',
+      'luggage storage luxor aswan'
+    ],
+    searchVolume: '1,000/mo',
+    altTextMap: {
+      hero: 'Traveler standing near the Pyramids of Giza with the Nile and a city skyline in the background.'
+    },
+    metaTitle: 'Egypt Travel Guide 2026: Cairo, Luxor, Aswan & Red Sea',
+    metaDescription: 'Plan Egypt with a realistic Cairo-Luxor-Aswan route, transport, where to stay, money and connectivity tips, and the practical details that shape the day.',
+    content: `
+<h2>The Classic Egypt Route, Step by Step</h2>
+<p>Most first-time Egypt trips follow a simple spine: arrive in Cairo, see the Pyramids and Egyptian Museum, then fly or take the train to Luxor, continue to Aswan, optionally add a Nile cruise, and finish in the Red Sea. You can add Abu Simbel from Aswan if you have an extra day. The order matters less than the pacing: Egypt rewards fewer bases and more time at each place.</p>
+<p>A workable shape is three or four days in Cairo, two or three in Luxor, one or two in Aswan, and three or four on the Red Sea if you want beach time. A Nile cruise can replace some Aswan/Luxor hotel nights, but it moves quickly and may skip detail. Check cruise dates, pickup times and what is included before you book.</p>
+
+<h2>Getting Around Without Losing the Day</h2>
+<ul>
+  <li><strong>Flights:</strong> domestic flights connect Cairo with Luxor, Aswan and the Red Sea. They are often the fastest option, but baggage limits and airport time matter.</li>
+  <li><strong>Train:</strong> Egypt has rail links on some main routes, including Cairo-Luxor and Cairo-Aswan. Sleeper and standard options differ; book through a reliable source and check the current timetable.</li>
+  <li><strong>Private driver:</strong> good for flexibility between Luxor and Aswan or for multi-day transfers. Agree the route, days, fuel, driver duties and price in writing.</li>
+  <li><strong>Car hire:</strong> possible in some areas, but driving culture, road conditions and park rules vary. A driver or organised tour is often simpler for first-time visitors.</li>
+</ul>
+<p>Build transfer time into your plan. Airport queues, long drives and early departures can eat a day. If you have a fixed flight home, keep a buffer and do not plan a tight connection after a long drive.</p>
+
+<h2>Where to Stay and What to Base On</h2>
+<p>In Cairo, Giza suits the Pyramids, while Zamalek and downtown suit restaurants and museums. In Luxor, the Corniche area is convenient for riverside views and shuttles; further out can be quieter. In Aswan, near the Nile and the main boat departures is practical. On the Red Sea, choose between a compact resort town and a beach resort based on whether you want to explore or switch off.</p>
+<p>Book accommodation with clear cancellation terms, especially around peak season and religious holidays. Check whether breakfast, transfers and airport pickup are included. Read recent reviews for cleanliness, hot water and noise, not just photos.</p>
+
+<h2>Money, Connectivity and the Practical Bits</h2>
+<p>Egypt uses the Egyptian pound. Cards are accepted in many hotels and larger restaurants, but carry cash for tips, small shops and rural areas. Agree prices for tours and drivers before the work starts. Tipping is part of the culture; keep small notes.</p>
+<p>A travel eSIM is the simplest way to stay online after landing: maps, messaging, ride-hailing and tour confirmations. Check that the plan lists Egypt, install it before you fly if you can, and keep your home line active for bank codes. Carry a power bank and a universal adapter; plug types and availability vary.</p>
+<p>Luggage storage is useful on transfer days, especially if you have a late flight or an early train. Compare airport, station and city options, and check hours and bag-size fees. Travel insurance and flight-delay cover are worth reviewing before you go; rules and claim windows vary by policy and route.</p>
+
+<h2>What to See, Without Overpacking the Itinerary</h2>
+<ul>
+  <li><strong>Cairo:</strong> the Pyramids and Sphinx, the Egyptian Museum or a focused antiquities site, and Khan el-Khalili for atmosphere and shopping.</li>
+  <li><strong>Luxor:</strong> Karnak, the Valley of the Kings, the Colossi of Memnon and a river view. Start early to beat heat and crowds.</li>
+  <li><strong>Aswan:</strong> the Nile, Philae temple, botanical gardens and a felucca ride; Abu Simbel is a long day trip.</li>
+  <li><strong>Red Sea:</strong> beach time, snorkelling or diving, and a slower pace. Check sea conditions and operator safety.</li>
+</ul>
+<p>Choose two or three anchor sights per base rather than a checklist. Guides, entry tickets and transport can change; confirm current prices and opening hours before you go.</p>
+
+<h2>Entry, Health and Culture</h2>
+<p>Check current entry requirements, visa options and health advice for your nationality and travel dates. Carry copies of key documents and know how to reach your embassy or consulate if needed.</p>
+<p>Egypt is a Muslim-majority country with different norms in different places. Dress modestly in rural areas and religious sites, ask before photographing people, and be relaxed but respectful during prayer times. Ramzan (Ramadan) changes opening hours and daily rhythm; check local practices if you travel then.</p>
+<p>Drink bottled or filtered water where advised, be careful with street food if your stomach is sensitive, and use sun protection. Heat is a real factor; plan sightseeing for cooler hours and carry water.</p>
+
+<h2>When to Go and What It Costs</h2>
+<p>October to April is often the most comfortable time for sightseeing, though it is also popular. Summer is hot, especially in Luxor and Aswan, so travel is possible but needs different pacing. Check festival and holiday dates, as they affect prices and transport.</p>
+<p>Costs vary widely by season, tour style and accommodation. Use current quotes for flights, hotels, cruises and tours rather than assuming a fixed price. Budget for tips, entrance fees, local transport and insurance on top of the headline numbers.</p>
+
+<h2>Frequently Asked Questions</h2>
+<div class="my-6 space-y-4">
+  <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
+    <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">How many days do I need in Egypt?</summary>
+    <p class="mt-2 text-sm text-gray-700">One week can cover Cairo, Luxor and Aswan with some pacing. Add the Red Sea or a Nile cruise for a longer, more varied trip. More bases mean more transfer time.</p>
+  </details>
+  <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
+    <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Is Cairo or Luxor better for a first trip?</summary>
+    <p class="mt-2 text-sm text-gray-700">Cairo is the entry point and has the Pyramids and museums; Luxor is the ancient-theatre destination with Karnak and the Valley of the Kings. Many visitors do both.</p>
+  </details>
+  <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
+    <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Can I use an eSIM in Egypt?</summary>
+    <p class="mt-2 text-sm text-gray-700">Usually yes, if the plan lists Egypt and your phone is unlocked and eSIM-capable. Check coverage where you will be, especially outside cities, and test data on arrival.</p>
+  </details>
+  <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
+    <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Do I need a guide?</summary>
+    <p class="mt-2 text-sm text-gray-700">Not always, but a licensed guide can add context and manage logistics at busy sites. If you hire one, agree the scope, price and hours in advance.</p>
+  </details>
+</div>
+
+<h2>Related Steps and Tools</h2>
+<p>Estimate your data needs: <a href="/calculators/esim-data-calculator" style="color:#B84200;font-weight:700;">eSIM Data Calculator</a>. For the wider picture, see the <a href="/esim" style="color:#B84200;font-weight:700;">Travel eSIM Guide</a>, and compare luggage storage and car rental options for your transfer days.</p>
+
+<div class="calculator-cta" style="margin:1.5rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
+  <p style="margin:0 0 .4rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Plan the logistics</p>
+  <p style="margin:0;font-size:.9rem;line-height:1.7;">Check your data need and compare eSIM options before you fly: <a href="/calculators/esim-data-calculator" style="color:#B84200;font-weight:700;">eSIM Data Calculator</a>.</p>
+</div>
+`
+  },
+
+  {
+    id: 'patagonia-travel-guide',
+    title: "Patagonia Travel Guide 2026: Torres del Paine, El Chaltén and El Calafate",
+    slug: 'patagonia-travel-guide',
+    silo: 'travel',
+    summary: "Plan a Patagonia trip with a realistic Torres del Paine, El Chaltén and El Calafate route, seasons, transfers, gear and money tips.",
+    readabilityScore: 62,
+    longTailKeywords: ["patagonia travel guide 2026", "torres del Paine itinerary", "el chaltén fitz roy day hike", "perito moreno el calafate", "patagonia travel eSIM", "luggage storage puerto natales"],
+    searchVolume: '1,000/mo',
+    altTextMap: { hero: "Traveler hiking beneath snow-capped Patagonian peaks with a glacier and mountain lake in the background." },
+    metaTitle: "Patagonia Travel Guide 2026: Torres del Paine & El Chaltén",
+    metaDescription: "Plan Patagonia with a realistic Torres del Paine, El Chaltén and El Calafate route, seasons, transfers, gear and money tips.",
+    content: `
+<h2>The Classic Patagonia Route</h2>
+<p>Most trips combine Torres del Paine in Chile with El Chaltén in Argentina, often plus El Calafate for the Perito Moreno glacier. A practical shape is a few nights around Puerto Natales or Torres del Paine, then flights or transfers to El Calafate and El Chaltén. You can do a highlight version with day hikes, or commit to a multi-day trek with refugios and camps.</p>
+<p>The two countries have different park rules, prices and booking systems. Check which side of the border you are on for each leg, and keep your passport handy. Do not assume a trail or hut is open just because the season has started.</p>
+
+<h2>Seasons, Wind and Weather</h2>
+<p>The trekking season is generally the southern summer, with November to March the main window. Conditions change fast: wind, rain and snow can appear in the same day, even in summer. Build buffer days, especially before a domestic flight or an international connection.</p>
+<p>Layers matter more than one heavy jacket. A waterproof shell, warm mid-layer, hiking boots, hat, gloves and sunscreen are the core. If you are trekking, check the specific route's water, cash and transport arrangements before you commit.</p>
+
+<h2>Getting Around and Booking Park Days</h2>
+<ul>
+  <li><strong>Flights:</strong> connect to Punta Arenas, El Calafate or other regional hubs, then transfer or fly onward. Check baggage limits and airport time.</li>
+  <li><strong>Transfers and tours:</strong> shared transfers and organised tours are common for park entrances and glacier visits. They can be simpler than self-driving.</li>
+  <li><strong>Car hire:</strong> useful for flexibility, but check insurance, mountain roads, park rules and one-way fees.</li>
+  <li><strong>Reservations:</strong> parks, refugios and camps may require advance bookings. Confirm what is included and what you must arrange yourself.</li>
+</ul>
+
+<h2>Lodging, Gear and Money</h2>
+<p>Refugios and camps suit trekkers; hotels and lodges suit shorter trips. Book early in peak season, and read what is included: meals, transfers, bedding and luggage storage. Pack light if you will use a pack animal or carry your own bag.</p>
+<p>A travel eSIM helps with maps, bookings and messaging. Check that the plan lists Chile and Argentina if you cross borders, or buy separate plans. Keep cash for smaller places and check card acceptance. Luggage storage is useful on transfer days, especially when a flight or bus leaves before check-in.</p>
+<p>Travel insurance and flight-delay cover are worth reviewing; trekking and remote-area cover may have conditions. Read the policy before you buy.</p>
+
+<h2>What to Do, Paced Realistically</h2>
+<ul>
+  <li><strong>Torres del Paine:</strong> day hikes and shorter walks around the park, or a multi-day trek if you are prepared for the distance and weather.</li>
+  <li><strong>El Chaltén:</strong> Fitz Roy and Laguna de los Tres are the classic draws; check conditions, time and altitude effects.</li>
+  <li><strong>El Calafate:</strong> the Perito Moreno glacier and surrounding walks; book a tour or transfer if you do not have a car.</li>
+</ul>
+<p>Choose one big objective per region rather than stacking them. Long drives and early starts can turn a highlight into a chore.</p>
+
+
+<h2>A Simple Seven-Day Shape</h2>
+<p>One possible shape is two nights around El Calafate for the glacier, a transfer or flight to Puerto Natales, two or three nights around Torres del Paine for day hikes or the start of a trek, then a transfer or flight to El Chaltén for one or two nights, and a final night near your departure airport. That is a skeleton, not a booking. Flights, park days and weather can reshuffle it.</p>
+<p>Keep one flexible day. A missed transfer or a closed trail is easier to absorb when you have a spare day rather than a chain of reservations. If your international flight leaves early, plan the last night closer to the airport and do not schedule a big trek for the final morning.</p>
+
+<h2>Packing and the Daily Rhythm</h2>
+<p>Pack for wind and rain, not just warmth: a waterproof shell, a warm mid-layer, quick-dry clothing, hiking boots you have broken in, hat, gloves, sunscreen and a dry bag for electronics. A power bank and a refillable water bottle are useful. If you are carrying your own pack, test the weight before the trip.</p>
+<p>Daily rhythm in Patagonia often means early starts, long drives or hikes, and an early bedtime because of the weather and daylight. Build in rest, and do not treat every day as a maximum-effort day. Snacks, water and a small first-aid kit matter more when you are far from shops.</p>
+
+<h2>Common Mistakes</h2>
+<ul>
+  <li><strong>Overpacking:</strong> you may not need every item you think, especially if transfers or pack animals move your bag.</li>
+  <li><strong>Tight transfers:</strong> a short connection on paper can be long in practice. Leave buffer for airport time and road delays.</li>
+  <li><strong>Assuming trails or huts are open:</strong> conditions, reservations and season can change what is available.</li>
+  <li><strong>Ignoring the weather:</strong> wind and rain can change a plan within hours. Have a lower-effort option.</li>
+  <li><strong>Skipping insurance:</strong> remote activity and treatment can be expensive. Check what your policy covers.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<div class="my-6 space-y-4">
+  <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
+    <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">How long should I stay in Patagonia?</summary>
+    <p class="mt-2 text-sm text-gray-700">A week can cover a highlights version with Torres del Paine, El Calafate and El Chaltén. A multi-day trek needs more time and buffer days.</p>
+  </details>
+  <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
+    <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Can I do Torres del Paine without a guided trek?</summary>
+    <p class="mt-2 text-sm text-gray-700">Many people do independent or self-guided trips, but routes, huts and park rules vary. Check current conditions, reservations and your experience before committing.</p>
+  </details>
+  <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
+    <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Do I need an eSIM in both countries?</summary>
+    <p class="mt-2 text-sm text-gray-700">Check whether your plan covers both Chile and Argentina. If not, use separate plans or a regional option that lists both, and keep your home line for bank codes.</p>
+  </details>
+</div>
+
+<h2>Related Steps and Tools</h2>
+<p>Estimate your data needs: <a href="/calculators/esim-data-calculator" style="color:#B84200;font-weight:700;">eSIM Data Calculator</a>. For the wider picture, see the <a href="/esim" style="color:#B84200;font-weight:700;">Travel eSIM Guide</a>, and compare luggage storage and car rental options for your transfer days.</p>
+
+<div class="calculator-cta" style="margin:1.5rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
+  <p style="margin:0 0 .4rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Plan the logistics</p>
+  <p style="margin:0;font-size:.9rem;line-height:1.7;">Check your data need and compare eSIM options before you fly: <a href="/calculators/esim-data-calculator" style="color:#B84200;font-weight:700;">eSIM Data Calculator</a>.</p>
+</div>
+`
+  },
+  {
+    id: 'bhutan-travel-guide',
+    title: "Bhutan Travel Guide 2026: Paro, Thimphu, Punakha and Treks",
+    slug: 'bhutan-travel-guide',
+    silo: 'travel',
+    summary: "Plan a Bhutan trip with a Paro-Thimphu-Punakha route, permits and the visitor fee, culture and dress, getting around, and practical money and connectivity tips.",
+    readabilityScore: 54,
+    longTailKeywords: ["bhutan travel guide 2026", "paro thimphu punakha itinerary", "bhutan tourist fee guide requirement", "bhutan eSIM", "luggage storage paro thimphu", "bhutan trekking guide"],
+    searchVolume: '1,000/mo',
+    altTextMap: { hero: "Traveler standing in a Bhutanese village with whitewashed mountains and a traditional house in the background." },
+    metaTitle: "Bhutan Travel Guide 2026: Paro, Thimphu, Punakha & Treks",
+    metaDescription: "Plan Bhutan with a Paro-Thimphu-Punakha route, permits and the visitor fee, culture and dress, getting around, and practical money and connectivity tips.",
+    content: `
+<h2>The Classic Bhutan Route</h2>
+<p>A first trip usually pairs Paro, Thimphu and Punakha, with a short trek or a monastery-focused walk if you want more time in the mountains. Paro is the gateway, with the airport and famous sites nearby. Thimphu is the capital and the practical hub. Punakha adds a different valley and river setting.</p>
+<p>Treks vary from short valley walks to multi-day routes that need guides, permits and logistics. Choose based on your fitness, time and whether you want a guided or self-supported experience; do not assume every route is open or easy.</p>
+
+<h2>Permits, the Visitor Fee and Guides</h2>
+<p>Bhutan has visitor requirements that include a daily fee or tariff and arrangements with a registered operator or guide in many cases. The exact amount, inclusions and rules can change, so confirm the current details with a licensed operator or official source before you book. Do not rely on an old blog post for the price.</p>
+<p>Ask what the fee covers: accommodation, meals, guide, transfers, insurance and permits. Clarify what is extra. This is one of the clearest ways to avoid surprises on the ground.</p>
+
+<h2>Getting Around</h2>
+<ul>
+  <li><strong>Flights:</strong> Paro is the main gateway; check current airlines, schedules and baggage rules.</li>
+  <li><strong>Private driver or tour:</strong> common for flexibility and logistics. Agree the itinerary, days, vehicle, driver duties and price.</li>
+  <li><strong>Buses:</strong> useful on some routes, but limited for remote areas and trekking logistics. Check timetables and luggage allowances.</li>
+</ul>
+
+<h2>Culture, Dress and Etiquette</h2>
+<p>Bhutan has a distinct culture and code of conduct. Dress modestly, especially at monasteries and in towns. Ask before photographing people or religious sites. Be quiet and respectful during prayer, and follow local guidance at sacred places.</p>
+<p>English is widely used in tourism, but a guide or driver can help with local context. Learn a few greetings if you can, and be patient with rural connections and weather.</p>
+
+<h2>Money, Connectivity and Logistics</h2>
+<p>A travel eSIM is useful for maps, messaging and bookings. Check that the plan lists Bhutan, install it before you fly if possible, and keep your home line active for bank codes. Carry cash for small places and check card acceptance.</p>
+<p>Luggage storage is useful on transfer days, especially when a flight or bus leaves before check-in. Travel insurance and flight-delay cover are worth reviewing; check whether your policy covers the activities you plan.</p>
+
+<h2>When to Go</h2>
+<p>October and November are often comfortable for clear views and walking, while March and April can be good for spring conditions. Weather varies by altitude and day, so build buffer time. Check festival dates, as they affect transport, lodging and daily rhythms.</p>
+
+
+<h2>A Simple Route and Pace</h2>
+<p>One workable shape is two nights in Paro for the airport, valley walks and the main sites, one or two nights in Thimphu for the capital and markets, and two nights in Punakha for the river valley and a slower pace. Add a trek or a longer excursion only if you have the days and the right fitness level. Keep a buffer before an international flight.</p>
+<p>This is a highlight shape. A trekking trip needs different pacing, permits and lodging, and may not include the same city time. Decide which trip you are taking before you book flights and hotels.</p>
+
+<h2>Trekking Basics</h2>
+<p>Trekking in Bhutan can range from short valley walks to multi-day routes. Fitness, altitude, season, guide requirements and luggage support all matter. Ask about the route's distance, daily hours, water, food, camping or lodge options, and what the guide provides. Do not assume a route is suitable because it looks short on a map.</p>
+<p>Carry the essentials your operator does not: appropriate layers, rain protection, footwear, personal medication and a power bank. Check whether your insurance covers trekking and the altitude range. Travel light if you are using a pack animal or porters.</p>
+
+<h2>Money, Insurance and Common Mistakes</h2>
+<p>Cards are accepted in some hotels and restaurants, but carry cash for smaller places, tips and rural areas. Agree the price and inclusions for tours, drivers and guides in writing. Check whether your travel insurance covers trekking, medical evacuation and trip interruption.</p>
+<ul>
+  <li><strong>Relying on an old fee:</strong> the visitor fee and inclusions can change. Confirm current details before booking.</li>
+  <li><strong>Overpacking:</strong> remote transfers and treks may make a large bag awkward.</li>
+  <li><strong>Tight flight connections:</strong> keep a buffer and do not plan a trek for departure day.</li>
+  <li><strong>Photography assumptions:</strong> ask before photographing people or religious sites.</li>
+  <li><strong>Unclear inclusions:</strong> confirm what the fee, guide and transfer cover, and what is extra.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<div class="my-6 space-y-4">
+  <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
+    <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Do I need a guide in Bhutan?</summary>
+    <p class="mt-2 text-sm text-gray-700">Many visits involve a registered guide or operator, and some treks require one. Confirm the current rule with a licensed operator before booking.</p>
+  </details>
+  <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
+    <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">How much should I budget?</summary>
+    <p class="mt-2 text-sm text-gray-700">Costs depend on the daily fee, tour style, accommodation and season. Use current quotes from a licensed operator rather than a fixed figure from an old post.</p>
+  </details>
+  <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
+    <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Can I use an eSIM in Bhutan?</summary>
+    <p class="mt-2 text-sm text-gray-700">Check that your plan lists Bhutan and that your phone is unlocked and eSIM-capable. Coverage can vary outside towns, so test on arrival and keep offline maps.</p>
+  </details>
+</div>
+
+<h2>Related Steps and Tools</h2>
+<p>Estimate your data needs: <a href="/calculators/esim-data-calculator" style="color:#B84200;font-weight:700;">eSIM Data Calculator</a>. For the wider picture, see the <a href="/esim" style="color:#B84200;font-weight:700;">Travel eSIM Guide</a>, and compare luggage storage and driver options for your transfer days.</p>
+
+<div class="calculator-cta" style="margin:1.5rem 0 0;padding:1rem 1.15rem;border:1px solid #E5E5E1;background:#FAF9F6;">
+  <p style="margin:0 0 .4rem;font:700 10px/1.4 ui-monospace, monospace;letter-spacing:.14em;text-transform:uppercase;color:#B84200;">Plan the logistics</p>
+  <p style="margin:0;font-size:.9rem;line-height:1.7;">Check your data need and compare eSIM options before you fly: <a href="/calculators/esim-data-calculator" style="color:#B84200;font-weight:700;">eSIM Data Calculator</a>.</p>
+</div>
+`
+  },
+
   ...ARTICLES_LUGGAGE,
   ...ARTICLES_LUGGAGE_SEATTLE,
   ...ARTICLES_LUGGAGE_LAX,
