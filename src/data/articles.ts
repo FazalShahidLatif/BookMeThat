@@ -1,5 +1,6 @@
 import { Article } from '../types';
 import { ARTICLES_JAPAN_ESIM } from './articles-japan-esim';
+import { ARTICLES_COUNTRY_ESIM } from './articles-country-esim';
 
 export const ARTICLES: Article[] = [
   // ==========================================
@@ -5623,19 +5624,8 @@ export const ARTICLES: Article[] = [
 
       <h2>Bottom Line</h2>
       <p>Nomad is a strong, flexible choice for multi-country and longer trips, with competitive pricing and a traveler-focused app. It is less "set and forget" than the simplest single-trip providers, but the flexibility and pricing are worth it for the right traveler.</p>
-
+    `
   },
-  ...ARTICLES_JAPAN_ESIM,
-];
-      <h2>Nomad vs the Alternatives, in Plain Terms</h2>
-      <p>If you are comparing providers, the practical questions are: does it cover every country I will visit, does the price fit how much data I will use, can I top up easily, and does the app let me manage the plan without hassle. Nomad is competitive on price per gigabyte and offers flexible, top-up-able plans, which suits people who move between countries or are unsure exactly how much data they need. For a single short trip where simplicity matters most, a provider with a very streamlined app may feel easier. For unlimited data over a long stay, an unlimited plan from any reputable provider is worth comparing on its fair-use terms. Match the plan to your route and your data habits, and the brand matters less than the coverage list and the total cost.</p>
-import { Article } from '../types';
-import { ARTICLES_JAPAN_ESIM } from './articles-japan-esim';
-
-export const ARTICLES: Article[] = [
-  // ==========================================
-  // SILO 1: CELLULAR CONNECTIVITY & eSIMS
-  // ==========================================`
-  },
+  ...ARTICLES_COUNTRY_ESIM,
   ...ARTICLES_JAPAN_ESIM,
 ];
