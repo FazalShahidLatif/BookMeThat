@@ -1,11 +1,12 @@
 # BookMeThat Monetization Board
 
-Generated: 2026-12-15  
+Generated: 2026-12-17  
 Week: 2026-12-14  
 
 ## Backlog
 
-_None._
+- **[M-030]** Keyword audit: build the eSIM, luggage-storage and travel-guide slate (high, due 2026-12-24)
+  - Acceptance: Slate approved in docs/keyword-audit-2026-12-17.md; Wave 1 pages written at 900+ words, live with self-canonicals and sitemap entries, and internal links to the existing eSIM/luggage/guide hubs; per-page GSC and GA4 data recorded at 28 days.
 
 ## This Week
 
