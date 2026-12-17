@@ -7,6 +7,9 @@ import { ARTICLES_COUNTRY_ESIM_KOREA } from './articles-country-esim-korea';
 import { ARTICLES_COUNTRY_ESIM_PORTUGAL } from './articles-country-esim-portugal';
 import { ARTICLES_COUNTRY_ESIM_BRAZIL } from './articles-country-esim-brazil';
 import { ARTICLES_COUNTRY_ESIM_GERMANY } from './articles-country-esim-germany';
+import { ARTICLES_COUNTRY_ESIM_UK } from './articles-country-esim-united-kingdom';
+import { ARTICLES_COUNTRY_ESIM_SPAIN } from './articles-country-esim-spain';
+import { ARTICLES_COUNTRY_ESIM_ARGENTINA } from './articles-country-esim-argentina';
 import { ARTICLES_LUGGAGE } from './articles-luggage';
 import { ARTICLES_LUGGAGE_SEATTLE } from './articles-luggage-seattle';
 import { ARTICLES_LUGGAGE_LAX } from './articles-luggage-lax';
@@ -5913,5 +5916,8 @@ export const ARTICLES: Article[] = [
   ...ARTICLES_COUNTRY_ESIM_PORTUGAL,
   ...ARTICLES_COUNTRY_ESIM_BRAZIL,
   ...ARTICLES_COUNTRY_ESIM_GERMANY,
+  ...ARTICLES_COUNTRY_ESIM_UK,
+  ...ARTICLES_COUNTRY_ESIM_SPAIN,
+  ...ARTICLES_COUNTRY_ESIM_ARGENTINA,
   ...ARTICLES_JAPAN_ESIM,
 ];
