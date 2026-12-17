@@ -99,6 +99,16 @@ export const ARTICLES_COUNTRY_ESIM_GREECE: Article[] = [
   </details>
 </div>
 
+<h2>More eSIM guides</h2>
+<div class="my-4 grid gap-2 text-sm">
+  <p><a href="/best-esim-canada" style="color:#B84200;font-weight:700;">Best eSIM for Canada</a> — coverage and setup.</p>
+  <p><a href="/best-esim-korea" style="color:#B84200;font-weight:700;">Best eSIM for Korea</a> — coverage and setup.</p>
+  <p><a href="/best-esim-mexico" style="color:#B84200;font-weight:700;">Best eSIM for Mexico</a> — plans, coverage and setup.</p>
+  <p><a href="/best-esim-vietnam" style="color:#B84200;font-weight:700;">Best eSIM for Vietnam</a> — cities, coast and island-hopping.</p>
+  <p><a href="/best-esim-australia" style="color:#B84200;font-weight:700;">Best eSIM for Australia</a> — coverage and data plans.</p>
+  <p><a href="/best-esim-japan" style="color:#B84200;font-weight:700;">Best eSIM for Japan</a> — setup and coverage.</p>
+</div>
+
 <h2>Related Steps and Tools</h2>
 <p>Estimate how much data your trip will need before you compare plans: <a href="/calculators/esim-data-calculator" style="color:#B84200;font-weight:700;">eSIM Data Calculator</a>. For the broader picture, see the <a href="/esim" style="color:#B84200;font-weight:700;">Travel eSIM Guide</a>, and compare regional options if your trip continues beyond Greece.</p>
 
