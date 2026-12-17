@@ -2,6 +2,7 @@ import { Article } from '../types';
 import { ARTICLES_JAPAN_ESIM } from './articles-japan-esim';
 import { ARTICLES_COUNTRY_ESIM } from './articles-country-esim';
 import { ARTICLES_LUGGAGE } from './articles-luggage';
+import { ARTICLES_LUGGAGE_SEATTLE } from './articles-luggage-seattle';
 
 export const ARTICLES: Article[] = [
   // ==========================================
@@ -1554,7 +1555,7 @@ export const ARTICLES: Article[] = [
       <p>Trenitalia's Frecciarossa high-speed train takes 1 hour 30 minutes from Roma Termini to Firenze Santa Maria Novella. Book in advance on Trenitalia's website for the best prices. The train has Wi-Fi but it is unreliable — your eSIM will be faster. Keep your phone charged; the train has power outlets at every seat.</p>
 
       <h2>Step 4 — Leave Your Bags Behind</h2>
-      <p>You do not want to drag a full suitcase from the train station to your hotel, or from your hotel to a day trip. Use Radical Storage for luggage drop-off at shops and hotels near major stations. Use code TRAVEL10 for 10% off. Store your bags, explore the city hands-free, and pick them up when you are ready.</p>
+      <p>You do not want to drag a full suitcase from the train station to your hotel, or from your hotel to a day trip. Use Radical Storage for luggage drop-off at shops and hotels near major stations. Check the current offer at checkout. Store your bags, explore the city hands-free, and pick them up when you are ready.</p>
 
       <h2>Step 5 — The Sights, With a Real Plan</h2>
       <p>Rome: Colosseum, Vatican, Trevi Fountain, Pantheon. Florence: Uffizi, Duomo, Ponte Vecchio, Accademia. Book skip-the-line tickets on Klook or GetYourGuide — the queue at the Vatican can be 2-3 hours without a pre-booked ticket. Do not waste your trip standing in line.</p>
@@ -1570,7 +1571,7 @@ export const ARTICLES: Article[] = [
         <li><strong>Flights:</strong> Expedia, €600 delay claim ready</li>
         <li><strong>Train:</strong> Trenitalia Frecciarossa, book in advance</li>
         <li><strong>eSIM:</strong> Saily / Airalo / Holafly, verified code TECH</li>
-        <li><strong>Bags:</strong> Radical Storage, 10% off (TRAVEL10)</li>
+        <li><strong>Bags:</strong> Radical Storage, with the current offer shown at checkout</li>
         <li><strong>Hotel:</strong> Expedia bundle, no markup</li>
         <li><strong>Tours:</strong> Klook skip-the-line Vatican & Colosseum</li>
         <li><strong>Insurance:</strong> World Nomads for the whole trip</li>
@@ -1640,7 +1641,7 @@ export const ARTICLES: Article[] = [
       <p>Option A: Fly — Bangkok to Phuket takes 1 hour 20 minutes on budget airlines (AirAsia, Nok Air, Thai Lion Air). Book on Expedia or directly. Option B: Bus — 12-14 hours overnight, cheapest option. Option C: Private transfer — GetTransfer offers bidding-based private cars for groups. For solo travelers, flying is usually cheaper and faster.</p>
 
       <h2>Step 4 — Leave Your Bags Behind</h2>
-      <p>You do not want to drag a full suitcase from the airport to your hotel, or from your hotel to an island tour. Use Radical Storage for luggage drop-off at shops and hotels in Bangkok and Phuket. Use code TRAVEL10 for 10% off. Store your bags, explore the city hands-free.</p>
+      <p>You do not want to drag a full suitcase from the airport to your hotel, or from your hotel to an island tour. Use Radical Storage for luggage drop-off at shops and hotels in Bangkok and Phuket. Check the current offer at checkout. Store your bags, explore the city hands-free.</p>
 
       <h2>Step 5 — The Sights, With a Real Plan</h2>
       <p>Bangkok: Grand Palace, Wat Pho, Chatuchak Market, floating markets. Phuket: Phi Phi Islands, James Bond Island, Big Buddha, Patong Beach. Book skip-the-line tickets and island tours on Klook — they offer the best prices for Thailand activities. GetYourGuide is the backup for private tours.</p>
@@ -1656,7 +1657,7 @@ export const ARTICLES: Article[] = [
         <li><strong>Flights:</strong> Expedia, bundle with hotel</li>
         <li><strong>Transfer:</strong> Bangkok to Phuket (fly or private transfer)</li>
         <li><strong>eSIM:</strong> Saily regional SEA plan (code TECH)</li>
-        <li><strong>Bags:</strong> Radical Storage, 10% off (TRAVEL10)</li>
+        <li><strong>Bags:</strong> Radical Storage, with the current offer shown at checkout</li>
         <li><strong>Hotel:</strong> Expedia bundle, no markup</li>
         <li><strong>Tours:</strong> Klook island tours from Phuket</li>
         <li><strong>Insurance:</strong> World Nomads or SafetyWing</li>
@@ -3014,7 +3015,7 @@ export const ARTICLES: Article[] = [
     title: 'Baggage-Free Travel: The Ultimate Radical Storage Guide for Urban Sightseeing (2026)',
     slug: 'luggage-storage-radical-storage-guide',
     silo: 'utility',
-    summary: 'Do not let heavy bags derail your travel itinerary. Learn how Radical Storage connects you with cheap, secure retail shops and hotels to lock your suitcases for a simple flat daily rate.',
+    summary: 'Do not let heavy bags derail your travel itinerary. Learn how Radical Storage connects you with secure retail shops and hotels, what starting rates cost by city, and what to check before you book.',
     readabilityScore: 82,
     longTailKeywords: [
       'luggage luggage storage near me tourist',
@@ -3027,23 +3028,23 @@ export const ARTICLES: Article[] = [
       hero: 'Happy traveler walking down a scenic city sidewalk with only a lightweight backpack, completely baggage-free.'
     },
     metaTitle: "Radical Storage Review 2026: Safe? Bag Limits & Costs",
-    metaDescription: "Is Radical Storage safe? Real bag size limits, the $5 flat rate, the $500 guarantee and the 10% discount code.",
+    metaDescription: "Is Radical Storage safe? Current starting prices by city, bag size limits, the $10,000 guarantee and how booking and pickup work.",
     content: `
       <h2>Is Radical Storage Safe? The 30-Second Answer</h2>
-      <p><strong>Yes.</strong> Radical Storage works with vetted local businesses — cafes, hotels, and shops they call "Angels" — that agree to watch a bag for the day. You pick the location on a map, pay online, and get a QR code. Every bag is covered by a <strong>$500 security guarantee</strong>, so if a bag goes missing you are compensated rather than simply losing it.</p>
-      <p>It is not a locked locker. It is your bag behind a shop counter with someone responsible for it. That is why thousands of reviews describe it as reliable, and why it has grown to over 500 cities.</p>
+      <p><strong>Yes.</strong> Radical Storage works with vetted local businesses — cafes, hotels, and shops they call "Angels" — that agree to watch a bag for the day. You pick the location on a map, pay online, and get a QR code. Every bag is covered by a <strong>$10,000 guarantee</strong>, so if a bag goes missing you are compensated rather than simply losing it.</p>
+      <p>It is not a locked locker. It is your bag behind a shop counter with someone responsible for it. That is why thousands of reviews describe it as reliable, and why the network has grown to more than 15,000 locations in over 2,300 cities.</p>
 
       <h2>How Much Does Radical Storage Cost?</h2>
-      <p><strong>About $5 / €5 per bag, per day</strong> — a flat rate regardless of whether your bag is a backpack or a 30kg suitcase. There is no size surcharge, no weight fee, and no surprise charge at drop-off, because you pay when you book and the price is locked.</p>
-      <p>Use code <strong>TRAVEL10</strong> at checkout for 10% off your first booking.</p>
+      <p><strong>Starting prices vary by city and bag size.</strong> Manhattan listings start at <strong>$4.90 per bag per day</strong>; New York overall starts at <strong>$2.90</strong>; many cities start around $2 or less. A per-bag fee may apply on top of the daily rate, and the total is shown at checkout. Larger bags can cost more.</p>
+      <p>Promo codes change often. Check the current offer at checkout or on the Radical Storage site rather than relying on a fixed code.</p>
 
       <h2>Radical Storage Bag Size Limits — Read This Before You Go</h2>
-      <p>This is the single thing that catches people out, and it is the question we get asked most. The $5 flat rate is genuinely flat, but there are practical limits:</p>
+      <p>This is the single thing that catches people out, and it is the question we get asked most. The starting rate is not one price everywhere, but there are practical limits:</p>
       <ul>
         <li><strong>Standard:</strong> one normal suitcase, backpack or holdall per booking.</li>
         <li><strong>Oversized items:</strong> bikes, surfboards, skis and pushchairs are usually fine, but check the specific location — some shopfronts simply do not have room.</li>
         <li><strong>Two bags?</strong> Book two slots rather than trying to pass one booking as two bags, or the Angel may refuse at drop-off.</li>
-        <li><strong>Fragile or valuable items:</strong> leave them with you. The $500 guarantee covers ordinary luggage, not passports, jewellery or electronics.</li>
+        <li><strong>Fragile or valuable items:</strong> leave them with you. The $10,000 guarantee covers ordinary luggage, not passports, jewellery or electronics.</li>
         <li><strong>Airport and station locations:</strong> usually the busiest and the first to sell out. Book ahead rather than turning up.</li>
       </ul>
 
@@ -3065,10 +3066,10 @@ export const ARTICLES: Article[] = [
       <h2>The Check-out Gap: Solving the Luggage Limbo</h2>
       <p>We have all faced the final-day travel dilemma: check-out at 10:00 AM, but our flight home doesn't take off until late evening. Drifting through crowded galleries, museums, or local cafes while pulling a 20kg rolling suitcase is exhausting, and many historic points of interest completely ban large bags from entering.</p>
 
-      <h2>Secure Storage at Flat Rates: Radical Storage</h2>
+      <h2>Secure Storage at Everyday Rates: Radical Storage</h2>
       <p>Traditional coin-operated train station lockers are quickly vanishing due to security upgrades, and the remaining options are often full or extremely expensive. In contrast, modern collaborative luggage models make storage incredibly simple:</p>
       <ul>
-        <li><strong><a href="https://radicalstorage.tpk.lu/Qm4b7jm0" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">Radical Storage Network</a>:</strong> Operates by partnering with vetted local businesses, cafes, and hotels (named Angels). For a flat daily rate of roughly <strong>$5.00/€5.00 per bag per day</strong>, you can lock containers of any weight or size. Every single suitcase is protected by an integrated <strong>$500 security coverage guarantee</strong>, with QR-code deposits and pick-ups taking less than 30 seconds.</li>
+        <li><strong><a href="https://radicalstorage.tpk.lu/Qm4b7jm0" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">Radical Storage Network</a>:</strong> Operates by partnering with vetted local businesses, cafes, and hotels (named Angels). For starting rates from roughly <strong>$0.90/€0.90 per bag per day in many cities</strong> — with Manhattan at <strong>$4.90</strong> and New York at <strong>$2.90</strong> — you can store standard bags, subject to the individual location's space and rules. Every bag is protected by an integrated <strong>$10,000 guarantee</strong>, with QR-code drop-off and pickup.</li>
         <li><strong><a href="/go/worldnomads" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold">World Nomads Insurance</a>:</strong> Keeping your physical luggage secure is vital, but securing your medical health and baggage loss protection is just as critical. World Nomads offers flexible international health policies starting from under $1/day, with emergency medical evacuation and baggage loss cover.</li>
       </ul>
 
@@ -3084,15 +3085,15 @@ export const ARTICLES: Article[] = [
       <div class="my-6 space-y-4">
         <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
           <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Is Radical Storage safe?</summary>
-          <p class="mt-2 text-sm text-gray-700">Yes. Every storage location (called an "Angel") is vetted by Radical Storage before being listed. Every bag is covered by a $500 security guarantee, meaning if anything goes missing, you are compensated. The service has thousands of reviews on Trustpilot and operates in over 500 cities worldwide.</p>
+          <p class="mt-2 text-sm text-gray-700">Yes. Every storage location (called an "Angel") is vetted by Radical Storage before being listed. Every bag is covered by a $10,000 guarantee, meaning if anything goes missing, you are compensated. The service has thousands of reviews and operates in more than 15,000 locations across over 2,300 cities worldwide.</p>
         </details>
         <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
           <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">How much does Radical Storage cost per day?</summary>
-          <p class="mt-2 text-sm text-gray-700">The flat rate is typically around $5.00/€5.00 per bag per day, regardless of the bag's size or weight. There are no hidden fees for large suitcases or extra bags. You pay online when you book, and the price is locked in — no surprise charges at drop-off.</p>
+          <p class="mt-2 text-sm text-gray-700">Starting prices vary by city and bag size. Manhattan is $4.90 per bag per day, New York overall is $2.90, and many cities start around $2 or less. A per-bag fee may apply, and the total is shown at checkout. You pay online when you book.</p>
         </details>
         <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
           <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Can I get a discount code for Radical Storage?</summary>
-          <p class="mt-2 text-sm text-gray-700">Yes — use the code <strong>TRAVEL10</strong> at checkout for 10% off your first storage booking. The code is active and verified as of 2026. You can also find seasonal promotions on the Radical Storage website.</p>
+          <p class="mt-2 text-sm text-gray-700">Promo codes change often. Check the current offer at checkout or on the Radical Storage website; I would not rely on a fixed code.</p>
         </details>
         <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
           <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">How do I find a Radical Storage location near me?</summary>
@@ -3100,11 +3101,11 @@ export const ARTICLES: Article[] = [
         </details>
         <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
           <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Are there any Radical Storage bag size limits?</summary>
-          <p class="mt-2 text-sm text-gray-700">The daily price is flat — roughly $5/€5 whether it is a backpack or a large suitcase, with no weight surcharge. Practical limits do exist: oversized items like bikes or surfboards are usually accepted but depend on the individual shop having space, and you should book one slot per bag rather than trying to pass two bags as one booking. Leave passports, jewellery and electronics with you — the $500 guarantee covers ordinary luggage, not valuables.</p>
+          <p class="mt-2 text-sm text-gray-700">The starting rate varies with city and bag size — Manhattan is $4.90, New York overall $2.90, and many cities start around $2 or less. Practical limits do exist: oversized items like bikes or surfboards are usually accepted but depend on the individual shop having space, and you should book one slot per bag rather than trying to pass two bags as one booking. Leave passports, jewellery and electronics with you — the $10,000 guarantee covers ordinary luggage, not valuables.</p>
         </details>
         <details class="bg-white border border-[#E5E5E1] rounded-lg p-4 cursor-pointer group">
           <summary class="font-bold text-sm text-gray-900 group-open:text-[#B84200] list-none">Is Radical Storage cheaper than a station locker?</summary>
-          <p class="mt-2 text-sm text-gray-700">Usually, yes. Station lockers have become scarce after security upgrades and are often priced higher when you do find one. Radical Storage's flat rate is set at roughly $5/€5 per bag per day regardless of size. Before paying, ask your hotel — most will store bags free before check-in and after check-out.</p>
+          <p class="mt-2 text-sm text-gray-700">Often, yes, but not always. Station lockers have become scarce after security upgrades and can be expensive when you find one. Radical Storage's starting rate varies by city and bag size — Manhattan is $4.90, New York overall $2.90. Before paying, ask your hotel — most will store bags free before check-in and after check-out.</p>
         </details>
       </div>
     `
@@ -5628,6 +5629,7 @@ export const ARTICLES: Article[] = [
     `
   },
   ...ARTICLES_LUGGAGE,
+  ...ARTICLES_LUGGAGE_SEATTLE,
   ...ARTICLES_COUNTRY_ESIM,
   ...ARTICLES_JAPAN_ESIM,
 ];
