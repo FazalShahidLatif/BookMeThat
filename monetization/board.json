@@ -395,7 +395,7 @@
       "key": "keyword-slate",
       "cadence": "weekly",
       "acceptance": "Slate approved in docs/keyword-audit-2026-12-17.md; Wave 1 pages written at 900+ words, live with self-canonicals and sitemap entries, and internal links to the existing eSIM/luggage/guide hubs; per-page GSC and GA4 data recorded at 28 days.",
-      "notes": "Wave 1 live: /best-esim-mexico, /best-esim-vietnam, /best-esim-australia (commit 679cf9a, verified HTTP 200 and 1,086-1,299 words each, in sitemap). Remaining wave 1: best-esim-canada, best-esim-greece, best-esim-korea, luggage-storage-manhattan, luggage-storage-seattle-airport, luggage-storage-lax, egypt-travel-guide, patagonia-travel-guide, bhutan-travel-guide. Use the 50-row eSIM file for planning; the 156-row file is a keyword list only. Local-rent CSV discarded. Build was blocked by a corrupted duplicate tail in articles.ts; fixed in 679cf9a.",
+      "notes": "Wave 1 live (4 of 12): /best-esim-mexico, /best-esim-vietnam, /best-esim-australia, /luggage-storage-manhattan (commit 801909b; Manhattan live at 1,723 words, 200, in sitemap). Remaining wave 1: best-esim-canada, best-esim-greece, best-esim-korea, luggage-storage-seattle-airport, luggage-storage-lax, egypt-travel-guide, patagonia-travel-guide, bhutan-travel-guide. Follow-up: the older /luggage-storage-radical-storage-guide still says $5 flat / $500 guarantee / 500 cities, which conflicts with current Radical Storage pages ($4.90 Manhattan, $10,000 guarantee, 15,909 locations). Update it before it competes with the new page.",
       "created": "2026-12-17",
       "due": "2026-12-24"
     }
