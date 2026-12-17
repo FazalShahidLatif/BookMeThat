@@ -1,6 +1,7 @@
 import { Article } from '../types';
 import { ARTICLES_JAPAN_ESIM } from './articles-japan-esim';
 import { ARTICLES_COUNTRY_ESIM } from './articles-country-esim';
+import { ARTICLES_COUNTRY_ESIM_CANADA } from './articles-country-esim-canada';
 import { ARTICLES_LUGGAGE } from './articles-luggage';
 import { ARTICLES_LUGGAGE_SEATTLE } from './articles-luggage-seattle';
 
@@ -5631,5 +5632,6 @@ export const ARTICLES: Article[] = [
   ...ARTICLES_LUGGAGE,
   ...ARTICLES_LUGGAGE_SEATTLE,
   ...ARTICLES_COUNTRY_ESIM,
+  ...ARTICLES_COUNTRY_ESIM_CANADA,
   ...ARTICLES_JAPAN_ESIM,
 ];
