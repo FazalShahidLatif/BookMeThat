@@ -17,8 +17,6 @@ _None._
   - Acceptance: One money page has a documented change and is live/canonical.
 - **[M-025]** UX: implement 2-3 page fixes and measure before/after (high, due 2026-12-22)
   - Acceptance: 2-3 page-specific fixes implemented and live with before/after measurement; target is affiliate clicks/bookings, not just engagement; before/after values recorded; no broad redesign.
-- **[M-030]** Keyword audit: build the eSIM, luggage-storage and travel-guide slate (high, due 2026-12-24)
-  - Acceptance: Slate approved in docs/keyword-audit-2026-12-17.md; Wave 1 pages written at 900+ words, live with self-canonicals and sitemap entries, and internal links to the existing eSIM/luggage/guide hubs; per-page GSC and GA4 data recorded at 28 days.
 
 ## Waiting
 
@@ -57,6 +55,8 @@ _None._
   - Acceptance: All 12 duplicate Japan eSIM URLs return a single 301 to /best-esim-japan; home page remains 200/self-canonical; sitemap no longer lists the 12 as separate indexable URLs; build passes; 2026-12-22 window shows /best-esim-japan impressions hold or rise and the 12 URLs no longer appear separately.
 - **[M-028]** Launch interactive EU261/eSIM/car-cost calculators and hub (high, due 2026-12-22)
   - Acceptance: Hub plus three calculator routes exist; all four pages return 200 with correct titles, self-canonicals and JSON-LD; sitemap lists all four; live checks: EU261 3h long route -> €300 with 50% reduction, eSIM hotspot on -> 19.4 GB / 20 GB tier; internal links from /esim, /flights, /car-rental, /planner, /best-esim-japan, flight/claim guides, hub and nav/footer.
+- **[M-030]** Keyword audit: build the eSIM, luggage-storage and travel-guide slate (high, due 2026-12-24)
+  - Acceptance: Slate approved in docs/keyword-audit-2026-12-17.md; Wave 1 pages written at 900+ words, live with self-canonicals and sitemap entries, and internal links to the existing eSIM/luggage/guide hubs; per-page GSC and GA4 data recorded at 28 days.
 - **[M-005]** Set weekly review reminder (medium, due 2026-12-09)
   - Acceptance: Calendar or Hermes cron reminder at 18:30 PKT weekly.
 - **[M-006]** Verify sitemap and money-page status (medium, due 2026-12-09)
