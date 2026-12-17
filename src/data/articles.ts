@@ -1,6 +1,7 @@
 import { Article } from '../types';
 import { ARTICLES_JAPAN_ESIM } from './articles-japan-esim';
 import { ARTICLES_COUNTRY_ESIM } from './articles-country-esim';
+import { ARTICLES_LUGGAGE } from './articles-luggage';
 
 export const ARTICLES: Article[] = [
   // ==========================================
@@ -5626,6 +5627,7 @@ export const ARTICLES: Article[] = [
       <p>Nomad is a strong, flexible choice for multi-country and longer trips, with competitive pricing and a traveler-focused app. It is less "set and forget" than the simplest single-trip providers, but the flexibility and pricing are worth it for the right traveler.</p>
     `
   },
+  ...ARTICLES_LUGGAGE,
   ...ARTICLES_COUNTRY_ESIM,
   ...ARTICLES_JAPAN_ESIM,
 ];
