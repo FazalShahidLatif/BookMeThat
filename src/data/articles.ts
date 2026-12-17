@@ -15,6 +15,8 @@ import { ARTICLES_LUGGAGE_SEATTLE } from './articles-luggage-seattle';
 import { ARTICLES_LUGGAGE_LAX } from './articles-luggage-lax';
 import { ARTICLES_LUGGAGE_MADRID } from './articles-luggage-madrid';
 import { ARTICLES_LUGGAGE_ROME } from './articles-luggage-rome';
+import { ARTICLES_LUGGAGE_BOSTON } from './articles-luggage-boston';
+import { ARTICLES_LUGGAGE_CHICAGO } from './articles-luggage-chicago';
 
 export const ARTICLES: Article[] = [
   // ==========================================
@@ -5913,6 +5915,8 @@ export const ARTICLES: Article[] = [
   ...ARTICLES_LUGGAGE_LAX,
   ...ARTICLES_LUGGAGE_MADRID,
   ...ARTICLES_LUGGAGE_ROME,
+  ...ARTICLES_LUGGAGE_BOSTON,
+  ...ARTICLES_LUGGAGE_CHICAGO,
   ...ARTICLES_COUNTRY_ESIM,
   ...ARTICLES_COUNTRY_ESIM_CANADA,
   ...ARTICLES_COUNTRY_ESIM_GREECE,
