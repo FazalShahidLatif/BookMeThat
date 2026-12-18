@@ -407,7 +407,7 @@
       "key": "card-workflow",
       "cadence": "one-off",
       "acceptance": "Phase 1 findings register; phase 2 fixes verified live and re-audited; phase 3 observed before/after; phase 4 target measured. Docs: docs/card-workflow.md.",
-      "notes": "Phases run in order: audit/analyse, fix/re-analyse, optimize/observe, target/growth. Phase 1 scheduled 2026-12-24 19:00 PKT; phase 2 2026-12-26; phase 3 2027-01-05; phase 4 2027-01-07.",
+      "notes": "Phases run in order: audit/analyse, fix/re-analyse, optimize/observe, target/growth. Phase 1 job f15124128d9b on 2026-12-24 19:00 PKT; phase 2 job efd1ed7ba3a1 on 2026-12-26; phase 3 job e28c9951e0bc on 2027-01-05; phase 4 job 5ba2da8bef2e on 2027-01-07. Process: docs/card-workflow.md. No site changes in phase 1.",
       "created": "2026-12-17",
       "due": "2026-12-24"
     }
