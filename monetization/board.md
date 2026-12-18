@@ -1,6 +1,6 @@
 # BookMeThat Monetization Board
 
-Generated: 2026-12-17  
+Generated: 2026-12-18  
 Week: 2026-12-14  
 
 ## Backlog
@@ -17,6 +17,8 @@ _None._
   - Acceptance: One money page has a documented change and is live/canonical.
 - **[M-025]** UX: implement 2-3 page fixes and measure before/after (high, due 2026-12-22)
   - Acceptance: 2-3 page-specific fixes implemented and live with before/after measurement; target is affiliate clicks/bookings, not just engagement; before/after values recorded; no broad redesign.
+- **[M-031]** Site audit, fix, optimize and growth loop (high, due 2026-12-24)
+  - Acceptance: Phase 1 findings register; phase 2 fixes verified live and re-audited; phase 3 observed before/after; phase 4 target measured. Docs: docs/card-workflow.md.
 
 ## Waiting
 
